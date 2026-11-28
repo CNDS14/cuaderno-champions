@@ -20,8 +20,8 @@
   "g": 11,
   "e": 1,
   "p": 2,
-  "gf": 28,
-  "gc": 10,
+  "gf": 29,
+  "gc": 12,
   "pts": 34,
   "forma": ""
  },
@@ -29,12 +29,12 @@
   "pos": 3,
   "equipo": "Real Madrid",
   "escudo": "https://crests.football-data.org/86.png",
-  "pj": 13,
+  "pj": 14,
   "g": 11,
   "e": 0,
-  "p": 2,
+  "p": 3,
   "gf": 33,
-  "gc": 11,
+  "gc": 12,
   "pts": 33,
   "forma": ""
  },
@@ -92,6 +92,19 @@
  },
  {
   "pos": 8,
+  "equipo": "Alavés",
+  "escudo": "https://crests.football-data.org/263.png",
+  "pj": 14,
+  "g": 5,
+  "e": 4,
+  "p": 5,
+  "gf": 19,
+  "gc": 18,
+  "pts": 19,
+  "forma": ""
+ },
+ {
+  "pos": 9,
   "equipo": "Sevilla FC",
   "escudo": "https://crests.football-data.org/559.png",
   "pj": 13,
@@ -101,19 +114,6 @@
   "gf": 18,
   "gc": 20,
   "pts": 19,
-  "forma": ""
- },
- {
-  "pos": 9,
-  "equipo": "Alavés",
-  "escudo": "https://crests.football-data.org/263.png",
-  "pj": 13,
-  "g": 4,
-  "e": 4,
-  "p": 5,
-  "gf": 18,
-  "gc": 18,
-  "pts": 16,
   "forma": ""
  },
  {
@@ -241,8 +241,8 @@
   "g": 2,
   "e": 5,
   "p": 7,
-  "gf": 15,
-  "gc": 23,
+  "gf": 17,
+  "gc": 24,
   "pts": 11,
   "forma": ""
  },

@@ -2,7 +2,7 @@
  {
   "id": 559612,
   "utc": "2026-11-28T16:15:00Z",
-  "estado": "LIVE",
+  "estado": "NS",
   "minuto": null,
   "jornada": 12,
   "sede": "",
@@ -11,8 +11,8 @@
   "visita": "RC Lens",
   "idLocal": 532,
   "idVisita": 546,
-  "golesLocal": 2,
-  "golesVisita": 3,
+  "golesLocal": null,
+  "golesVisita": null,
   "comp": "FL1"
  },
  {

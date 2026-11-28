@@ -34,7 +34,7 @@
  {
   "id": 560653,
   "utc": "2026-11-28T17:30:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 12,
   "sede": "",
@@ -43,8 +43,8 @@
   "visita": "Aston Villa",
   "idLocal": 349,
   "idVisita": 58,
-  "golesLocal": 0,
-  "golesVisita": 1,
+  "golesLocal": 2,
+  "golesVisita": 2,
   "comp": "PL"
  }
 ]

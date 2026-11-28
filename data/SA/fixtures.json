@@ -18,7 +18,7 @@
  {
   "id": 558514,
   "utc": "2026-11-28T17:00:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 13,
   "sede": "",
@@ -27,14 +27,14 @@
   "visita": "Lazio",
   "idLocal": 586,
   "idVisita": 110,
-  "golesLocal": 0,
+  "golesLocal": 1,
   "golesVisita": 2,
   "comp": "SA"
  },
  {
   "id": 558518,
   "utc": "2026-11-28T19:45:00Z",
-  "estado": "NS",
+  "estado": "LIVE",
   "minuto": null,
   "jornada": 13,
   "sede": "",
@@ -43,8 +43,8 @@
   "visita": "Genoa",
   "idLocal": 108,
   "idVisita": 107,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 3,
+  "golesVisita": 0,
   "comp": "SA"
  }
 ]

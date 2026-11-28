@@ -5,8 +5,10 @@
   "estadisticas": "API-Football"
  },
  "avisos": [
-  "3 partido(s) ya empezaron: omito sus cuotas (serian en vivo y el modelo es previo).",
+  "Sin calificacion para Real Betis o Rayo Vallecano: no registro picks de ese partido.",
+  "Sin calificacion para Málaga o Athletic: no registro picks de ese partido.",
   "Sin calificacion para Real Madrid o Alavés: no registro picks de ese partido.",
+  "Sin calificacion para Angers SCO o Lens: no registro picks de ese partido.",
   "Sin calificacion para Le Mans o Lille: no registro picks de ese partido.",
   "Sin calificacion para Nice o Troyes: no registro picks de ese partido."
  ],
