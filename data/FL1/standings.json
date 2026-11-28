@@ -7,7 +7,7 @@
   "g": 9,
   "e": 2,
   "p": 1,
-  "gf": 26,
+  "gf": 27,
   "gc": 12,
   "pts": 29,
   "forma": ""
@@ -46,8 +46,8 @@
   "g": 6,
   "e": 3,
   "p": 3,
-  "gf": 14,
-  "gc": 9,
+  "gf": 15,
+  "gc": 10,
   "pts": 21,
   "forma": ""
  },
@@ -72,7 +72,7 @@
   "g": 6,
   "e": 2,
   "p": 4,
-  "gf": 19,
+  "gf": 21,
   "gc": 16,
   "pts": 20,
   "forma": ""
@@ -138,7 +138,7 @@
   "e": 4,
   "p": 4,
   "gf": 10,
-  "gc": 10,
+  "gc": 11,
   "pts": 16,
   "forma": ""
  },
@@ -163,8 +163,8 @@
   "g": 3,
   "e": 5,
   "p": 4,
-  "gf": 16,
-  "gc": 21,
+  "gf": 17,
+  "gc": 22,
   "pts": 14,
   "forma": ""
  },
@@ -176,26 +176,13 @@
   "g": 4,
   "e": 1,
   "p": 7,
-  "gf": 19,
-  "gc": 23,
+  "gf": 21,
+  "gc": 24,
   "pts": 13,
   "forma": ""
  },
  {
   "pos": 15,
-  "equipo": "Troyes",
-  "escudo": "https://crests.football-data.org/531.png",
-  "pj": 12,
-  "g": 3,
-  "e": 2,
-  "p": 7,
-  "gf": 11,
-  "gc": 20,
-  "pts": 11,
-  "forma": ""
- },
- {
-  "pos": 16,
   "equipo": "Auxerre",
   "escudo": "https://crests.football-data.org/519.png",
   "pj": 11,
@@ -204,6 +191,19 @@
   "p": 6,
   "gf": 14,
   "gc": 25,
+  "pts": 11,
+  "forma": ""
+ },
+ {
+  "pos": 16,
+  "equipo": "Troyes",
+  "escudo": "https://crests.football-data.org/531.png",
+  "pj": 12,
+  "g": 3,
+  "e": 2,
+  "p": 7,
+  "gf": 11,
+  "gc": 22,
   "pts": 11,
   "forma": ""
  },
@@ -228,8 +228,8 @@
   "g": 0,
   "e": 2,
   "p": 10,
-  "gf": 10,
-  "gc": 26,
+  "gf": 11,
+  "gc": 28,
   "pts": 2,
   "forma": ""
  }

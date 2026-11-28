@@ -34,7 +34,7 @@
  {
   "id": 558518,
   "utc": "2026-11-28T19:45:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 13,
   "sede": "",
@@ -43,7 +43,7 @@
   "visita": "Genoa",
   "idLocal": 108,
   "idVisita": 107,
-  "golesLocal": 3,
+  "golesLocal": 4,
   "golesVisita": 0,
   "comp": "SA"
  }

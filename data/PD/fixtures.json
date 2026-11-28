@@ -2,7 +2,7 @@
  {
   "id": 564760,
   "utc": "2026-11-28T13:00:00Z",
-  "estado": "NS",
+  "estado": "FT",
   "minuto": null,
   "jornada": 14,
   "sede": "",
@@ -11,14 +11,14 @@
   "visita": "Rayo Vallecano",
   "idLocal": 90,
   "idVisita": 87,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 0,
+  "golesVisita": 1,
   "comp": "PD"
  },
  {
   "id": 564767,
   "utc": "2026-11-28T15:15:00Z",
-  "estado": "NS",
+  "estado": "FT",
   "minuto": null,
   "jornada": 14,
   "sede": "",
@@ -27,14 +27,14 @@
   "visita": "Athletic",
   "idLocal": 84,
   "idVisita": 77,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 3,
+  "golesVisita": 4,
   "comp": "PD"
  },
  {
   "id": 564759,
   "utc": "2026-11-28T17:30:00Z",
-  "estado": "NS",
+  "estado": "FT",
   "minuto": null,
   "jornada": 14,
   "sede": "",
@@ -43,14 +43,14 @@
   "visita": "Atleti",
   "idLocal": 285,
   "idVisita": 78,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 2,
+  "golesVisita": 3,
   "comp": "PD"
  },
  {
   "id": 564762,
   "utc": "2026-11-28T20:00:00Z",
-  "estado": "NS",
+  "estado": "FT",
   "minuto": null,
   "jornada": 14,
   "sede": "",
@@ -59,8 +59,8 @@
   "visita": "Alavés",
   "idLocal": 86,
   "idVisita": 263,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 1,
+  "golesVisita": 2,
   "comp": "PD"
  }
 ]
