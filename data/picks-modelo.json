@@ -2413,9 +2413,9 @@
   "k": "1X2::H",
   "p": 0.4781,
   "registradoEl": "2026-11-19T03:54:44.104Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 0,
+  "gv": 4,
+  "ok": false
  },
  {
   "fixId": 560655,
@@ -2426,9 +2426,9 @@
   "k": "DO::12",
   "p": 0.771,
   "registradoEl": "2026-11-19T03:54:44.104Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 0,
+  "gv": 4,
+  "ok": true
  },
  {
   "fixId": 560655,
@@ -2439,9 +2439,9 @@
   "k": "OU::O|1.5",
   "p": 0.8488,
   "registradoEl": "2026-11-19T03:54:44.104Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 0,
+  "gv": 4,
+  "ok": true
  },
  {
   "fixId": 560655,
@@ -2452,9 +2452,9 @@
   "k": "AA::S",
   "p": 0.6521,
   "registradoEl": "2026-11-19T03:54:44.104Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 0,
+  "gv": 4,
+  "ok": false
  },
  {
   "fixId": 560655,
@@ -2465,9 +2465,9 @@
   "k": "PA::NV",
   "p": 0.8491,
   "registradoEl": "2026-11-19T03:54:44.104Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 0,
+  "gv": 4,
+  "ok": false
  },
  {
   "fixId": 565867,
@@ -2478,9 +2478,9 @@
   "k": "1X2::H",
   "p": 0.5495,
   "registradoEl": "2026-11-19T03:54:44.105Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 565867,
@@ -2491,9 +2491,9 @@
   "k": "DO::1X",
   "p": 0.799,
   "registradoEl": "2026-11-19T03:54:44.105Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 565867,
@@ -2504,9 +2504,9 @@
   "k": "OU::U|3.5",
   "p": 0.7394,
   "registradoEl": "2026-11-19T03:54:44.105Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 565867,
@@ -2517,9 +2517,9 @@
   "k": "AA::N",
   "p": 0.5106,
   "registradoEl": "2026-11-19T03:54:44.105Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": false
  },
  {
   "fixId": 565867,
@@ -2530,9 +2530,9 @@
   "k": "PA::NV",
   "p": 0.8122,
   "registradoEl": "2026-11-19T03:54:44.105Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 559616,

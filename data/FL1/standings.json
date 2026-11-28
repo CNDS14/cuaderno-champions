@@ -79,6 +79,19 @@
  },
  {
   "pos": 7,
+  "equipo": "RC Lens",
+  "escudo": "https://crests.football-data.org/546.png",
+  "pj": 12,
+  "g": 5,
+  "e": 2,
+  "p": 5,
+  "gf": 21,
+  "gc": 18,
+  "pts": 17,
+  "forma": ""
+ },
+ {
+  "pos": 8,
   "equipo": "Nice",
   "escudo": "https://crests.football-data.org/522.png",
   "pj": 11,
@@ -91,7 +104,7 @@
   "forma": ""
  },
  {
-  "pos": 8,
+  "pos": 9,
   "equipo": "Monaco",
   "escudo": "https://crests.football-data.org/548.png",
   "pj": 11,
@@ -104,7 +117,7 @@
   "forma": ""
  },
  {
-  "pos": 9,
+  "pos": 10,
   "equipo": "Stade Rennais",
   "escudo": "https://crests.football-data.org/529.png",
   "pj": 11,
@@ -117,7 +130,7 @@
   "forma": ""
  },
  {
-  "pos": 10,
+  "pos": 11,
   "equipo": "Lorient",
   "escudo": "https://crests.football-data.org/525.png",
   "pj": 11,
@@ -127,19 +140,6 @@
   "gf": 10,
   "gc": 9,
   "pts": 16,
-  "forma": ""
- },
- {
-  "pos": 11,
-  "equipo": "RC Lens",
-  "escudo": "https://crests.football-data.org/546.png",
-  "pj": 11,
-  "g": 4,
-  "e": 2,
-  "p": 5,
-  "gf": 18,
-  "gc": 16,
-  "pts": 14,
   "forma": ""
  },
  {
@@ -158,7 +158,7 @@
  {
   "pos": 13,
   "equipo": "Le Mans",
-  "escudo": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
+  "escudo": "https://crests.football-data.org/535.png",
   "pj": 11,
   "g": 2,
   "e": 5,
@@ -211,12 +211,12 @@
   "pos": 17,
   "equipo": "Angers SCO",
   "escudo": "https://crests.football-data.org/532.png",
-  "pj": 11,
+  "pj": 12,
   "g": 2,
   "e": 2,
-  "p": 7,
-  "gf": 9,
-  "gc": 23,
+  "p": 8,
+  "gf": 11,
+  "gc": 26,
   "pts": 8,
   "forma": ""
  },

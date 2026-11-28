@@ -14,6 +14,19 @@
  },
  {
   "pos": 2,
+  "equipo": "Atleti",
+  "escudo": "https://crests.football-data.org/78.png",
+  "pj": 14,
+  "g": 11,
+  "e": 1,
+  "p": 2,
+  "gf": 28,
+  "gc": 10,
+  "pts": 34,
+  "forma": ""
+ },
+ {
+  "pos": 3,
   "equipo": "Real Madrid",
   "escudo": "https://crests.football-data.org/86.png",
   "pj": 13,
@@ -26,28 +39,15 @@
   "forma": ""
  },
  {
-  "pos": 3,
-  "equipo": "Atleti",
-  "escudo": "https://crests.football-data.org/78.png",
-  "pj": 13,
-  "g": 10,
-  "e": 1,
-  "p": 2,
-  "gf": 26,
-  "gc": 10,
-  "pts": 31,
-  "forma": ""
- },
- {
   "pos": 4,
   "equipo": "Real Betis",
   "escudo": "https://crests.football-data.org/90.png",
-  "pj": 13,
+  "pj": 14,
   "g": 8,
   "e": 3,
-  "p": 2,
+  "p": 3,
   "gf": 21,
-  "gc": 16,
+  "gc": 17,
   "pts": 27,
   "forma": ""
  },
@@ -79,6 +79,19 @@
  },
  {
   "pos": 7,
+  "equipo": "Athletic",
+  "escudo": "https://crests.football-data.org/77.png",
+  "pj": 13,
+  "g": 5,
+  "e": 4,
+  "p": 4,
+  "gf": 19,
+  "gc": 15,
+  "pts": 19,
+  "forma": ""
+ },
+ {
+  "pos": 8,
   "equipo": "Sevilla FC",
   "escudo": "https://crests.football-data.org/559.png",
   "pj": 13,
@@ -88,19 +101,6 @@
   "gf": 18,
   "gc": 20,
   "pts": 19,
-  "forma": ""
- },
- {
-  "pos": 8,
-  "equipo": "Athletic",
-  "escudo": "https://crests.football-data.org/77.png",
-  "pj": 12,
-  "g": 4,
-  "e": 4,
-  "p": 4,
-  "gf": 15,
-  "gc": 12,
-  "pts": 16,
   "forma": ""
  },
  {
@@ -157,6 +157,19 @@
  },
  {
   "pos": 13,
+  "equipo": "Rayo Vallecano",
+  "escudo": "https://crests.football-data.org/87.png",
+  "pj": 13,
+  "g": 4,
+  "e": 3,
+  "p": 6,
+  "gf": 16,
+  "gc": 22,
+  "pts": 15,
+  "forma": ""
+ },
+ {
+  "pos": 14,
   "equipo": "Osasuna",
   "escudo": "https://crests.football-data.org/79.png",
   "pj": 13,
@@ -169,7 +182,7 @@
   "forma": ""
  },
  {
-  "pos": 14,
+  "pos": 15,
   "equipo": "Celta",
   "escudo": "https://crests.football-data.org/558.png",
   "pj": 13,
@@ -182,7 +195,7 @@
   "forma": ""
  },
  {
-  "pos": 15,
+  "pos": 16,
   "equipo": "Levante",
   "escudo": "https://crests.football-data.org/88.png",
   "pj": 14,
@@ -191,19 +204,6 @@
   "p": 6,
   "gf": 18,
   "gc": 25,
-  "pts": 12,
-  "forma": ""
- },
- {
-  "pos": 16,
-  "equipo": "Rayo Vallecano",
-  "escudo": "https://crests.football-data.org/87.png",
-  "pj": 12,
-  "g": 3,
-  "e": 3,
-  "p": 6,
-  "gf": 15,
-  "gc": 22,
   "pts": 12,
   "forma": ""
  },
@@ -237,12 +237,12 @@
   "pos": 19,
   "equipo": "Elche",
   "escudo": "https://crests.football-data.org/285.png",
-  "pj": 13,
+  "pj": 14,
   "g": 2,
   "e": 5,
-  "p": 6,
+  "p": 7,
   "gf": 15,
-  "gc": 21,
+  "gc": 23,
   "pts": 11,
   "forma": ""
  },
@@ -250,12 +250,12 @@
   "pos": 20,
   "equipo": "Málaga",
   "escudo": "https://crests.football-data.org/84.png",
-  "pj": 13,
+  "pj": 14,
   "g": 0,
   "e": 5,
-  "p": 8,
-  "gf": 9,
-  "gc": 24,
+  "p": 9,
+  "gf": 12,
+  "gc": 28,
   "pts": 5,
   "forma": ""
  }
