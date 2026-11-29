@@ -198,17 +198,30 @@
   "pos": 16,
   "equipo": "Fiorentina",
   "escudo": "https://crests.football-data.org/99.png",
-  "pj": 12,
+  "pj": 13,
   "g": 2,
   "e": 3,
-  "p": 7,
+  "p": 8,
   "gf": 17,
-  "gc": 28,
+  "gc": 29,
   "pts": 9,
   "forma": ""
  },
  {
   "pos": 17,
+  "equipo": "Udinese",
+  "escudo": "https://crests.football-data.org/115.png",
+  "pj": 13,
+  "g": 2,
+  "e": 3,
+  "p": 8,
+  "gf": 14,
+  "gc": 26,
+  "pts": 9,
+  "forma": ""
+ },
+ {
+  "pos": 18,
   "equipo": "Sassuolo",
   "escudo": "https://crests.football-data.org/471.png",
   "pj": 12,
@@ -221,7 +234,7 @@
   "forma": ""
  },
  {
-  "pos": 18,
+  "pos": 19,
   "equipo": "Parma",
   "escudo": "https://crests.football-data.org/112.png",
   "pj": 13,
@@ -234,7 +247,7 @@
   "forma": ""
  },
  {
-  "pos": 19,
+  "pos": 20,
   "equipo": "Venezia FC",
   "escudo": "https://crests.football-data.org/454.png",
   "pj": 13,
@@ -244,19 +257,6 @@
   "gf": 8,
   "gc": 25,
   "pts": 7,
-  "forma": ""
- },
- {
-  "pos": 20,
-  "equipo": "Udinese",
-  "escudo": "https://crests.football-data.org/115.png",
-  "pj": 12,
-  "g": 1,
-  "e": 3,
-  "p": 8,
-  "gf": 13,
-  "gc": 26,
-  "pts": 6,
   "forma": ""
  }
 ]
