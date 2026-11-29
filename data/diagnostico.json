@@ -1,13 +1,18 @@
 {
  "fuentes": {
   "calendarioYTabla": "football-data.org (gratis, temporada en curso)",
-  "cuotas": "the-odds-api.com · 82/450 créditos este mes",
+  "cuotas": "the-odds-api.com · 84/450 créditos este mes",
   "estadisticas": "API-Football"
  },
  "avisos": [
-  "Sin calificacion para Angers SCO o Lens: no registro picks de ese partido.",
-  "Sin calificacion para Le Mans o Lille: no registro picks de ese partido.",
-  "Sin calificacion para Nice o Troyes: no registro picks de ese partido."
+  "1 partido(s) por jugar sin cuotas emparejadas (nombres distintos entre fuentes).",
+  "Sin calificacion para Deportivo o Barcelona: no registro picks de ese partido.",
+  "Sin calificacion para Real Sociedad o Sevilla FC: no registro picks de ese partido.",
+  "Sin calificacion para Brighton Hove o Newcastle: no registro picks de ese partido.",
+  "Sin calificacion para Crystal Palace o Hull City: no registro picks de ese partido.",
+  "Sin calificacion para Como 1907 o Juventus: no registro picks de ese partido.",
+  "Sin calificacion para Toulouse o Stade Rennais: no registro picks de ese partido.",
+  "Sin calificacion para Olympique Lyon o Monaco: no registro picks de ese partido."
  ],
  "errores": []
 }
