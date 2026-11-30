@@ -53,19 +53,6 @@
  },
  {
   "pos": 5,
-  "equipo": "Olympique Lyon",
-  "escudo": "https://crests.football-data.org/523.png",
-  "pj": 12,
-  "g": 6,
-  "e": 3,
-  "p": 3,
-  "gf": 17,
-  "gc": 10,
-  "pts": 21,
-  "forma": ""
- },
- {
-  "pos": 6,
   "equipo": "Lille",
   "escudo": "https://crests.football-data.org/521.png",
   "pj": 12,
@@ -78,7 +65,7 @@
   "forma": ""
  },
  {
-  "pos": 7,
+  "pos": 6,
   "equipo": "Nice",
   "escudo": "https://crests.football-data.org/522.png",
   "pj": 12,
@@ -91,16 +78,29 @@
   "forma": ""
  },
  {
+  "pos": 7,
+  "equipo": "Olympique Lyon",
+  "escudo": "https://crests.football-data.org/523.png",
+  "pj": 12,
+  "g": 6,
+  "e": 2,
+  "p": 4,
+  "gf": 17,
+  "gc": 12,
+  "pts": 20,
+  "forma": ""
+ },
+ {
   "pos": 8,
   "equipo": "Monaco",
   "escudo": "https://crests.football-data.org/548.png",
   "pj": 12,
-  "g": 4,
-  "e": 6,
+  "g": 5,
+  "e": 5,
   "p": 2,
-  "gf": 15,
+  "gf": 17,
   "gc": 13,
-  "pts": 18,
+  "pts": 20,
   "forma": ""
  },
  {
