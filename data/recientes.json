@@ -288,22 +288,6 @@
   "comp": "CL"
  },
  {
-  "id": 564757,
-  "utc": "2026-11-23T20:00:00Z",
-  "estado": "FT",
-  "minuto": null,
-  "jornada": 13,
-  "sede": "",
-  "arbitro": "Francisco Hernández Maeso",
-  "local": "Levante",
-  "visita": "Elche",
-  "idLocal": 88,
-  "idVisita": 285,
-  "golesLocal": 1,
-  "golesVisita": 1,
-  "comp": "PD"
- },
- {
   "id": 564765,
   "utc": "2026-11-27T20:00:00Z",
   "estado": "FT",
@@ -462,22 +446,6 @@
   "golesLocal": 0,
   "golesVisita": 0,
   "comp": "PD"
- },
- {
-  "id": 560649,
-  "utc": "2026-11-23T20:00:00Z",
-  "estado": "FT",
-  "minuto": null,
-  "jornada": 11,
-  "sede": "",
-  "arbitro": "Craig Pawson",
-  "local": "Brentford",
-  "visita": "Everton",
-  "idLocal": 402,
-  "idVisita": 62,
-  "golesLocal": 4,
-  "golesVisita": 0,
-  "comp": "PL"
  },
  {
   "id": 560658,
@@ -640,20 +608,20 @@
   "comp": "PL"
  },
  {
-  "id": 558519,
-  "utc": "2026-11-23T19:45:00Z",
+  "id": 560668,
+  "utc": "2026-12-01T20:00:00Z",
   "estado": "FT",
   "minuto": null,
-  "jornada": 12,
+  "jornada": 13,
   "sede": "",
-  "arbitro": "Daniele Doveri",
-  "local": "Monza",
-  "visita": "Fiorentina",
-  "idLocal": 5911,
-  "idVisita": 99,
-  "golesLocal": 3,
+  "arbitro": "Andrew Kitchen",
+  "local": "Coventry City",
+  "visita": "Ipswich Town",
+  "idLocal": 1076,
+  "idVisita": 349,
+  "golesLocal": 2,
   "golesVisita": 0,
-  "comp": "SA"
+  "comp": "PL"
  },
  {
   "id": 558515,
