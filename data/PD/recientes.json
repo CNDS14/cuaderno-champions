@@ -158,5 +158,37 @@
   "golesLocal": 0,
   "golesVisita": 0,
   "comp": "PD"
+ },
+ {
+  "id": 564855,
+  "utc": "2026-12-02T18:00:00Z",
+  "estado": "FT",
+  "minuto": null,
+  "jornada": 23,
+  "sede": "",
+  "arbitro": "José Sánchez Martínez",
+  "local": "Real Sociedad",
+  "visita": "Real Madrid",
+  "idLocal": 92,
+  "idVisita": 86,
+  "golesLocal": 0,
+  "golesVisita": 4,
+  "comp": "PD"
+ },
+ {
+  "id": 564857,
+  "utc": "2026-12-02T20:30:00Z",
+  "estado": "FT",
+  "minuto": null,
+  "jornada": 23,
+  "sede": "",
+  "arbitro": "José Munuera Montero",
+  "local": "Barça",
+  "visita": "Atleti",
+  "idLocal": 81,
+  "idVisita": 78,
+  "golesLocal": 2,
+  "golesVisita": 1,
+  "comp": "PD"
  }
 ]

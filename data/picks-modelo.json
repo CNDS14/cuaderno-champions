@@ -1,5 +1,330 @@
 [
  {
+  "fixId": 559595,
+  "partido": "Nice vs Lens",
+  "utc": "2026-12-12T19:45:00Z",
+  "grupo": "Resultado",
+  "etiqueta": "Lens gana",
+  "k": "1X2::A",
+  "p": 0.5372,
+  "registradoEl": "2026-12-03T15:42:48.334Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 559595,
+  "partido": "Nice vs Lens",
+  "utc": "2026-12-12T19:45:00Z",
+  "grupo": "Doble oportunidad",
+  "etiqueta": "Empate o Lens",
+  "k": "DO::X2",
+  "p": 0.7821,
+  "registradoEl": "2026-12-03T15:42:48.334Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 559595,
+  "partido": "Nice vs Lens",
+  "utc": "2026-12-12T19:45:00Z",
+  "grupo": "Total de goles",
+  "etiqueta": "Más de 1.5",
+  "k": "OU::O|1.5",
+  "p": 0.7607,
+  "registradoEl": "2026-12-03T15:42:48.334Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 559595,
+  "partido": "Nice vs Lens",
+  "utc": "2026-12-12T19:45:00Z",
+  "grupo": "Ambos anotan",
+  "etiqueta": "Ambos anotan — Sí",
+  "k": "AA::S",
+  "p": 0.5258,
+  "registradoEl": "2026-12-03T15:42:48.334Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 559595,
+  "partido": "Nice vs Lens",
+  "utc": "2026-12-12T19:45:00Z",
+  "grupo": "Portería a cero",
+  "etiqueta": "Nice recibe gol",
+  "k": "PA::NL",
+  "p": 0.8213,
+  "registradoEl": "2026-12-03T15:42:48.334Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 558492,
+  "partido": "Lecce vs Sassuolo",
+  "utc": "2026-12-12T17:00:00Z",
+  "grupo": "Resultado",
+  "etiqueta": "Sassuolo gana",
+  "k": "1X2::A",
+  "p": 0.4766,
+  "registradoEl": "2026-12-03T15:42:48.331Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 558492,
+  "partido": "Lecce vs Sassuolo",
+  "utc": "2026-12-12T17:00:00Z",
+  "grupo": "Doble oportunidad",
+  "etiqueta": "Empate o Sassuolo",
+  "k": "DO::X2",
+  "p": 0.7677,
+  "registradoEl": "2026-12-03T15:42:48.331Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 558492,
+  "partido": "Lecce vs Sassuolo",
+  "utc": "2026-12-12T17:00:00Z",
+  "grupo": "Total de goles",
+  "etiqueta": "Menos de 3.5",
+  "k": "OU::U|3.5",
+  "p": 0.8281,
+  "registradoEl": "2026-12-03T15:42:48.331Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 558492,
+  "partido": "Lecce vs Sassuolo",
+  "utc": "2026-12-12T17:00:00Z",
+  "grupo": "Ambos anotan",
+  "etiqueta": "Ambos anotan — No",
+  "k": "AA::N",
+  "p": 0.5814,
+  "registradoEl": "2026-12-03T15:42:48.331Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 558492,
+  "partido": "Lecce vs Sassuolo",
+  "utc": "2026-12-12T17:00:00Z",
+  "grupo": "Portería a cero",
+  "etiqueta": "Lecce recibe gol",
+  "k": "PA::NL",
+  "p": 0.733,
+  "registradoEl": "2026-12-03T15:42:48.331Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 559596,
+  "partido": "Paris Saint-Germain vs Paris FC",
+  "utc": "2026-12-12T16:15:00Z",
+  "grupo": "Resultado",
+  "etiqueta": "Paris Saint-Germain gana",
+  "k": "1X2::H",
+  "p": 0.6205,
+  "registradoEl": "2026-12-03T15:42:48.334Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 559596,
+  "partido": "Paris Saint-Germain vs Paris FC",
+  "utc": "2026-12-12T16:15:00Z",
+  "grupo": "Doble oportunidad",
+  "etiqueta": "Paris Saint-Germain o empate",
+  "k": "DO::1X",
+  "p": 0.8337,
+  "registradoEl": "2026-12-03T15:42:48.334Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 559596,
+  "partido": "Paris Saint-Germain vs Paris FC",
+  "utc": "2026-12-12T16:15:00Z",
+  "grupo": "Total de goles",
+  "etiqueta": "Más de 1.5",
+  "k": "OU::O|1.5",
+  "p": 0.802,
+  "registradoEl": "2026-12-03T15:42:48.334Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 559596,
+  "partido": "Paris Saint-Germain vs Paris FC",
+  "utc": "2026-12-12T16:15:00Z",
+  "grupo": "Ambos anotan",
+  "etiqueta": "Ambos anotan — Sí",
+  "k": "AA::S",
+  "p": 0.5376,
+  "registradoEl": "2026-12-03T15:42:48.334Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 559596,
+  "partido": "Paris Saint-Germain vs Paris FC",
+  "utc": "2026-12-12T16:15:00Z",
+  "grupo": "Portería a cero",
+  "etiqueta": "Paris FC recibe gol",
+  "k": "PA::NV",
+  "p": 0.8691,
+  "registradoEl": "2026-12-03T15:42:48.334Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 565886,
+  "partido": "Stuttgart vs Union Berlin",
+  "utc": "2026-12-12T14:30:00Z",
+  "grupo": "Resultado",
+  "etiqueta": "Stuttgart gana",
+  "k": "1X2::H",
+  "p": 0.6641,
+  "registradoEl": "2026-12-03T15:42:48.332Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 565886,
+  "partido": "Stuttgart vs Union Berlin",
+  "utc": "2026-12-12T14:30:00Z",
+  "grupo": "Doble oportunidad",
+  "etiqueta": "Stuttgart o empate",
+  "k": "DO::1X",
+  "p": 0.8533,
+  "registradoEl": "2026-12-03T15:42:48.332Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 565886,
+  "partido": "Stuttgart vs Union Berlin",
+  "utc": "2026-12-12T14:30:00Z",
+  "grupo": "Total de goles",
+  "etiqueta": "Más de 1.5",
+  "k": "OU::O|1.5",
+  "p": 0.8454,
+  "registradoEl": "2026-12-03T15:42:48.332Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 565886,
+  "partido": "Stuttgart vs Union Berlin",
+  "utc": "2026-12-12T14:30:00Z",
+  "grupo": "Ambos anotan",
+  "etiqueta": "Ambos anotan — Sí",
+  "k": "AA::S",
+  "p": 0.5725,
+  "registradoEl": "2026-12-03T15:42:48.332Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 565886,
+  "partido": "Stuttgart vs Union Berlin",
+  "utc": "2026-12-12T14:30:00Z",
+  "grupo": "Portería a cero",
+  "etiqueta": "Union Berlin recibe gol",
+  "k": "PA::NV",
+  "p": 0.9008,
+  "registradoEl": "2026-12-03T15:42:48.332Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 565887,
+  "partido": "Dortmund vs Augsburg",
+  "utc": "2026-12-12T14:30:00Z",
+  "grupo": "Resultado",
+  "etiqueta": "Dortmund gana",
+  "k": "1X2::H",
+  "p": 0.6616,
+  "registradoEl": "2026-12-03T15:42:48.332Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 565887,
+  "partido": "Dortmund vs Augsburg",
+  "utc": "2026-12-12T14:30:00Z",
+  "grupo": "Doble oportunidad",
+  "etiqueta": "Dortmund o empate",
+  "k": "DO::1X",
+  "p": 0.8647,
+  "registradoEl": "2026-12-03T15:42:48.332Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 565887,
+  "partido": "Dortmund vs Augsburg",
+  "utc": "2026-12-12T14:30:00Z",
+  "grupo": "Total de goles",
+  "etiqueta": "Más de 1.5",
+  "k": "OU::O|1.5",
+  "p": 0.7893,
+  "registradoEl": "2026-12-03T15:42:48.332Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 565887,
+  "partido": "Dortmund vs Augsburg",
+  "utc": "2026-12-12T14:30:00Z",
+  "grupo": "Ambos anotan",
+  "etiqueta": "Ambos anotan — No",
+  "k": "AA::N",
+  "p": 0.5053,
+  "registradoEl": "2026-12-03T15:42:48.332Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 565887,
+  "partido": "Dortmund vs Augsburg",
+  "utc": "2026-12-12T14:30:00Z",
+  "grupo": "Portería a cero",
+  "etiqueta": "Augsburg recibe gol",
+  "k": "PA::NV",
+  "p": 0.8752,
+  "registradoEl": "2026-12-03T15:42:48.332Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
   "fixId": 559602,
   "partido": "Auxerre vs Toulouse",
   "utc": "2026-12-11T19:45:00Z",
@@ -2803,9 +3128,9 @@
   "k": "1X2::H",
   "p": 0.7407,
   "registradoEl": "2026-11-24T00:39:22.614Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 564857,
@@ -2816,9 +3141,9 @@
   "k": "DO::1X",
   "p": 0.8938,
   "registradoEl": "2026-11-24T00:39:22.614Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 564857,
@@ -2829,9 +3154,9 @@
   "k": "OU::O|1.5",
   "p": 0.8844,
   "registradoEl": "2026-11-24T00:39:22.614Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 564857,
@@ -2842,9 +3167,9 @@
   "k": "AA::S",
   "p": 0.5804,
   "registradoEl": "2026-11-24T00:39:22.614Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 564857,
@@ -2855,9 +3180,9 @@
   "k": "PA::NV",
   "p": 0.9341,
   "registradoEl": "2026-11-24T00:39:22.614Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 560666,
@@ -2868,9 +3193,9 @@
   "k": "1X2::H",
   "p": 0.4405,
   "registradoEl": "2026-11-24T00:39:22.616Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 560666,
@@ -2881,9 +3206,9 @@
   "k": "DO::12",
   "p": 0.7338,
   "registradoEl": "2026-11-24T00:39:22.616Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 560666,
@@ -2894,9 +3219,9 @@
   "k": "OU::O|1.5",
   "p": 0.7404,
   "registradoEl": "2026-11-24T00:39:22.616Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 560666,
@@ -2907,9 +3232,9 @@
   "k": "AA::S",
   "p": 0.5304,
   "registradoEl": "2026-11-24T00:39:22.616Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 560666,
@@ -2920,9 +3245,9 @@
   "k": "PA::NV",
   "p": 0.7698,
   "registradoEl": "2026-11-24T00:39:22.616Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 560667,
@@ -2933,9 +3258,9 @@
   "k": "1X2::A",
   "p": 0.5271,
   "registradoEl": "2026-11-24T00:39:22.616Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 1,
+  "gv": 1,
+  "ok": false
  },
  {
   "fixId": 560667,
@@ -2946,9 +3271,9 @@
   "k": "DO::X2",
   "p": 0.7846,
   "registradoEl": "2026-11-24T00:39:22.616Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 1,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 560667,
@@ -2959,9 +3284,9 @@
   "k": "OU::U|3.5",
   "p": 0.7516,
   "registradoEl": "2026-11-24T00:39:22.616Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 1,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 560667,
@@ -2972,9 +3297,9 @@
   "k": "AA::N",
   "p": 0.5137,
   "registradoEl": "2026-11-24T00:39:22.616Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 1,
+  "gv": 1,
+  "ok": false
  },
  {
   "fixId": 560667,
@@ -2985,9 +3310,9 @@
   "k": "PA::NL",
   "p": 0.7979,
   "registradoEl": "2026-11-24T00:39:22.616Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 1,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 560670,
@@ -2998,9 +3323,9 @@
   "k": "1X2::H",
   "p": 0.4136,
   "registradoEl": "2026-11-24T00:39:22.616Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 560670,
@@ -3011,9 +3336,9 @@
   "k": "DO::12",
   "p": 0.7707,
   "registradoEl": "2026-11-24T00:39:22.616Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 560670,
@@ -3024,9 +3349,9 @@
   "k": "OU::O|1.5",
   "p": 0.8628,
   "registradoEl": "2026-11-24T00:39:22.616Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 560670,
@@ -3037,9 +3362,9 @@
   "k": "AA::S",
   "p": 0.679,
   "registradoEl": "2026-11-24T00:39:22.616Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 560670,
@@ -3050,9 +3375,9 @@
   "k": "PA::NV",
   "p": 0.8346,
   "registradoEl": "2026-11-24T00:39:22.616Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 560663,
@@ -3063,9 +3388,9 @@
   "k": "1X2::H",
   "p": 0.5654,
   "registradoEl": "2026-11-24T00:39:22.615Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 560663,
@@ -3076,9 +3401,9 @@
   "k": "DO::1X",
   "p": 0.7989,
   "registradoEl": "2026-11-24T00:39:22.615Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 560663,
@@ -3089,9 +3414,9 @@
   "k": "OU::O|1.5",
   "p": 0.7795,
   "registradoEl": "2026-11-24T00:39:22.615Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 560663,
@@ -3102,9 +3427,9 @@
   "k": "AA::S",
   "p": 0.5367,
   "registradoEl": "2026-11-24T00:39:22.615Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 560663,
@@ -3115,9 +3440,9 @@
   "k": "PA::NV",
   "p": 0.8408,
   "registradoEl": "2026-11-24T00:39:22.615Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 560665,
@@ -3128,9 +3453,9 @@
   "k": "1X2::H",
   "p": 0.5648,
   "registradoEl": "2026-11-24T00:39:22.616Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 560665,
@@ -3141,9 +3466,9 @@
   "k": "DO::1X",
   "p": 0.7859,
   "registradoEl": "2026-11-24T00:39:22.616Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 560665,
@@ -3154,9 +3479,9 @@
   "k": "OU::O|1.5",
   "p": 0.8262,
   "registradoEl": "2026-11-24T00:39:22.616Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 560665,
@@ -3167,9 +3492,9 @@
   "k": "AA::S",
   "p": 0.5963,
   "registradoEl": "2026-11-24T00:39:22.616Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 560665,
@@ -3180,9 +3505,9 @@
   "k": "PA::NV",
   "p": 0.8644,
   "registradoEl": "2026-11-24T00:39:22.616Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 558510,
