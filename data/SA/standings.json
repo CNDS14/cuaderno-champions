@@ -16,12 +16,12 @@
   "pos": 2,
   "equipo": "Roma",
   "escudo": "https://crests.football-data.org/100.png",
-  "pj": 13,
+  "pj": 14,
   "g": 10,
   "e": 3,
-  "p": 0,
+  "p": 1,
   "gf": 40,
-  "gc": 11,
+  "gc": 12,
   "pts": 33,
   "forma": ""
  },
@@ -79,6 +79,19 @@
  },
  {
   "pos": 7,
+  "equipo": "Bologna",
+  "escudo": "https://crests.football-data.org/103.png",
+  "pj": 14,
+  "g": 6,
+  "e": 4,
+  "p": 4,
+  "gf": 18,
+  "gc": 15,
+  "pts": 22,
+  "forma": ""
+ },
+ {
+  "pos": 8,
   "equipo": "Juventus",
   "escudo": "https://crests.football-data.org/109.png",
   "pj": 13,
@@ -91,7 +104,7 @@
   "forma": ""
  },
  {
-  "pos": 8,
+  "pos": 9,
   "equipo": "Napoli",
   "escudo": "https://crests.football-data.org/113.png",
   "pj": 13,
@@ -100,19 +113,6 @@
   "p": 4,
   "gf": 19,
   "gc": 14,
-  "pts": 19,
-  "forma": ""
- },
- {
-  "pos": 9,
-  "equipo": "Bologna",
-  "escudo": "https://crests.football-data.org/103.png",
-  "pj": 13,
-  "g": 5,
-  "e": 4,
-  "p": 4,
-  "gf": 17,
-  "gc": 15,
   "pts": 19,
   "forma": ""
  },

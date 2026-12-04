@@ -290,7 +290,7 @@
  {
   "id": 564770,
   "utc": "2026-12-04T20:00:00Z",
-  "estado": "NS",
+  "estado": "LIVE",
   "minuto": null,
   "jornada": 15,
   "sede": "",
@@ -299,8 +299,8 @@
   "visita": "Espanyol",
   "idLocal": 263,
   "idVisita": 80,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 1,
+  "golesVisita": 1,
   "comp": "PD"
  },
  {
@@ -610,7 +610,7 @@
  {
   "id": 558502,
   "utc": "2026-12-04T19:45:00Z",
-  "estado": "NS",
+  "estado": "LIVE",
   "minuto": null,
   "jornada": 14,
   "sede": "",
@@ -619,8 +619,8 @@
   "visita": "Roma",
   "idLocal": 103,
   "idVisita": 100,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 1,
+  "golesVisita": 0,
   "comp": "SA"
  },
  {
@@ -630,7 +630,7 @@
   "minuto": null,
   "jornada": 12,
   "sede": "",
-  "arbitro": null,
+  "arbitro": "Christian Dingert",
   "local": "Bayern",
   "visita": "SC Paderborn",
   "idLocal": 5,
@@ -642,7 +642,7 @@
  {
   "id": 559609,
   "utc": "2026-12-04T19:45:00Z",
-  "estado": "NS",
+  "estado": "LIVE",
   "minuto": null,
   "jornada": 13,
   "sede": "",
@@ -651,8 +651,8 @@
   "visita": "PSG",
   "idLocal": 511,
   "idVisita": 524,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 0,
+  "golesVisita": 2,
   "comp": "FL1"
  }
 ]

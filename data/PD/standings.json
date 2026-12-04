@@ -79,6 +79,19 @@
  },
  {
   "pos": 7,
+  "equipo": "Alavés",
+  "escudo": "https://crests.football-data.org/263.png",
+  "pj": 15,
+  "g": 5,
+  "e": 5,
+  "p": 5,
+  "gf": 21,
+  "gc": 20,
+  "pts": 20,
+  "forma": ""
+ },
+ {
+  "pos": 8,
   "equipo": "Santander",
   "escudo": "https://crests.football-data.org/5335.png",
   "pj": 14,
@@ -91,7 +104,7 @@
   "forma": ""
  },
  {
-  "pos": 8,
+  "pos": 9,
   "equipo": "Athletic",
   "escudo": "https://crests.football-data.org/77.png",
   "pj": 13,
@@ -100,19 +113,6 @@
   "p": 4,
   "gf": 19,
   "gc": 15,
-  "pts": 19,
-  "forma": ""
- },
- {
-  "pos": 9,
-  "equipo": "Alavés",
-  "escudo": "https://crests.football-data.org/263.png",
-  "pj": 14,
-  "g": 5,
-  "e": 4,
-  "p": 5,
-  "gf": 20,
-  "gc": 19,
   "pts": 19,
   "forma": ""
  },
@@ -133,13 +133,13 @@
   "pos": 11,
   "equipo": "Espanyol",
   "escudo": "https://crests.football-data.org/80.png",
-  "pj": 14,
+  "pj": 15,
   "g": 4,
-  "e": 4,
+  "e": 5,
   "p": 6,
-  "gf": 14,
-  "gc": 14,
-  "pts": 16,
+  "gf": 15,
+  "gc": 15,
+  "pts": 17,
   "forma": ""
  },
  {
