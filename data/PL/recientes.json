@@ -302,5 +302,21 @@
   "golesLocal": 0,
   "golesVisita": 0,
   "comp": "PL"
+ },
+ {
+  "id": 560662,
+  "utc": "2026-12-03T20:00:00Z",
+  "estado": "FT",
+  "minuto": null,
+  "jornada": 13,
+  "sede": "",
+  "arbitro": "Paul Tierney",
+  "local": "Tottenham",
+  "visita": "Fulham",
+  "idLocal": 73,
+  "idVisita": 63,
+  "golesLocal": 1,
+  "golesVisita": 1,
+  "comp": "PL"
  }
 ]
