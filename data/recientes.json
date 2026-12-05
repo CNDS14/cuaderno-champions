@@ -192,6 +192,22 @@
   "comp": "PD"
  },
  {
+  "id": 564770,
+  "utc": "2026-12-04T20:00:00Z",
+  "estado": "FT",
+  "minuto": null,
+  "jornada": 15,
+  "sede": "",
+  "arbitro": "Alejandro Hernández Hernández",
+  "local": "Alavés",
+  "visita": "Espanyol",
+  "idLocal": 263,
+  "idVisita": 80,
+  "golesLocal": 2,
+  "golesVisita": 2,
+  "comp": "PD"
+ },
+ {
   "id": 560658,
   "utc": "2026-11-27T20:00:00Z",
   "estado": "FT",
@@ -672,6 +688,22 @@
   "comp": "SA"
  },
  {
+  "id": 558502,
+  "utc": "2026-12-04T19:45:00Z",
+  "estado": "FT",
+  "minuto": null,
+  "jornada": 14,
+  "sede": "",
+  "arbitro": "Matteo Marcenaro",
+  "local": "Bologna",
+  "visita": "Roma",
+  "idLocal": 103,
+  "idVisita": 100,
+  "golesLocal": 1,
+  "golesVisita": 0,
+  "comp": "SA"
+ },
+ {
   "id": 565869,
   "utc": "2026-11-27T19:30:00Z",
   "estado": "FT",
@@ -816,6 +848,22 @@
   "comp": "BL1"
  },
  {
+  "id": 565882,
+  "utc": "2026-12-04T19:30:00Z",
+  "estado": "FT",
+  "minuto": null,
+  "jornada": 12,
+  "sede": "",
+  "arbitro": "Christian Dingert",
+  "local": "Bayern",
+  "visita": "SC Paderborn",
+  "idLocal": 5,
+  "idVisita": 29,
+  "golesLocal": 1,
+  "golesVisita": 0,
+  "comp": "BL1"
+ },
+ {
   "id": 559616,
   "utc": "2026-11-27T19:45:00Z",
   "estado": "FT",
@@ -957,6 +1005,22 @@
   "idVisita": 548,
   "golesLocal": 1,
   "golesVisita": 3,
+  "comp": "FL1"
+ },
+ {
+  "id": 559609,
+  "utc": "2026-12-04T19:45:00Z",
+  "estado": "FT",
+  "minuto": null,
+  "jornada": 13,
+  "sede": "",
+  "arbitro": "Mathieu Vernice",
+  "local": "Toulouse",
+  "visita": "PSG",
+  "idLocal": 511,
+  "idVisita": 524,
+  "golesLocal": 0,
+  "golesVisita": 2,
   "comp": "FL1"
  }
 ]
