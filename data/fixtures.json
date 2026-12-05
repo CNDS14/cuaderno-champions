@@ -322,7 +322,7 @@
  {
   "id": 564776,
   "utc": "2026-12-05T17:30:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 15,
   "sede": "",
@@ -331,14 +331,14 @@
   "visita": "Real Sociedad",
   "idLocal": 94,
   "idVisita": 92,
-  "golesLocal": 0,
-  "golesVisita": 0,
+  "golesLocal": 3,
+  "golesVisita": 1,
   "comp": "PD"
  },
  {
   "id": 564773,
   "utc": "2026-12-05T20:00:00Z",
-  "estado": "NS",
+  "estado": "LIVE",
   "minuto": null,
   "jornada": 15,
   "sede": "",
@@ -347,8 +347,8 @@
   "visita": "Celta",
   "idLocal": 81,
   "idVisita": 558,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 1,
+  "golesVisita": 0,
   "comp": "PD"
  },
  {
@@ -418,7 +418,7 @@
  {
   "id": 560673,
   "utc": "2026-12-05T16:35:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 14,
   "sede": "",
@@ -434,7 +434,7 @@
  {
   "id": 560680,
   "utc": "2026-12-05T17:30:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 14,
   "sede": "",
@@ -450,7 +450,7 @@
  {
   "id": 560677,
   "utc": "2026-12-05T20:00:00Z",
-  "estado": "NS",
+  "estado": "LIVE",
   "minuto": null,
   "jornada": 14,
   "sede": "",
@@ -459,8 +459,8 @@
   "visita": "Man City",
   "idLocal": 402,
   "idVisita": 65,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 0,
+  "golesVisita": 1,
   "comp": "PL"
  },
  {
@@ -482,7 +482,7 @@
  {
   "id": 558501,
   "utc": "2026-12-05T17:00:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 14,
   "sede": "",
@@ -492,13 +492,13 @@
   "idLocal": 470,
   "idVisita": 108,
   "golesLocal": 4,
-  "golesVisita": 1,
+  "golesVisita": 4,
   "comp": "SA"
  },
  {
   "id": 558508,
   "utc": "2026-12-05T19:45:00Z",
-  "estado": "NS",
+  "estado": "LIVE",
   "minuto": null,
   "jornada": 14,
   "sede": "",
@@ -507,8 +507,8 @@
   "visita": "Lecce",
   "idLocal": 113,
   "idVisita": 5890,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 0,
+  "golesVisita": 1,
   "comp": "SA"
  },
  {
@@ -594,7 +594,7 @@
  {
   "id": 565878,
   "utc": "2026-12-05T17:30:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 12,
   "sede": "",
@@ -603,7 +603,7 @@
   "visita": "Bremen",
   "idLocal": 19,
   "idVisita": 12,
-  "golesLocal": 1,
+  "golesLocal": 2,
   "golesVisita": 1,
   "comp": "BL1"
  },
@@ -626,7 +626,7 @@
  {
   "id": 559604,
   "utc": "2026-12-05T19:45:00Z",
-  "estado": "NS",
+  "estado": "LIVE",
   "minuto": null,
   "jornada": 13,
   "sede": "",
@@ -635,14 +635,14 @@
   "visita": "Angers SCO",
   "idLocal": 548,
   "idVisita": 532,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 1,
+  "golesVisita": 1,
   "comp": "FL1"
  },
  {
   "id": 559605,
   "utc": "2026-12-05T19:45:00Z",
-  "estado": "NS",
+  "estado": "LIVE",
   "minuto": null,
   "jornada": 13,
   "sede": "",
@@ -651,14 +651,14 @@
   "visita": "Le Havre",
   "idLocal": 546,
   "idVisita": 533,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 0,
+  "golesVisita": 1,
   "comp": "FL1"
  },
  {
   "id": 559610,
   "utc": "2026-12-05T19:45:00Z",
-  "estado": "NS",
+  "estado": "LIVE",
   "minuto": null,
   "jornada": 13,
   "sede": "",
@@ -667,14 +667,14 @@
   "visita": "Lorient",
   "idLocal": 576,
   "idVisita": 525,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 0,
+  "golesVisita": 2,
   "comp": "FL1"
  },
  {
   "id": 559611,
   "utc": "2026-12-05T19:45:00Z",
-  "estado": "NS",
+  "estado": "LIVE",
   "minuto": null,
   "jornada": 13,
   "sede": "",
@@ -683,8 +683,8 @@
   "visita": "Le Mans",
   "idLocal": 1045,
   "idVisita": 535,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 0,
+  "golesVisita": 0,
   "comp": "FL1"
  }
 ]

@@ -18,7 +18,7 @@
  {
   "id": 559604,
   "utc": "2026-12-05T19:45:00Z",
-  "estado": "NS",
+  "estado": "LIVE",
   "minuto": null,
   "jornada": 13,
   "sede": "",
@@ -27,14 +27,14 @@
   "visita": "Angers SCO",
   "idLocal": 548,
   "idVisita": 532,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 1,
+  "golesVisita": 1,
   "comp": "FL1"
  },
  {
   "id": 559605,
   "utc": "2026-12-05T19:45:00Z",
-  "estado": "NS",
+  "estado": "LIVE",
   "minuto": null,
   "jornada": 13,
   "sede": "",
@@ -43,14 +43,14 @@
   "visita": "Le Havre",
   "idLocal": 546,
   "idVisita": 533,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 0,
+  "golesVisita": 1,
   "comp": "FL1"
  },
  {
   "id": 559610,
   "utc": "2026-12-05T19:45:00Z",
-  "estado": "NS",
+  "estado": "LIVE",
   "minuto": null,
   "jornada": 13,
   "sede": "",
@@ -59,14 +59,14 @@
   "visita": "Lorient",
   "idLocal": 576,
   "idVisita": 525,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 0,
+  "golesVisita": 2,
   "comp": "FL1"
  },
  {
   "id": 559611,
   "utc": "2026-12-05T19:45:00Z",
-  "estado": "NS",
+  "estado": "LIVE",
   "minuto": null,
   "jornada": 13,
   "sede": "",
@@ -75,8 +75,8 @@
   "visita": "Le Mans",
   "idLocal": 1045,
   "idVisita": 535,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 0,
+  "golesVisita": 0,
   "comp": "FL1"
  }
 ]

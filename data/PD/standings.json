@@ -3,13 +3,13 @@
   "pos": 1,
   "equipo": "Barça",
   "escudo": "https://crests.football-data.org/81.png",
-  "pj": 15,
-  "g": 14,
+  "pj": 16,
+  "g": 15,
   "e": 0,
   "p": 1,
-  "gf": 58,
+  "gf": 59,
   "gc": 17,
-  "pts": 42,
+  "pts": 45,
   "forma": ""
  },
  {
@@ -53,19 +53,6 @@
  },
  {
   "pos": 5,
-  "equipo": "Real Sociedad",
-  "escudo": "https://crests.football-data.org/92.png",
-  "pj": 16,
-  "g": 7,
-  "e": 2,
-  "p": 7,
-  "gf": 25,
-  "gc": 31,
-  "pts": 23,
-  "forma": ""
- },
- {
-  "pos": 6,
   "equipo": "Sevilla FC",
   "escudo": "https://crests.football-data.org/559.png",
   "pj": 14,
@@ -78,7 +65,33 @@
   "forma": ""
  },
  {
+  "pos": 6,
+  "equipo": "Real Sociedad",
+  "escudo": "https://crests.football-data.org/92.png",
+  "pj": 16,
+  "g": 7,
+  "e": 1,
+  "p": 8,
+  "gf": 26,
+  "gc": 34,
+  "pts": 22,
+  "forma": ""
+ },
+ {
   "pos": 7,
+  "equipo": "Villarreal",
+  "escudo": "https://crests.football-data.org/94.png",
+  "pj": 15,
+  "g": 6,
+  "e": 3,
+  "p": 6,
+  "gf": 24,
+  "gc": 20,
+  "pts": 21,
+  "forma": ""
+ },
+ {
+  "pos": 8,
   "equipo": "Alavés",
   "escudo": "https://crests.football-data.org/263.png",
   "pj": 15,
@@ -91,7 +104,7 @@
   "forma": ""
  },
  {
-  "pos": 8,
+  "pos": 9,
   "equipo": "Santander",
   "escudo": "https://crests.football-data.org/5335.png",
   "pj": 15,
@@ -104,7 +117,7 @@
   "forma": ""
  },
  {
-  "pos": 9,
+  "pos": 10,
   "equipo": "Athletic",
   "escudo": "https://crests.football-data.org/77.png",
   "pj": 13,
@@ -113,19 +126,6 @@
   "p": 4,
   "gf": 19,
   "gc": 15,
-  "pts": 19,
-  "forma": ""
- },
- {
-  "pos": 10,
-  "equipo": "Villarreal",
-  "escudo": "https://crests.football-data.org/94.png",
-  "pj": 15,
-  "g": 5,
-  "e": 4,
-  "p": 6,
-  "gf": 21,
-  "gc": 19,
   "pts": 19,
   "forma": ""
  },
@@ -185,12 +185,12 @@
   "pos": 15,
   "equipo": "Celta",
   "escudo": "https://crests.football-data.org/558.png",
-  "pj": 14,
+  "pj": 15,
   "g": 2,
   "e": 7,
-  "p": 5,
+  "p": 6,
   "gf": 12,
-  "gc": 14,
+  "gc": 15,
   "pts": 13,
   "forma": ""
  },

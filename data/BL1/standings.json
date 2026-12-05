@@ -70,15 +70,28 @@
   "escudo": "https://crests.football-data.org/12.png",
   "pj": 12,
   "g": 5,
-  "e": 5,
-  "p": 2,
+  "e": 4,
+  "p": 3,
   "gf": 25,
-  "gc": 19,
-  "pts": 20,
+  "gc": 20,
+  "pts": 19,
   "forma": ""
  },
  {
   "pos": 7,
+  "equipo": "Frankfurt",
+  "escudo": "https://crests.football-data.org/19.png",
+  "pj": 12,
+  "g": 5,
+  "e": 4,
+  "p": 3,
+  "gf": 20,
+  "gc": 23,
+  "pts": 19,
+  "forma": ""
+ },
+ {
+  "pos": 8,
   "equipo": "Augsburg",
   "escudo": "https://crests.football-data.org/16.png",
   "pj": 12,
@@ -88,19 +101,6 @@
   "gf": 29,
   "gc": 21,
   "pts": 18,
-  "forma": ""
- },
- {
-  "pos": 8,
-  "equipo": "Frankfurt",
-  "escudo": "https://crests.football-data.org/19.png",
-  "pj": 12,
-  "g": 4,
-  "e": 5,
-  "p": 3,
-  "gf": 19,
-  "gc": 23,
-  "pts": 17,
   "forma": ""
  },
  {

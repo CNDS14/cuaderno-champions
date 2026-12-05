@@ -34,7 +34,7 @@
  {
   "id": 564776,
   "utc": "2026-12-05T17:30:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 15,
   "sede": "",
@@ -43,14 +43,14 @@
   "visita": "Real Sociedad",
   "idLocal": 94,
   "idVisita": 92,
-  "golesLocal": 0,
-  "golesVisita": 0,
+  "golesLocal": 3,
+  "golesVisita": 1,
   "comp": "PD"
  },
  {
   "id": 564773,
   "utc": "2026-12-05T20:00:00Z",
-  "estado": "NS",
+  "estado": "LIVE",
   "minuto": null,
   "jornada": 15,
   "sede": "",
@@ -59,8 +59,8 @@
   "visita": "Celta",
   "idLocal": 81,
   "idVisita": 558,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 1,
+  "golesVisita": 0,
   "comp": "PD"
  }
 ]

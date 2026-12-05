@@ -18,7 +18,7 @@
  {
   "id": 558501,
   "utc": "2026-12-05T17:00:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 14,
   "sede": "",
@@ -28,13 +28,13 @@
   "idLocal": 470,
   "idVisita": 108,
   "golesLocal": 4,
-  "golesVisita": 1,
+  "golesVisita": 4,
   "comp": "SA"
  },
  {
   "id": 558508,
   "utc": "2026-12-05T19:45:00Z",
-  "estado": "NS",
+  "estado": "LIVE",
   "minuto": null,
   "jornada": 14,
   "sede": "",
@@ -43,8 +43,8 @@
   "visita": "Lecce",
   "idLocal": 113,
   "idVisita": 5890,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 0,
+  "golesVisita": 1,
   "comp": "SA"
  }
 ]
