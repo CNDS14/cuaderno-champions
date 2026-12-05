@@ -27,6 +27,19 @@
  },
  {
   "pos": 3,
+  "equipo": "Lille",
+  "escudo": "https://crests.football-data.org/521.png",
+  "pj": 13,
+  "g": 6,
+  "e": 4,
+  "p": 3,
+  "gf": 16,
+  "gc": 11,
+  "pts": 22,
+  "forma": ""
+ },
+ {
+  "pos": 4,
   "equipo": "Marseille",
   "escudo": "https://crests.football-data.org/516.png",
   "pj": 12,
@@ -39,7 +52,7 @@
   "forma": ""
  },
  {
-  "pos": 4,
+  "pos": 5,
   "equipo": "Brest",
   "escudo": "https://crests.football-data.org/512.png",
   "pj": 12,
@@ -48,19 +61,6 @@
   "p": 3,
   "gf": 20,
   "gc": 12,
-  "pts": 21,
-  "forma": ""
- },
- {
-  "pos": 5,
-  "equipo": "Lille",
-  "escudo": "https://crests.football-data.org/521.png",
-  "pj": 12,
-  "g": 6,
-  "e": 3,
-  "p": 3,
-  "gf": 15,
-  "gc": 10,
   "pts": 21,
   "forma": ""
  },
@@ -158,7 +158,7 @@
  {
   "pos": 13,
   "equipo": "Le Mans",
-  "escudo": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
+  "escudo": "https://crests.football-data.org/535.png",
   "pj": 12,
   "g": 3,
   "e": 5,
@@ -183,6 +183,19 @@
  },
  {
   "pos": 15,
+  "equipo": "Auxerre",
+  "escudo": "https://crests.football-data.org/519.png",
+  "pj": 13,
+  "g": 3,
+  "e": 3,
+  "p": 7,
+  "gf": 15,
+  "gc": 28,
+  "pts": 12,
+  "forma": ""
+ },
+ {
+  "pos": 16,
   "equipo": "Troyes",
   "escudo": "https://crests.football-data.org/531.png",
   "pj": 12,
@@ -191,19 +204,6 @@
   "p": 7,
   "gf": 11,
   "gc": 22,
-  "pts": 11,
-  "forma": ""
- },
- {
-  "pos": 16,
-  "equipo": "Auxerre",
-  "escudo": "https://crests.football-data.org/519.png",
-  "pj": 12,
-  "g": 3,
-  "e": 2,
-  "p": 7,
-  "gf": 14,
-  "gc": 27,
   "pts": 11,
   "forma": ""
  },

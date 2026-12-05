@@ -1,25 +1,15 @@
 {
  "fuentes": {
   "calendarioYTabla": "football-data.org (gratis, temporada en curso)",
-  "cuotas": "the-odds-api.com · 17/450 créditos este mes",
+  "cuotas": "the-odds-api.com · 19/450 créditos este mes",
   "estadisticas": "API-Football"
  },
  "avisos": [
+  "3 partido(s) ya empezaron: omito sus cuotas (serian en vivo y el modelo es previo).",
   "1 partido(s) por jugar sin cuotas emparejadas (nombres distintos entre fuentes).",
+  "6 partido(s) ya empezaron: omito sus cuotas (serian en vivo y el modelo es previo).",
   "Sin calificacion para Real Betis o Como 1907: no registro picks de ese partido.",
   "Sin calificacion para Slovan Bratislava o Shaktar: no registro picks de ese partido.",
-  "Sin calificacion para Santander o Deportivo: no registro picks de ese partido.",
-  "Sin calificacion para Rayo Vallecano o Levante: no registro picks de ese partido.",
-  "Sin calificacion para Villarreal o Real Sociedad: no registro picks de ese partido.",
-  "Sin calificacion para Manchester United o Coventry City: no registro picks de ese partido.",
-  "Sin calificacion para Leeds United o Ipswich Town: no registro picks de ese partido.",
-  "Sin calificacion para Bournemouth o Hull City: no registro picks de ese partido.",
-  "Sin calificacion para Nottingham o Brighton Hove: no registro picks de ese partido.",
-  "Sin calificacion para Monza o Como 1907: no registro picks de ese partido.",
-  "Sin calificacion para Frosinone o Inter: no registro picks de ese partido.",
-  "Sin calificacion para Union Berlin o HSV: no registro picks de ese partido.",
-  "Sin calificacion para Augsburg o 1. FC Köln: no registro picks de ese partido.",
-  "Sin calificacion para Frankfurt o Bremen: no registro picks de ese partido.",
   "Sin calificacion para Monaco o Angers SCO: no registro picks de ese partido.",
   "Sin calificacion para Paris FC o Le Mans: no registro picks de ese partido."
  ],
