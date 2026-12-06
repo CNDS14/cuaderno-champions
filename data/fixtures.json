@@ -290,7 +290,7 @@
  {
   "id": 564768,
   "utc": "2026-12-06T13:00:00Z",
-  "estado": "NS",
+  "estado": "FT",
   "minuto": null,
   "jornada": 15,
   "sede": "",
@@ -299,14 +299,14 @@
   "visita": "Elche",
   "idLocal": 79,
   "idVisita": 285,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 2,
+  "golesVisita": 0,
   "comp": "PD"
  },
  {
   "id": 564775,
   "utc": "2026-12-06T15:15:00Z",
-  "estado": "NS",
+  "estado": "FT",
   "minuto": null,
   "jornada": 15,
   "sede": "",
@@ -315,14 +315,14 @@
   "visita": "Real Madrid",
   "idLocal": 77,
   "idVisita": 86,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 1,
+  "golesVisita": 1,
   "comp": "PD"
  },
  {
   "id": 564774,
   "utc": "2026-12-06T17:30:00Z",
-  "estado": "NS",
+  "estado": "FT",
   "minuto": null,
   "jornada": 15,
   "sede": "",
@@ -331,14 +331,14 @@
   "visita": "Valencia",
   "idLocal": 82,
   "idVisita": 95,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 0,
+  "golesVisita": 3,
   "comp": "PD"
  },
  {
   "id": 564771,
   "utc": "2026-12-06T20:00:00Z",
-  "estado": "NS",
+  "estado": "FT",
   "minuto": null,
   "jornada": 15,
   "sede": "",
@@ -347,8 +347,8 @@
   "visita": "Real Betis",
   "idLocal": 78,
   "idVisita": 90,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 5,
+  "golesVisita": 6,
   "comp": "PD"
  },
  {
@@ -450,7 +450,7 @@
  {
   "id": 558505,
   "utc": "2026-12-06T19:45:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 14,
   "sede": "",
@@ -459,7 +459,7 @@
   "visita": "Parma",
   "idLocal": 98,
   "idVisita": 112,
-  "golesLocal": 0,
+  "golesLocal": 1,
   "golesVisita": 0,
   "comp": "SA"
  },
@@ -530,7 +530,7 @@
  {
   "id": 559607,
   "utc": "2026-12-06T19:45:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 13,
   "sede": "",
@@ -539,8 +539,8 @@
   "visita": "Nice",
   "idLocal": 516,
   "idVisita": 522,
-  "golesLocal": 0,
-  "golesVisita": 1,
+  "golesLocal": 1,
+  "golesVisita": 0,
   "comp": "FL1"
  }
 ]

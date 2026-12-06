@@ -34,7 +34,7 @@
  {
   "id": 559607,
   "utc": "2026-12-06T19:45:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 13,
   "sede": "",
@@ -43,8 +43,8 @@
   "visita": "Nice",
   "idLocal": 516,
   "idVisita": 522,
-  "golesLocal": 0,
-  "golesVisita": 1,
+  "golesLocal": 1,
+  "golesVisita": 0,
   "comp": "FL1"
  }
 ]

@@ -14,6 +14,19 @@
  },
  {
   "pos": 2,
+  "equipo": "Marseille",
+  "escudo": "https://crests.football-data.org/516.png",
+  "pj": 13,
+  "g": 8,
+  "e": 0,
+  "p": 5,
+  "gf": 27,
+  "gc": 17,
+  "pts": 24,
+  "forma": ""
+ },
+ {
+  "pos": 3,
   "equipo": "Paris FC",
   "escudo": "https://crests.football-data.org/1045.png",
   "pj": 13,
@@ -26,7 +39,7 @@
   "forma": ""
  },
  {
-  "pos": 3,
+  "pos": 4,
   "equipo": "Olympique Lyon",
   "escudo": "https://crests.football-data.org/523.png",
   "pj": 13,
@@ -39,7 +52,7 @@
   "forma": ""
  },
  {
-  "pos": 4,
+  "pos": 5,
   "equipo": "Monaco",
   "escudo": "https://crests.football-data.org/548.png",
   "pj": 13,
@@ -49,19 +62,6 @@
   "gf": 19,
   "gc": 14,
   "pts": 23,
-  "forma": ""
- },
- {
-  "pos": 5,
-  "equipo": "Marseille",
-  "escudo": "https://crests.football-data.org/516.png",
-  "pj": 13,
-  "g": 7,
-  "e": 1,
-  "p": 5,
-  "gf": 26,
-  "gc": 17,
-  "pts": 22,
   "forma": ""
  },
  {
@@ -96,11 +96,11 @@
   "escudo": "https://crests.football-data.org/522.png",
   "pj": 13,
   "g": 6,
-  "e": 3,
-  "p": 4,
+  "e": 2,
+  "p": 5,
   "gf": 21,
-  "gc": 16,
-  "pts": 21,
+  "gc": 17,
+  "pts": 20,
   "forma": ""
  },
  {
