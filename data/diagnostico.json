@@ -5,9 +5,9 @@
   "estadisticas": "API-Football"
  },
  "avisos": [
-  "2 partido(s) ya empezaron: omito sus cuotas (serian en vivo y el modelo es previo).",
   "Sin calificacion para Real Betis o Como 1907: no registro picks de ese partido.",
-  "Sin calificacion para Slovan Bratislava o Shaktar: no registro picks de ese partido."
+  "Sin calificacion para Slovan Bratislava o Shaktar: no registro picks de ese partido.",
+  "Sin calificacion para Athletic o Real Madrid: no registro picks de ese partido."
  ],
  "errores": []
 }

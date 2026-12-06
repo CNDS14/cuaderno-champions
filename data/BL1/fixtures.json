@@ -18,7 +18,7 @@
  {
   "id": 565880,
   "utc": "2026-12-06T16:30:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 12,
   "sede": "",
@@ -27,8 +27,8 @@
   "visita": "Stuttgart",
   "idLocal": 719,
   "idVisita": 10,
-  "golesLocal": 3,
-  "golesVisita": 0,
+  "golesLocal": 5,
+  "golesVisita": 2,
   "comp": "BL1"
  }
 ]

@@ -42,13 +42,13 @@
   "pos": 4,
   "equipo": "Milan",
   "escudo": "https://crests.football-data.org/98.png",
-  "pj": 13,
+  "pj": 14,
   "g": 9,
-  "e": 3,
+  "e": 4,
   "p": 1,
   "gf": 29,
   "gc": 14,
-  "pts": 30,
+  "pts": 31,
   "forma": ""
  },
  {
@@ -85,7 +85,7 @@
   "g": 7,
   "e": 3,
   "p": 4,
-  "gf": 20,
+  "gf": 23,
   "gc": 15,
   "pts": 24,
   "forma": ""
@@ -209,19 +209,6 @@
  },
  {
   "pos": 17,
-  "equipo": "Udinese",
-  "escudo": "https://crests.football-data.org/115.png",
-  "pj": 14,
-  "g": 2,
-  "e": 3,
-  "p": 9,
-  "gf": 14,
-  "gc": 27,
-  "pts": 9,
-  "forma": ""
- },
- {
-  "pos": 18,
   "equipo": "Sassuolo",
   "escudo": "https://crests.football-data.org/471.png",
   "pj": 13,
@@ -234,16 +221,29 @@
   "forma": ""
  },
  {
-  "pos": 19,
+  "pos": 18,
   "equipo": "Parma",
   "escudo": "https://crests.football-data.org/112.png",
-  "pj": 13,
+  "pj": 14,
   "g": 2,
-  "e": 2,
+  "e": 3,
   "p": 9,
   "gf": 10,
   "gc": 25,
-  "pts": 8,
+  "pts": 9,
+  "forma": ""
+ },
+ {
+  "pos": 19,
+  "equipo": "Udinese",
+  "escudo": "https://crests.football-data.org/115.png",
+  "pj": 14,
+  "g": 2,
+  "e": 3,
+  "p": 9,
+  "gf": 14,
+  "gc": 30,
+  "pts": 9,
   "forma": ""
  },
  {

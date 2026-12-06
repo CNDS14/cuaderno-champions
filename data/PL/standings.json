@@ -5,11 +5,11 @@
   "escudo": "https://crests.football-data.org/57.png",
   "pj": 14,
   "g": 9,
-  "e": 3,
-  "p": 2,
-  "gf": 20,
+  "e": 4,
+  "p": 1,
+  "gf": 21,
   "gc": 11,
-  "pts": 30,
+  "pts": 31,
   "forma": ""
  },
  {
@@ -79,19 +79,6 @@
  },
  {
   "pos": 7,
-  "equipo": "Tottenham",
-  "escudo": "https://crests.football-data.org/73.png",
-  "pj": 14,
-  "g": 6,
-  "e": 4,
-  "p": 4,
-  "gf": 16,
-  "gc": 12,
-  "pts": 22,
-  "forma": ""
- },
- {
-  "pos": 8,
   "equipo": "Chelsea",
   "escudo": "https://crests.football-data.org/61.png",
   "pj": 14,
@@ -104,7 +91,7 @@
   "forma": ""
  },
  {
-  "pos": 9,
+  "pos": 8,
   "equipo": "Bournemouth",
   "escudo": "https://crests.football-data.org/bournemouth.png",
   "pj": 14,
@@ -117,7 +104,7 @@
   "forma": ""
  },
  {
-  "pos": 10,
+  "pos": 9,
   "equipo": "Hull City",
   "escudo": "https://crests.football-data.org/322.png",
   "pj": 14,
@@ -127,6 +114,19 @@
   "gf": 19,
   "gc": 14,
   "pts": 21,
+  "forma": ""
+ },
+ {
+  "pos": 10,
+  "equipo": "Tottenham",
+  "escudo": "https://crests.football-data.org/73.png",
+  "pj": 14,
+  "g": 5,
+  "e": 5,
+  "p": 4,
+  "gf": 16,
+  "gc": 13,
+  "pts": 20,
   "forma": ""
  },
  {

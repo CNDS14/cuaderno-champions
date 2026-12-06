@@ -34,7 +34,7 @@
  {
   "id": 558500,
   "utc": "2026-12-06T17:00:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 14,
   "sede": "",
@@ -43,24 +43,24 @@
   "visita": "Udinese",
   "idLocal": 109,
   "idVisita": 115,
-  "golesLocal": 0,
+  "golesLocal": 4,
   "golesVisita": 0,
   "comp": "SA"
  },
  {
   "id": 558505,
   "utc": "2026-12-06T19:45:00Z",
-  "estado": "NS",
+  "estado": "LIVE",
   "minuto": null,
   "jornada": 14,
   "sede": "",
-  "arbitro": null,
+  "arbitro": "Daniele Chiffi",
   "local": "Milan",
   "visita": "Parma",
   "idLocal": 98,
   "idVisita": 112,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 0,
+  "golesVisita": 0,
   "comp": "SA"
  }
 ]

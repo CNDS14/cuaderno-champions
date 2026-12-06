@@ -34,7 +34,7 @@
  {
   "id": 560672,
   "utc": "2026-12-06T16:30:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 14,
   "sede": "",
@@ -44,7 +44,7 @@
   "idLocal": 73,
   "idVisita": 57,
   "golesLocal": 1,
-  "golesVisita": 0,
+  "golesVisita": 1,
   "comp": "PL"
  }
 ]

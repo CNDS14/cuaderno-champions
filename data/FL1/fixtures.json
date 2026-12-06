@@ -18,7 +18,7 @@
  {
   "id": 559608,
   "utc": "2026-12-06T16:15:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 13,
   "sede": "",
@@ -27,24 +27,24 @@
   "visita": "Brest",
   "idLocal": 529,
   "idVisita": 512,
-  "golesLocal": 2,
-  "golesVisita": 1,
+  "golesLocal": 4,
+  "golesVisita": 3,
   "comp": "FL1"
  },
  {
   "id": 559607,
   "utc": "2026-12-06T19:45:00Z",
-  "estado": "NS",
+  "estado": "LIVE",
   "minuto": null,
   "jornada": 13,
   "sede": "",
-  "arbitro": null,
+  "arbitro": "Ruddy Buquet",
   "local": "Marseille",
   "visita": "Nice",
   "idLocal": 516,
   "idVisita": 522,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 0,
+  "golesVisita": 1,
   "comp": "FL1"
  }
 ]

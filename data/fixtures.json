@@ -290,7 +290,7 @@
  {
   "id": 564768,
   "utc": "2026-12-06T13:00:00Z",
-  "estado": "FT",
+  "estado": "NS",
   "minuto": null,
   "jornada": 15,
   "sede": "",
@@ -299,14 +299,14 @@
   "visita": "Elche",
   "idLocal": 79,
   "idVisita": 285,
-  "golesLocal": 2,
-  "golesVisita": 0,
+  "golesLocal": null,
+  "golesVisita": null,
   "comp": "PD"
  },
  {
   "id": 564775,
   "utc": "2026-12-06T15:15:00Z",
-  "estado": "FT",
+  "estado": "NS",
   "minuto": null,
   "jornada": 15,
   "sede": "",
@@ -315,8 +315,8 @@
   "visita": "Real Madrid",
   "idLocal": 77,
   "idVisita": 86,
-  "golesLocal": 1,
-  "golesVisita": 1,
+  "golesLocal": null,
+  "golesVisita": null,
   "comp": "PD"
  },
  {
@@ -342,7 +342,7 @@
   "minuto": null,
   "jornada": 15,
   "sede": "",
-  "arbitro": null,
+  "arbitro": "Adrián Cordero Vega",
   "local": "Atleti",
   "visita": "Real Betis",
   "idLocal": 78,
@@ -386,7 +386,7 @@
  {
   "id": 560672,
   "utc": "2026-12-06T16:30:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 14,
   "sede": "",
@@ -396,7 +396,7 @@
   "idLocal": 73,
   "idVisita": 57,
   "golesLocal": 1,
-  "golesVisita": 0,
+  "golesVisita": 1,
   "comp": "PL"
  },
  {
@@ -434,7 +434,7 @@
  {
   "id": 558500,
   "utc": "2026-12-06T17:00:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 14,
   "sede": "",
@@ -443,24 +443,24 @@
   "visita": "Udinese",
   "idLocal": 109,
   "idVisita": 115,
-  "golesLocal": 0,
+  "golesLocal": 4,
   "golesVisita": 0,
   "comp": "SA"
  },
  {
   "id": 558505,
   "utc": "2026-12-06T19:45:00Z",
-  "estado": "NS",
+  "estado": "LIVE",
   "minuto": null,
   "jornada": 14,
   "sede": "",
-  "arbitro": null,
+  "arbitro": "Daniele Chiffi",
   "local": "Milan",
   "visita": "Parma",
   "idLocal": 98,
   "idVisita": 112,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 0,
+  "golesVisita": 0,
   "comp": "SA"
  },
  {
@@ -482,7 +482,7 @@
  {
   "id": 565880,
   "utc": "2026-12-06T16:30:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 12,
   "sede": "",
@@ -491,8 +491,8 @@
   "visita": "Stuttgart",
   "idLocal": 719,
   "idVisita": 10,
-  "golesLocal": 3,
-  "golesVisita": 0,
+  "golesLocal": 5,
+  "golesVisita": 2,
   "comp": "BL1"
  },
  {
@@ -514,7 +514,7 @@
  {
   "id": 559608,
   "utc": "2026-12-06T16:15:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 13,
   "sede": "",
@@ -523,24 +523,24 @@
   "visita": "Brest",
   "idLocal": 529,
   "idVisita": 512,
-  "golesLocal": 2,
-  "golesVisita": 1,
+  "golesLocal": 4,
+  "golesVisita": 3,
   "comp": "FL1"
  },
  {
   "id": 559607,
   "utc": "2026-12-06T19:45:00Z",
-  "estado": "NS",
+  "estado": "LIVE",
   "minuto": null,
   "jornada": 13,
   "sede": "",
-  "arbitro": null,
+  "arbitro": "Ruddy Buquet",
   "local": "Marseille",
   "visita": "Nice",
   "idLocal": 516,
   "idVisita": 522,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 0,
+  "golesVisita": 1,
   "comp": "FL1"
  }
 ]

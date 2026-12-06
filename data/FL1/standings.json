@@ -53,6 +53,19 @@
  },
  {
   "pos": 5,
+  "equipo": "Marseille",
+  "escudo": "https://crests.football-data.org/516.png",
+  "pj": 13,
+  "g": 7,
+  "e": 1,
+  "p": 5,
+  "gf": 26,
+  "gc": 17,
+  "pts": 22,
+  "forma": ""
+ },
+ {
+  "pos": 6,
   "equipo": "Lille",
   "escudo": "https://crests.football-data.org/521.png",
   "pj": 13,
@@ -65,19 +78,6 @@
   "forma": ""
  },
  {
-  "pos": 6,
-  "equipo": "Marseille",
-  "escudo": "https://crests.football-data.org/516.png",
-  "pj": 12,
-  "g": 7,
-  "e": 0,
-  "p": 5,
-  "gf": 26,
-  "gc": 17,
-  "pts": 21,
-  "forma": ""
- },
- {
   "pos": 7,
   "equipo": "Brest",
   "escudo": "https://crests.football-data.org/512.png",
@@ -85,8 +85,8 @@
   "g": 6,
   "e": 3,
   "p": 4,
-  "gf": 21,
-  "gc": 14,
+  "gf": 23,
+  "gc": 16,
   "pts": 21,
   "forma": ""
  },
@@ -94,13 +94,13 @@
   "pos": 8,
   "equipo": "Nice",
   "escudo": "https://crests.football-data.org/522.png",
-  "pj": 12,
+  "pj": 13,
   "g": 6,
-  "e": 2,
+  "e": 3,
   "p": 4,
   "gf": 21,
   "gc": 16,
-  "pts": 20,
+  "pts": 21,
   "forma": ""
  },
  {
@@ -111,8 +111,8 @@
   "g": 6,
   "e": 2,
   "p": 5,
-  "gf": 26,
-  "gc": 26,
+  "gf": 28,
+  "gc": 28,
   "pts": 20,
   "forma": ""
  },
