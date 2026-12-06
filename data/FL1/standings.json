@@ -27,6 +27,19 @@
  },
  {
   "pos": 3,
+  "equipo": "Olympique Lyon",
+  "escudo": "https://crests.football-data.org/523.png",
+  "pj": 13,
+  "g": 7,
+  "e": 2,
+  "p": 4,
+  "gf": 19,
+  "gc": 13,
+  "pts": 23,
+  "forma": ""
+ },
+ {
+  "pos": 4,
   "equipo": "Monaco",
   "escudo": "https://crests.football-data.org/548.png",
   "pj": 13,
@@ -39,7 +52,7 @@
   "forma": ""
  },
  {
-  "pos": 4,
+  "pos": 5,
   "equipo": "Lille",
   "escudo": "https://crests.football-data.org/521.png",
   "pj": 13,
@@ -52,7 +65,7 @@
   "forma": ""
  },
  {
-  "pos": 5,
+  "pos": 6,
   "equipo": "Marseille",
   "escudo": "https://crests.football-data.org/516.png",
   "pj": 12,
@@ -65,20 +78,20 @@
   "forma": ""
  },
  {
-  "pos": 6,
+  "pos": 7,
   "equipo": "Brest",
   "escudo": "https://crests.football-data.org/512.png",
-  "pj": 12,
+  "pj": 13,
   "g": 6,
   "e": 3,
-  "p": 3,
-  "gf": 20,
-  "gc": 12,
+  "p": 4,
+  "gf": 21,
+  "gc": 14,
   "pts": 21,
   "forma": ""
  },
  {
-  "pos": 7,
+  "pos": 8,
   "equipo": "Nice",
   "escudo": "https://crests.football-data.org/522.png",
   "pj": 12,
@@ -91,20 +104,20 @@
   "forma": ""
  },
  {
-  "pos": 8,
-  "equipo": "Olympique Lyon",
-  "escudo": "https://crests.football-data.org/523.png",
-  "pj": 12,
+  "pos": 9,
+  "equipo": "Stade Rennais",
+  "escudo": "https://crests.football-data.org/529.png",
+  "pj": 13,
   "g": 6,
   "e": 2,
-  "p": 4,
-  "gf": 17,
-  "gc": 12,
+  "p": 5,
+  "gf": 26,
+  "gc": 26,
   "pts": 20,
   "forma": ""
  },
  {
-  "pos": 9,
+  "pos": 10,
   "equipo": "Lorient",
   "escudo": "https://crests.football-data.org/525.png",
   "pj": 13,
@@ -117,7 +130,7 @@
   "forma": ""
  },
  {
-  "pos": 10,
+  "pos": 11,
   "equipo": "RC Lens",
   "escudo": "https://crests.football-data.org/546.png",
   "pj": 13,
@@ -130,7 +143,7 @@
   "forma": ""
  },
  {
-  "pos": 11,
+  "pos": 12,
   "equipo": "Toulouse",
   "escudo": "https://crests.football-data.org/511.png",
   "pj": 13,
@@ -139,19 +152,6 @@
   "p": 4,
   "gf": 19,
   "gc": 19,
-  "pts": 17,
-  "forma": ""
- },
- {
-  "pos": 12,
-  "equipo": "Stade Rennais",
-  "escudo": "https://crests.football-data.org/529.png",
-  "pj": 12,
-  "g": 5,
-  "e": 2,
-  "p": 5,
-  "gf": 24,
-  "gc": 25,
   "pts": 17,
   "forma": ""
  },
@@ -198,12 +198,12 @@
   "pos": 16,
   "equipo": "Troyes",
   "escudo": "https://crests.football-data.org/531.png",
-  "pj": 12,
+  "pj": 13,
   "g": 3,
   "e": 2,
-  "p": 7,
-  "gf": 11,
-  "gc": 22,
+  "p": 8,
+  "gf": 12,
+  "gc": 24,
   "pts": 11,
   "forma": ""
  },

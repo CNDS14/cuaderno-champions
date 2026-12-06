@@ -3,12 +3,12 @@
   "pos": 1,
   "equipo": "Arsenal",
   "escudo": "https://crests.football-data.org/57.png",
-  "pj": 13,
+  "pj": 14,
   "g": 9,
   "e": 3,
-  "p": 1,
+  "p": 2,
   "gf": 20,
-  "gc": 10,
+  "gc": 11,
   "pts": 30,
   "forma": ""
  },
@@ -79,6 +79,19 @@
  },
  {
   "pos": 7,
+  "equipo": "Tottenham",
+  "escudo": "https://crests.football-data.org/73.png",
+  "pj": 14,
+  "g": 6,
+  "e": 4,
+  "p": 4,
+  "gf": 16,
+  "gc": 12,
+  "pts": 22,
+  "forma": ""
+ },
+ {
+  "pos": 8,
   "equipo": "Chelsea",
   "escudo": "https://crests.football-data.org/61.png",
   "pj": 14,
@@ -91,7 +104,7 @@
   "forma": ""
  },
  {
-  "pos": 8,
+  "pos": 9,
   "equipo": "Bournemouth",
   "escudo": "https://crests.football-data.org/bournemouth.png",
   "pj": 14,
@@ -104,7 +117,7 @@
   "forma": ""
  },
  {
-  "pos": 9,
+  "pos": 10,
   "equipo": "Hull City",
   "escudo": "https://crests.football-data.org/322.png",
   "pj": 14,
@@ -117,33 +130,7 @@
   "forma": ""
  },
  {
-  "pos": 10,
-  "equipo": "Tottenham",
-  "escudo": "https://crests.football-data.org/73.png",
-  "pj": 13,
-  "g": 5,
-  "e": 4,
-  "p": 4,
-  "gf": 15,
-  "gc": 12,
-  "pts": 19,
-  "forma": ""
- },
- {
   "pos": 11,
-  "equipo": "Newcastle",
-  "escudo": "https://crests.football-data.org/67.png",
-  "pj": 13,
-  "g": 5,
-  "e": 4,
-  "p": 4,
-  "gf": 18,
-  "gc": 19,
-  "pts": 19,
-  "forma": ""
- },
- {
-  "pos": 12,
   "equipo": "Aston Villa",
   "escudo": "https://crests.football-data.org/58.png",
   "pj": 14,
@@ -156,16 +143,29 @@
   "forma": ""
  },
  {
+  "pos": 12,
+  "equipo": "Newcastle",
+  "escudo": "https://crests.football-data.org/67.png",
+  "pj": 14,
+  "g": 5,
+  "e": 4,
+  "p": 5,
+  "gf": 18,
+  "gc": 20,
+  "pts": 19,
+  "forma": ""
+ },
+ {
   "pos": 13,
   "equipo": "Everton",
   "escudo": "https://crests.football-data.org/62.png",
-  "pj": 13,
+  "pj": 14,
   "g": 4,
-  "e": 5,
+  "e": 6,
   "p": 4,
-  "gf": 14,
-  "gc": 17,
-  "pts": 17,
+  "gf": 16,
+  "gc": 19,
+  "pts": 18,
   "forma": ""
  },
  {
@@ -198,13 +198,13 @@
   "pos": 16,
   "equipo": "Fulham",
   "escudo": "https://crests.football-data.org/63.png",
-  "pj": 13,
+  "pj": 14,
   "g": 2,
-  "e": 6,
+  "e": 7,
   "p": 5,
-  "gf": 13,
-  "gc": 16,
-  "pts": 12,
+  "gf": 15,
+  "gc": 18,
+  "pts": 13,
   "forma": ""
  },
  {
@@ -222,6 +222,19 @@
  },
  {
   "pos": 18,
+  "equipo": "Sunderland",
+  "escudo": "https://crests.football-data.org/71.png",
+  "pj": 14,
+  "g": 3,
+  "e": 3,
+  "p": 8,
+  "gf": 10,
+  "gc": 21,
+  "pts": 12,
+  "forma": ""
+ },
+ {
+  "pos": 19,
   "equipo": "Man United",
   "escudo": "https://crests.football-data.org/66.png",
   "pj": 14,
@@ -231,19 +244,6 @@
   "gf": 18,
   "gc": 30,
   "pts": 11,
-  "forma": ""
- },
- {
-  "pos": 19,
-  "equipo": "Sunderland",
-  "escudo": "https://crests.football-data.org/71.png",
-  "pj": 13,
-  "g": 2,
-  "e": 3,
-  "p": 8,
-  "gf": 9,
-  "gc": 21,
-  "pts": 9,
   "forma": ""
  },
  {

@@ -16,13 +16,13 @@
   "pos": 2,
   "equipo": "Real Madrid",
   "escudo": "https://crests.football-data.org/86.png",
-  "pj": 15,
+  "pj": 16,
   "g": 12,
-  "e": 0,
+  "e": 1,
   "p": 3,
-  "gf": 38,
-  "gc": 13,
-  "pts": 36,
+  "gf": 39,
+  "gc": 14,
+  "pts": 37,
   "forma": ""
  },
  {
@@ -92,6 +92,19 @@
  },
  {
   "pos": 8,
+  "equipo": "Athletic",
+  "escudo": "https://crests.football-data.org/77.png",
+  "pj": 14,
+  "g": 5,
+  "e": 5,
+  "p": 4,
+  "gf": 20,
+  "gc": 16,
+  "pts": 20,
+  "forma": ""
+ },
+ {
+  "pos": 9,
   "equipo": "Alavés",
   "escudo": "https://crests.football-data.org/263.png",
   "pj": 15,
@@ -104,7 +117,7 @@
   "forma": ""
  },
  {
-  "pos": 9,
+  "pos": 10,
   "equipo": "Santander",
   "escudo": "https://crests.football-data.org/5335.png",
   "pj": 15,
@@ -117,20 +130,20 @@
   "forma": ""
  },
  {
-  "pos": 10,
-  "equipo": "Athletic",
-  "escudo": "https://crests.football-data.org/77.png",
-  "pj": 13,
+  "pos": 11,
+  "equipo": "Osasuna",
+  "escudo": "https://crests.football-data.org/79.png",
+  "pj": 15,
   "g": 5,
   "e": 4,
-  "p": 4,
-  "gf": 19,
-  "gc": 15,
+  "p": 6,
+  "gf": 16,
+  "gc": 24,
   "pts": 19,
   "forma": ""
  },
  {
-  "pos": 11,
+  "pos": 12,
   "equipo": "Deportivo",
   "escudo": "https://crests.football-data.org/560.png",
   "pj": 15,
@@ -143,7 +156,7 @@
   "forma": ""
  },
  {
-  "pos": 12,
+  "pos": 13,
   "equipo": "Rayo Vallecano",
   "escudo": "https://crests.football-data.org/87.png",
   "pj": 14,
@@ -156,7 +169,7 @@
   "forma": ""
  },
  {
-  "pos": 13,
+  "pos": 14,
   "equipo": "Espanyol",
   "escudo": "https://crests.football-data.org/80.png",
   "pj": 15,
@@ -166,19 +179,6 @@
   "gf": 16,
   "gc": 16,
   "pts": 17,
-  "forma": ""
- },
- {
-  "pos": 14,
-  "equipo": "Osasuna",
-  "escudo": "https://crests.football-data.org/79.png",
-  "pj": 14,
-  "g": 4,
-  "e": 4,
-  "p": 6,
-  "gf": 14,
-  "gc": 24,
-  "pts": 16,
   "forma": ""
  },
  {
@@ -237,12 +237,12 @@
   "pos": 19,
   "equipo": "Elche",
   "escudo": "https://crests.football-data.org/285.png",
-  "pj": 14,
+  "pj": 15,
   "g": 2,
   "e": 5,
-  "p": 7,
+  "p": 8,
   "gf": 17,
-  "gc": 24,
+  "gc": 26,
   "pts": 11,
   "forma": ""
  },

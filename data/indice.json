@@ -16,7 +16,7 @@
   "partidos": 4,
   "hoy": 4,
   "enTabla": 20,
-  "conCuotas": 4,
+  "conCuotas": 2,
   "resultados": 16
  },
  {
@@ -37,7 +37,7 @@
   "hoy": 4,
   "enTabla": 20,
   "conCuotas": 0,
-  "resultados": 10
+  "resultados": 13
  },
  {
   "fd": "BL1",
@@ -57,6 +57,6 @@
   "hoy": 3,
   "enTabla": 18,
   "conCuotas": 0,
-  "resultados": 9
+  "resultados": 14
  }
 ]
