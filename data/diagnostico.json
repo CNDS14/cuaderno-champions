@@ -1,12 +1,17 @@
 {
  "fuentes": {
   "calendarioYTabla": "football-data.org (gratis, temporada en curso)",
-  "cuotas": "the-odds-api.com · 19/450 créditos este mes",
+  "cuotas": "the-odds-api.com · 21/450 créditos este mes",
   "estadisticas": "API-Football"
  },
  "avisos": [
   "Sin calificacion para Real Betis o Como 1907: no registro picks de ese partido.",
-  "Sin calificacion para Slovan Bratislava o Shaktar: no registro picks de ese partido."
+  "Sin calificacion para Slovan Bratislava o Shaktar: no registro picks de ese partido.",
+  "Sin calificacion para Athletic o Real Madrid: no registro picks de ese partido.",
+  "Sin calificacion para Schalke o Dortmund: no registro picks de ese partido.",
+  "Sin calificacion para Elversberg o Stuttgart: no registro picks de ese partido.",
+  "Sin calificacion para Troyes o Olympique Lyon: no registro picks de ese partido.",
+  "Sin calificacion para Stade Rennais o Brest: no registro picks de ese partido."
  ],
  "errores": []
 }

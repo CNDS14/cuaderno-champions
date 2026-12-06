@@ -17,12 +17,12 @@
   "equipo": "Man City",
   "escudo": "https://crests.football-data.org/65.png",
   "pj": 14,
-  "g": 9,
-  "e": 2,
+  "g": 8,
+  "e": 3,
   "p": 3,
   "gf": 27,
-  "gc": 16,
-  "pts": 29,
+  "gc": 17,
+  "pts": 27,
   "forma": ""
  },
  {
@@ -66,6 +66,19 @@
  },
  {
   "pos": 6,
+  "equipo": "Brentford",
+  "escudo": "https://crests.football-data.org/402.png",
+  "pj": 14,
+  "g": 5,
+  "e": 7,
+  "p": 2,
+  "gf": 26,
+  "gc": 13,
+  "pts": 22,
+  "forma": ""
+ },
+ {
+  "pos": 7,
   "equipo": "Chelsea",
   "escudo": "https://crests.football-data.org/61.png",
   "pj": 14,
@@ -78,7 +91,7 @@
   "forma": ""
  },
  {
-  "pos": 7,
+  "pos": 8,
   "equipo": "Bournemouth",
   "escudo": "https://crests.football-data.org/bournemouth.png",
   "pj": 14,
@@ -88,19 +101,6 @@
   "gf": 20,
   "gc": 17,
   "pts": 22,
-  "forma": ""
- },
- {
-  "pos": 8,
-  "equipo": "Brentford",
-  "escudo": "https://crests.football-data.org/402.png",
-  "pj": 14,
-  "g": 5,
-  "e": 6,
-  "p": 3,
-  "gf": 25,
-  "gc": 13,
-  "pts": 21,
   "forma": ""
  },
  {

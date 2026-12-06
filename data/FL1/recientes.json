@@ -1,21 +1,5 @@
 [
  {
-  "id": 559616,
-  "utc": "2026-11-27T19:45:00Z",
-  "estado": "FT",
-  "minuto": null,
-  "jornada": 12,
-  "sede": "",
-  "arbitro": "Ruddy Buquet",
-  "local": "Brest",
-  "visita": "Paris FC",
-  "idLocal": 512,
-  "idVisita": 1045,
-  "golesLocal": 1,
-  "golesVisita": 0,
-  "comp": "FL1"
- },
- {
   "id": 559612,
   "utc": "2026-11-28T16:15:00Z",
   "estado": "FT",
