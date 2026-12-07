@@ -1,12 +1,30 @@
 {
  "fuentes": {
   "calendarioYTabla": "football-data.org (gratis, temporada en curso)",
-  "cuotas": "the-odds-api.com · 24/450 créditos este mes",
+  "cuotas": "the-odds-api.com · 25/450 créditos este mes",
   "estadisticas": "API-Football"
  },
  "avisos": [
   "Sin calificacion para Real Betis o Como 1907: no registro picks de ese partido.",
-  "Sin calificacion para Slovan Bratislava o Shaktar: no registro picks de ese partido."
+  "Sin calificacion para Slovan Bratislava o Shaktar: no registro picks de ese partido.",
+  "Sin calificacion para Sevilla FC o Málaga: no registro picks de ese partido.",
+  "Sin calificacion para Ipswich Town o Newcastle: no registro picks de ese partido.",
+  "Sin calificacion para Liverpool o Leeds United: no registro picks de ese partido.",
+  "Sin calificacion para Sunderland o Nottingham: no registro picks de ese partido.",
+  "Sin calificacion para Brighton Hove o Everton: no registro picks de ese partido.",
+  "Sin calificacion para Coventry City o Aston Villa: no registro picks de ese partido.",
+  "Sin calificacion para Hull City o Tottenham: no registro picks de ese partido.",
+  "Sin calificacion para Venezia FC o Sassuolo: no registro picks de ese partido.",
+  "Sin calificacion para HSV o Schalke: no registro picks de ese partido.",
+  "Sin calificacion para SC Paderborn o Elversberg: no registro picks de ese partido.",
+  "Sin calificacion para 1. FC Köln o Leipzig: no registro picks de ese partido.",
+  "Sin calificacion para M'gladbach o Frankfurt: no registro picks de ese partido.",
+  "Sin calificacion para Bremen o Leverkusen: no registro picks de ese partido.",
+  "Sin calificacion para Angers SCO o Strasbourg: no registro picks de ese partido.",
+  "Sin calificacion para Brest o Troyes: no registro picks de ese partido.",
+  "Sin calificacion para Le Havre o Le Mans: no registro picks de ese partido.",
+  "Sin calificacion para Stade Rennais o Monaco: no registro picks de ese partido.",
+  "Sin calificacion para Olympique Lyon o Marseille: no registro picks de ese partido."
  ],
  "errores": []
 }
