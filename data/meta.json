@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T04:51:08.579Z",
+ "actualizado": "2026-12-08T16:09:31.141Z",
  "competiciones": [
   {
    "fd": "CL",
@@ -64,7 +64,7 @@
  ],
  "partidosTotales": 58,
  "creditosCuotas": {
-  "gastados": 27,
+  "gastados": 28,
   "tope": 450,
   "mes": "2026-12"
  },
