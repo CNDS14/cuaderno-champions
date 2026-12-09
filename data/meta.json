@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T01:39:34.766Z",
+ "actualizado": "2026-12-09T02:00:37.542Z",
  "competiciones": [
   {
    "fd": "CL",
@@ -18,7 +18,7 @@
    "partidos": 1,
    "hoy": 1,
    "enTabla": 20,
-   "conCuotas": 9,
+   "conCuotas": 0,
    "resultados": 12
   },
   {
@@ -64,13 +64,13 @@
  ],
  "partidosTotales": 51,
  "creditosCuotas": {
-  "gastados": 30,
+  "gastados": 31,
   "tope": 450,
   "mes": "2026-12"
  },
  "picksModelo": {
   "total": 1790,
-  "nuevos": 5,
+  "nuevos": 0,
   "calificados": 1645,
   "aciertos": 1180,
   "brier": 0.1805,
