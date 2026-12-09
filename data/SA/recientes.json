@@ -1,37 +1,5 @@
 [
  {
-  "id": 558516,
-  "utc": "2026-11-30T17:30:00Z",
-  "estado": "FT",
-  "minuto": null,
-  "jornada": 13,
-  "sede": "",
-  "arbitro": "Mattia Drigo",
-  "local": "Lecce",
-  "visita": "Atalanta",
-  "idLocal": 5890,
-  "idVisita": 102,
-  "golesLocal": 1,
-  "golesVisita": 2,
-  "comp": "SA"
- },
- {
-  "id": 558510,
-  "utc": "2026-11-30T19:45:00Z",
-  "estado": "FT",
-  "minuto": null,
-  "jornada": 13,
-  "sede": "",
-  "arbitro": "Marco Di Bello",
-  "local": "Cagliari",
-  "visita": "Milan",
-  "idLocal": 104,
-  "idVisita": 98,
-  "golesLocal": 0,
-  "golesVisita": 1,
-  "comp": "SA"
- },
- {
   "id": 558502,
   "utc": "2026-12-04T19:45:00Z",
   "estado": "FT",

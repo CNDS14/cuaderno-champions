@@ -158,5 +158,37 @@
   "golesLocal": null,
   "golesVisita": null,
   "comp": "SA"
+ },
+ {
+  "id": 558482,
+  "utc": "2026-12-18T17:30:00Z",
+  "estado": "NS",
+  "minuto": null,
+  "jornada": 16,
+  "sede": "",
+  "arbitro": null,
+  "local": "Frosinone",
+  "visita": "Lazio",
+  "idLocal": 470,
+  "idVisita": 110,
+  "golesLocal": null,
+  "golesVisita": null,
+  "comp": "SA"
+ },
+ {
+  "id": 558486,
+  "utc": "2026-12-18T19:45:00Z",
+  "estado": "NS",
+  "minuto": null,
+  "jornada": 16,
+  "sede": "",
+  "arbitro": null,
+  "local": "Lecce",
+  "visita": "Inter",
+  "idLocal": 5890,
+  "idVisita": 108,
+  "golesLocal": null,
+  "golesVisita": null,
+  "comp": "SA"
  }
 ]

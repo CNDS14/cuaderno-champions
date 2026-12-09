@@ -1,21 +1,5 @@
 [
  {
-  "id": 564763,
-  "utc": "2026-11-30T20:00:00Z",
-  "estado": "FT",
-  "minuto": null,
-  "jornada": 14,
-  "sede": "",
-  "arbitro": "Juan Martínez Munuera",
-  "local": "Espanyol",
-  "visita": "Getafe",
-  "idLocal": 80,
-  "idVisita": 82,
-  "golesLocal": 0,
-  "golesVisita": 0,
-  "comp": "PD"
- },
- {
   "id": 564855,
   "utc": "2026-12-02T18:00:00Z",
   "estado": "FT",

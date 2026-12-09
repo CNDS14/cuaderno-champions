@@ -6,18 +6,18 @@
   "partidos": 9,
   "hoy": 9,
   "enTabla": 36,
-  "conCuotas": 7,
-  "resultados": 0
+  "conCuotas": 8,
+  "resultados": 9
  },
  {
   "fd": "PD",
   "nombre": "LaLiga",
   "pais": "España",
-  "partidos": 11,
-  "hoy": 0,
+  "partidos": 1,
+  "hoy": 1,
   "enTabla": 20,
   "conCuotas": 9,
-  "resultados": 13
+  "resultados": 12
  },
  {
   "fd": "PL",
@@ -33,17 +33,17 @@
   "fd": "SA",
   "nombre": "Serie A",
   "pais": "Italia",
-  "partidos": 10,
+  "partidos": 12,
   "hoy": 0,
   "enTabla": 20,
   "conCuotas": 0,
-  "resultados": 12
+  "resultados": 10
  },
  {
   "fd": "BL1",
   "nombre": "Bundesliga",
   "pais": "Alemania",
-  "partidos": 9,
+  "partidos": 10,
   "hoy": 0,
   "enTabla": 18,
   "conCuotas": 0,
