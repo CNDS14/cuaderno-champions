@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T03:59:56.207Z",
+ "actualizado": "2026-12-10T05:11:06.231Z",
  "competiciones": [
   {
    "fd": "CL",
@@ -19,7 +19,7 @@
    "hoy": 0,
    "enTabla": 20,
    "conCuotas": 0,
-   "resultados": 12
+   "resultados": 13
   },
   {
    "fd": "PL",
@@ -70,7 +70,7 @@
  },
  "picksModelo": {
   "total": 1820,
-  "nuevos": 30,
+  "nuevos": 0,
   "calificados": 1680,
   "aciertos": 1202,
   "brier": 0.1808,

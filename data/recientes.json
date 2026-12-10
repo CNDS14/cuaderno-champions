@@ -480,6 +480,22 @@
   "comp": "PD"
  },
  {
+  "id": 564698,
+  "utc": "2026-12-09T19:00:00Z",
+  "estado": "FT",
+  "minuto": null,
+  "jornada": 8,
+  "sede": "",
+  "arbitro": "José Sánchez Martínez",
+  "local": "Rayo Vallecano",
+  "visita": "Athletic",
+  "idLocal": 87,
+  "idVisita": 77,
+  "golesLocal": 0,
+  "golesVisita": 5,
+  "comp": "PD"
+ },
+ {
   "id": 560663,
   "utc": "2026-12-02T19:30:00Z",
   "estado": "FT",
