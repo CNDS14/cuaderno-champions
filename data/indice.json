@@ -3,18 +3,18 @@
   "fd": "CL",
   "nombre": "Champions League",
   "pais": "Europa",
-  "partidos": 9,
-  "hoy": 9,
+  "partidos": 0,
+  "hoy": 0,
   "enTabla": 36,
   "conCuotas": 8,
-  "resultados": 9
+  "resultados": 18
  },
  {
   "fd": "PD",
   "nombre": "LaLiga",
   "pais": "España",
-  "partidos": 1,
-  "hoy": 1,
+  "partidos": 14,
+  "hoy": 0,
   "enTabla": 20,
   "conCuotas": 0,
   "resultados": 12
@@ -23,17 +23,17 @@
   "fd": "PL",
   "nombre": "Premier League",
   "pais": "Inglaterra",
-  "partidos": 10,
+  "partidos": 15,
   "hoy": 0,
   "enTabla": 20,
   "conCuotas": 3,
-  "resultados": 20
+  "resultados": 19
  },
  {
   "fd": "SA",
   "nombre": "Serie A",
   "pais": "Italia",
-  "partidos": 12,
+  "partidos": 15,
   "hoy": 0,
   "enTabla": 20,
   "conCuotas": 0,
@@ -43,7 +43,7 @@
   "fd": "BL1",
   "nombre": "Bundesliga",
   "pais": "Alemania",
-  "partidos": 10,
+  "partidos": 15,
   "hoy": 0,
   "enTabla": 18,
   "conCuotas": 0,

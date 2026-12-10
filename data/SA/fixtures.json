@@ -190,5 +190,53 @@
   "golesLocal": null,
   "golesVisita": null,
   "comp": "SA"
+ },
+ {
+  "id": 558480,
+  "utc": "2026-12-19T14:00:00Z",
+  "estado": "NS",
+  "minuto": null,
+  "jornada": 16,
+  "sede": "",
+  "arbitro": null,
+  "local": "Sassuolo",
+  "visita": "Parma",
+  "idLocal": 471,
+  "idVisita": 112,
+  "golesLocal": null,
+  "golesVisita": null,
+  "comp": "SA"
+ },
+ {
+  "id": 558479,
+  "utc": "2026-12-19T17:00:00Z",
+  "estado": "NS",
+  "minuto": null,
+  "jornada": 16,
+  "sede": "",
+  "arbitro": null,
+  "local": "Milan",
+  "visita": "Como 1907",
+  "idLocal": 98,
+  "idVisita": 7397,
+  "golesLocal": null,
+  "golesVisita": null,
+  "comp": "SA"
+ },
+ {
+  "id": 558481,
+  "utc": "2026-12-19T19:45:00Z",
+  "estado": "NS",
+  "minuto": null,
+  "jornada": 16,
+  "sede": "",
+  "arbitro": null,
+  "local": "Roma",
+  "visita": "Juventus",
+  "idLocal": 100,
+  "idVisita": 109,
+  "golesLocal": null,
+  "golesVisita": null,
+  "comp": "SA"
  }
 ]

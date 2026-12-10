@@ -1,5 +1,395 @@
 [
  {
+  "fixId": 558481,
+  "partido": "Roma vs Juventus",
+  "utc": "2026-12-19T19:45:00Z",
+  "grupo": "Resultado",
+  "etiqueta": "Roma gana",
+  "k": "1X2::H",
+  "p": 0.4219,
+  "registradoEl": "2026-12-10T03:59:56.039Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 558481,
+  "partido": "Roma vs Juventus",
+  "utc": "2026-12-19T19:45:00Z",
+  "grupo": "Doble oportunidad",
+  "etiqueta": "Roma o empate",
+  "k": "DO::1X",
+  "p": 0.7163,
+  "registradoEl": "2026-12-10T03:59:56.039Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 558481,
+  "partido": "Roma vs Juventus",
+  "utc": "2026-12-19T19:45:00Z",
+  "grupo": "Total de goles",
+  "etiqueta": "Menos de 3.5",
+  "k": "OU::U|3.5",
+  "p": 0.8164,
+  "registradoEl": "2026-12-10T03:59:56.039Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 558481,
+  "partido": "Roma vs Juventus",
+  "utc": "2026-12-19T19:45:00Z",
+  "grupo": "Ambos anotan",
+  "etiqueta": "Ambos anotan — No",
+  "k": "AA::N",
+  "p": 0.554,
+  "registradoEl": "2026-12-10T03:59:56.039Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 558481,
+  "partido": "Roma vs Juventus",
+  "utc": "2026-12-19T19:45:00Z",
+  "grupo": "Portería a cero",
+  "etiqueta": "Juventus recibe gol",
+  "k": "PA::NV",
+  "p": 0.7122,
+  "registradoEl": "2026-12-10T03:59:56.039Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 564792,
+  "partido": "Osasuna vs Villarreal",
+  "utc": "2026-12-19T17:30:00Z",
+  "grupo": "Resultado",
+  "etiqueta": "Villarreal gana",
+  "k": "1X2::A",
+  "p": 0.4148,
+  "registradoEl": "2026-12-10T03:59:56.036Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 564792,
+  "partido": "Osasuna vs Villarreal",
+  "utc": "2026-12-19T17:30:00Z",
+  "grupo": "Doble oportunidad",
+  "etiqueta": "Cualquiera gana",
+  "k": "DO::12",
+  "p": 0.7479,
+  "registradoEl": "2026-12-10T03:59:56.036Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 564792,
+  "partido": "Osasuna vs Villarreal",
+  "utc": "2026-12-19T17:30:00Z",
+  "grupo": "Total de goles",
+  "etiqueta": "Más de 1.5",
+  "k": "OU::O|1.5",
+  "p": 0.7932,
+  "registradoEl": "2026-12-10T03:59:56.036Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 564792,
+  "partido": "Osasuna vs Villarreal",
+  "utc": "2026-12-19T17:30:00Z",
+  "grupo": "Ambos anotan",
+  "etiqueta": "Ambos anotan — Sí",
+  "k": "AA::S",
+  "p": 0.5923,
+  "registradoEl": "2026-12-10T03:59:56.036Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 564792,
+  "partido": "Osasuna vs Villarreal",
+  "utc": "2026-12-19T17:30:00Z",
+  "grupo": "Portería a cero",
+  "etiqueta": "Osasuna recibe gol",
+  "k": "PA::NL",
+  "p": 0.789,
+  "registradoEl": "2026-12-10T03:59:56.036Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 560700,
+  "partido": "Liverpool vs Tottenham",
+  "utc": "2026-12-19T17:30:00Z",
+  "grupo": "Resultado",
+  "etiqueta": "Liverpool gana",
+  "k": "1X2::H",
+  "p": 0.6451,
+  "registradoEl": "2026-12-10T03:59:56.037Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 560700,
+  "partido": "Liverpool vs Tottenham",
+  "utc": "2026-12-19T17:30:00Z",
+  "grupo": "Doble oportunidad",
+  "etiqueta": "Liverpool o empate",
+  "k": "DO::1X",
+  "p": 0.8373,
+  "registradoEl": "2026-12-10T03:59:56.037Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 560700,
+  "partido": "Liverpool vs Tottenham",
+  "utc": "2026-12-19T17:30:00Z",
+  "grupo": "Total de goles",
+  "etiqueta": "Más de 1.5",
+  "k": "OU::O|1.5",
+  "p": 0.8563,
+  "registradoEl": "2026-12-10T03:59:56.037Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 560700,
+  "partido": "Liverpool vs Tottenham",
+  "utc": "2026-12-19T17:30:00Z",
+  "grupo": "Ambos anotan",
+  "etiqueta": "Ambos anotan — Sí",
+  "k": "AA::S",
+  "p": 0.6009,
+  "registradoEl": "2026-12-10T03:59:56.037Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 560700,
+  "partido": "Liverpool vs Tottenham",
+  "utc": "2026-12-19T17:30:00Z",
+  "grupo": "Portería a cero",
+  "etiqueta": "Tottenham recibe gol",
+  "k": "PA::NV",
+  "p": 0.9013,
+  "registradoEl": "2026-12-10T03:59:56.037Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 565898,
+  "partido": "Leipzig vs Dortmund",
+  "utc": "2026-12-19T17:30:00Z",
+  "grupo": "Resultado",
+  "etiqueta": "Dortmund gana",
+  "k": "1X2::A",
+  "p": 0.4345,
+  "registradoEl": "2026-12-10T03:59:56.039Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 565898,
+  "partido": "Leipzig vs Dortmund",
+  "utc": "2026-12-19T17:30:00Z",
+  "grupo": "Doble oportunidad",
+  "etiqueta": "Cualquiera gana",
+  "k": "DO::12",
+  "p": 0.7447,
+  "registradoEl": "2026-12-10T03:59:56.039Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 565898,
+  "partido": "Leipzig vs Dortmund",
+  "utc": "2026-12-19T17:30:00Z",
+  "grupo": "Total de goles",
+  "etiqueta": "Más de 1.5",
+  "k": "OU::O|1.5",
+  "p": 0.7785,
+  "registradoEl": "2026-12-10T03:59:56.039Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 565898,
+  "partido": "Leipzig vs Dortmund",
+  "utc": "2026-12-19T17:30:00Z",
+  "grupo": "Ambos anotan",
+  "etiqueta": "Ambos anotan — Sí",
+  "k": "AA::S",
+  "p": 0.5731,
+  "registradoEl": "2026-12-10T03:59:56.039Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 565898,
+  "partido": "Leipzig vs Dortmund",
+  "utc": "2026-12-19T17:30:00Z",
+  "grupo": "Portería a cero",
+  "etiqueta": "Leipzig recibe gol",
+  "k": "PA::NL",
+  "p": 0.7891,
+  "registradoEl": "2026-12-10T03:59:56.039Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 558480,
+  "partido": "Sassuolo vs Parma",
+  "utc": "2026-12-19T14:00:00Z",
+  "grupo": "Resultado",
+  "etiqueta": "Sassuolo gana",
+  "k": "1X2::H",
+  "p": 0.4812,
+  "registradoEl": "2026-12-10T03:59:56.038Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 558480,
+  "partido": "Sassuolo vs Parma",
+  "utc": "2026-12-19T14:00:00Z",
+  "grupo": "Doble oportunidad",
+  "etiqueta": "Sassuolo o empate",
+  "k": "DO::1X",
+  "p": 0.7733,
+  "registradoEl": "2026-12-10T03:59:56.038Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 558480,
+  "partido": "Sassuolo vs Parma",
+  "utc": "2026-12-19T14:00:00Z",
+  "grupo": "Total de goles",
+  "etiqueta": "Menos de 3.5",
+  "k": "OU::U|3.5",
+  "p": 0.8328,
+  "registradoEl": "2026-12-10T03:59:56.038Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 558480,
+  "partido": "Sassuolo vs Parma",
+  "utc": "2026-12-19T14:00:00Z",
+  "grupo": "Ambos anotan",
+  "etiqueta": "Ambos anotan — No",
+  "k": "AA::N",
+  "p": 0.5888,
+  "registradoEl": "2026-12-10T03:59:56.038Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 558480,
+  "partido": "Sassuolo vs Parma",
+  "utc": "2026-12-19T14:00:00Z",
+  "grupo": "Portería a cero",
+  "etiqueta": "Parma recibe gol",
+  "k": "PA::NV",
+  "p": 0.7322,
+  "registradoEl": "2026-12-10T03:59:56.038Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 560695,
+  "partido": "Brentford vs Newcastle",
+  "utc": "2026-12-19T12:30:00Z",
+  "grupo": "Resultado",
+  "etiqueta": "Brentford gana",
+  "k": "1X2::H",
+  "p": 0.4505,
+  "registradoEl": "2026-12-10T03:59:56.037Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 560695,
+  "partido": "Brentford vs Newcastle",
+  "utc": "2026-12-19T12:30:00Z",
+  "grupo": "Doble oportunidad",
+  "etiqueta": "Cualquiera gana",
+  "k": "DO::12",
+  "p": 0.7592,
+  "registradoEl": "2026-12-10T03:59:56.037Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 560695,
+  "partido": "Brentford vs Newcastle",
+  "utc": "2026-12-19T12:30:00Z",
+  "grupo": "Total de goles",
+  "etiqueta": "Más de 1.5",
+  "k": "OU::O|1.5",
+  "p": 0.821,
+  "registradoEl": "2026-12-10T03:59:56.037Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 560695,
+  "partido": "Brentford vs Newcastle",
+  "utc": "2026-12-19T12:30:00Z",
+  "grupo": "Ambos anotan",
+  "etiqueta": "Ambos anotan — Sí",
+  "k": "AA::S",
+  "p": 0.621,
+  "registradoEl": "2026-12-10T03:59:56.037Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
+  "fixId": 560695,
+  "partido": "Brentford vs Newcastle",
+  "utc": "2026-12-19T12:30:00Z",
+  "grupo": "Portería a cero",
+  "etiqueta": "Newcastle recibe gol",
+  "k": "PA::NV",
+  "p": 0.8216,
+  "registradoEl": "2026-12-10T03:59:56.037Z",
+  "gl": null,
+  "gv": null,
+  "ok": null
+ },
+ {
   "fixId": 558486,
   "partido": "Lecce vs Inter",
   "utc": "2026-12-18T19:45:00Z",
@@ -1438,9 +1828,9 @@
   "k": "1X2::H",
   "p": 0.4538,
   "registradoEl": "2026-11-30T02:51:06.633Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 4,
+  "ok": false
  },
  {
   "fixId": 575280,
@@ -1451,9 +1841,9 @@
   "k": "DO::1X",
   "p": 0.737,
   "registradoEl": "2026-11-30T02:51:06.633Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 4,
+  "ok": false
  },
  {
   "fixId": 575280,
@@ -1464,9 +1854,9 @@
   "k": "OU::U|3.5",
   "p": 0.7956,
   "registradoEl": "2026-11-30T02:51:06.633Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 4,
+  "ok": false
  },
  {
   "fixId": 575280,
@@ -1477,9 +1867,9 @@
   "k": "AA::N",
   "p": 0.5372,
   "registradoEl": "2026-11-30T02:51:06.633Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 4,
+  "ok": false
  },
  {
   "fixId": 575280,
@@ -1490,9 +1880,9 @@
   "k": "PA::NV",
   "p": 0.7418,
   "registradoEl": "2026-11-30T02:51:06.633Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 4,
+  "ok": true
  },
  {
   "fixId": 575286,
@@ -1503,9 +1893,9 @@
   "k": "1X2::A",
   "p": 0.376,
   "registradoEl": "2026-11-30T02:51:06.633Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": false
  },
  {
   "fixId": 575286,
@@ -1516,9 +1906,9 @@
   "k": "DO::12",
   "p": 0.7505,
   "registradoEl": "2026-11-30T02:51:06.633Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 575286,
@@ -1529,9 +1919,9 @@
   "k": "OU::O|1.5",
   "p": 0.8049,
   "registradoEl": "2026-11-30T02:51:06.633Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 575286,
@@ -1542,9 +1932,9 @@
   "k": "AA::S",
   "p": 0.6077,
   "registradoEl": "2026-11-30T02:51:06.633Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 575286,
@@ -1555,9 +1945,9 @@
   "k": "PA::NL",
   "p": 0.7778,
   "registradoEl": "2026-11-30T02:51:06.633Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 575290,
@@ -1568,9 +1958,9 @@
   "k": "1X2::H",
   "p": 0.5231,
   "registradoEl": "2026-11-30T02:51:06.634Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 1,
+  "gv": 1,
+  "ok": false
  },
  {
   "fixId": 575290,
@@ -1581,9 +1971,9 @@
   "k": "DO::12",
   "p": 0.7691,
   "registradoEl": "2026-11-30T02:51:06.634Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 1,
+  "gv": 1,
+  "ok": false
  },
  {
   "fixId": 575290,
@@ -1594,9 +1984,9 @@
   "k": "OU::O|1.5",
   "p": 0.8209,
   "registradoEl": "2026-11-30T02:51:06.634Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 1,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 575290,
@@ -1607,9 +1997,9 @@
   "k": "AA::S",
   "p": 0.6041,
   "registradoEl": "2026-11-30T02:51:06.634Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 1,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 575290,
@@ -1620,9 +2010,9 @@
   "k": "PA::NV",
   "p": 0.8481,
   "registradoEl": "2026-11-30T02:51:06.634Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 1,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 575295,
@@ -1633,9 +2023,9 @@
   "k": "1X2::A",
   "p": 0.3865,
   "registradoEl": "2026-11-30T02:51:06.634Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 1,
+  "gv": 2,
+  "ok": true
  },
  {
   "fixId": 575295,
@@ -1646,9 +2036,9 @@
   "k": "DO::12",
   "p": 0.751,
   "registradoEl": "2026-11-30T02:51:06.634Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 1,
+  "gv": 2,
+  "ok": true
  },
  {
   "fixId": 575295,
@@ -1659,9 +2049,9 @@
   "k": "OU::O|1.5",
   "p": 0.8063,
   "registradoEl": "2026-11-30T02:51:06.634Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 1,
+  "gv": 2,
+  "ok": true
  },
  {
   "fixId": 575295,
@@ -1672,9 +2062,9 @@
   "k": "AA::S",
   "p": 0.6092,
   "registradoEl": "2026-11-30T02:51:06.634Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 1,
+  "gv": 2,
+  "ok": true
  },
  {
   "fixId": 575295,
@@ -1685,9 +2075,9 @@
   "k": "PA::NL",
   "p": 0.7839,
   "registradoEl": "2026-11-30T02:51:06.634Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 1,
+  "gv": 2,
+  "ok": true
  },
  {
   "fixId": 575315,
@@ -1698,9 +2088,9 @@
   "k": "1X2::H",
   "p": 0.489,
   "registradoEl": "2026-11-30T02:51:06.634Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 4,
+  "gv": 0,
+  "ok": true
  },
  {
   "fixId": 575315,
@@ -1711,9 +2101,9 @@
   "k": "DO::12",
   "p": 0.7558,
   "registradoEl": "2026-11-30T02:51:06.634Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 4,
+  "gv": 0,
+  "ok": true
  },
  {
   "fixId": 575315,
@@ -1724,9 +2114,9 @@
   "k": "OU::O|1.5",
   "p": 0.7943,
   "registradoEl": "2026-11-30T02:51:06.634Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 4,
+  "gv": 0,
+  "ok": true
  },
  {
   "fixId": 575315,
@@ -1737,9 +2127,9 @@
   "k": "AA::S",
   "p": 0.5807,
   "registradoEl": "2026-11-30T02:51:06.634Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 4,
+  "gv": 0,
+  "ok": false
  },
  {
   "fixId": 575315,
@@ -1750,9 +2140,9 @@
   "k": "PA::NV",
   "p": 0.821,
   "registradoEl": "2026-11-30T02:51:06.634Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 4,
+  "gv": 0,
+  "ok": true
  },
  {
   "fixId": 575317,
@@ -1763,9 +2153,9 @@
   "k": "1X2::A",
   "p": 0.5074,
   "registradoEl": "2026-11-30T02:51:06.634Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 2,
+  "ok": false
  },
  {
   "fixId": 575317,
@@ -1776,9 +2166,9 @@
   "k": "DO::12",
   "p": 0.7582,
   "registradoEl": "2026-11-30T02:51:06.634Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 2,
+  "ok": false
  },
  {
   "fixId": 575317,
@@ -1789,9 +2179,9 @@
   "k": "OU::O|1.5",
   "p": 0.7924,
   "registradoEl": "2026-11-30T02:51:06.634Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 2,
+  "ok": true
  },
  {
   "fixId": 575317,
@@ -1802,9 +2192,9 @@
   "k": "AA::S",
   "p": 0.5734,
   "registradoEl": "2026-11-30T02:51:06.634Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 2,
+  "ok": true
  },
  {
   "fixId": 575317,
@@ -1815,9 +2205,9 @@
   "k": "PA::NL",
   "p": 0.8269,
   "registradoEl": "2026-11-30T02:51:06.634Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 2,
+  "ok": true
  },
  {
   "fixId": 575322,
@@ -1828,9 +2218,9 @@
   "k": "1X2::H",
   "p": 0.3994,
   "registradoEl": "2026-11-30T02:51:06.635Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 0,
+  "gv": 1,
+  "ok": false
  },
  {
   "fixId": 575322,
@@ -1841,9 +2231,9 @@
   "k": "DO::12",
   "p": 0.7227,
   "registradoEl": "2026-11-30T02:51:06.635Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 0,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 575322,
@@ -1854,9 +2244,9 @@
   "k": "OU::U|3.5",
   "p": 0.7598,
   "registradoEl": "2026-11-30T02:51:06.635Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 0,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 575322,
@@ -1867,9 +2257,9 @@
   "k": "AA::S",
   "p": 0.509,
   "registradoEl": "2026-11-30T02:51:06.635Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 0,
+  "gv": 1,
+  "ok": false
  },
  {
   "fixId": 575322,
@@ -1880,9 +2270,9 @@
   "k": "PA::NV",
   "p": 0.7341,
   "registradoEl": "2026-11-30T02:51:06.635Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 0,
+  "gv": 1,
+  "ok": false
  },
  {
   "fixId": 575415,

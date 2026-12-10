@@ -66,6 +66,19 @@
  },
  {
   "pos": 6,
+  "equipo": "Athletic",
+  "escudo": "https://crests.football-data.org/77.png",
+  "pj": 15,
+  "g": 6,
+  "e": 5,
+  "p": 4,
+  "gf": 25,
+  "gc": 16,
+  "pts": 23,
+  "forma": ""
+ },
+ {
+  "pos": 7,
   "equipo": "Real Sociedad",
   "escudo": "https://crests.football-data.org/92.png",
   "pj": 16,
@@ -78,7 +91,7 @@
   "forma": ""
  },
  {
-  "pos": 7,
+  "pos": 8,
   "equipo": "Villarreal",
   "escudo": "https://crests.football-data.org/94.png",
   "pj": 15,
@@ -88,19 +101,6 @@
   "gf": 24,
   "gc": 20,
   "pts": 21,
-  "forma": ""
- },
- {
-  "pos": 8,
-  "equipo": "Athletic",
-  "escudo": "https://crests.football-data.org/77.png",
-  "pj": 14,
-  "g": 5,
-  "e": 5,
-  "p": 4,
-  "gf": 20,
-  "gc": 16,
-  "pts": 20,
   "forma": ""
  },
  {
@@ -159,12 +159,12 @@
   "pos": 13,
   "equipo": "Rayo Vallecano",
   "escudo": "https://crests.football-data.org/87.png",
-  "pj": 14,
+  "pj": 15,
   "g": 5,
   "e": 3,
-  "p": 6,
+  "p": 7,
   "gf": 18,
-  "gc": 23,
+  "gc": 28,
   "pts": 18,
   "forma": ""
  },
