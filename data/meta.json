@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T21:10:21.994Z",
+ "actualizado": "2026-12-11T06:28:16.224Z",
  "competiciones": [
   {
    "fd": "CL",
@@ -15,28 +15,28 @@
    "fd": "PD",
    "nombre": "LaLiga",
    "pais": "España",
-   "partidos": 14,
-   "hoy": 0,
+   "partidos": 1,
+   "hoy": 1,
    "enTabla": 20,
-   "conCuotas": 12,
-   "resultados": 13
+   "conCuotas": 1,
+   "resultados": 11
   },
   {
    "fd": "PL",
    "nombre": "Premier League",
    "pais": "Inglaterra",
-   "partidos": 15,
+   "partidos": 19,
    "hoy": 0,
    "enTabla": 20,
    "conCuotas": 3,
-   "resultados": 19
+   "resultados": 11
   },
   {
    "fd": "SA",
    "nombre": "Serie A",
    "pais": "Italia",
-   "partidos": 15,
-   "hoy": 0,
+   "partidos": 1,
+   "hoy": 1,
    "enTabla": 20,
    "conCuotas": 0,
    "resultados": 10
@@ -45,8 +45,8 @@
    "fd": "BL1",
    "nombre": "Bundesliga",
    "pais": "Alemania",
-   "partidos": 15,
-   "hoy": 0,
+   "partidos": 1,
+   "hoy": 1,
    "enTabla": 18,
    "conCuotas": 0,
    "resultados": 9
@@ -55,22 +55,22 @@
    "fd": "FL1",
    "nombre": "Ligue 1",
    "pais": "Francia",
-   "partidos": 9,
-   "hoy": 0,
+   "partidos": 1,
+   "hoy": 1,
    "enTabla": 18,
    "conCuotas": 0,
    "resultados": 9
   }
  ],
- "partidosTotales": 68,
+ "partidosTotales": 23,
  "creditosCuotas": {
-  "gastados": 34,
+  "gastados": 35,
   "tope": 450,
   "mes": "2026-12"
  },
  "picksModelo": {
-  "total": 1820,
-  "nuevos": 0,
+  "total": 1830,
+  "nuevos": 10,
   "calificados": 1680,
   "aciertos": 1202,
   "brier": 0.1808,
