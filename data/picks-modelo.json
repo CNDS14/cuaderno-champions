@@ -1568,9 +1568,9 @@
   "k": "1X2::A",
   "p": 0.4766,
   "registradoEl": "2026-12-03T15:42:48.331Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 0,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 558492,
@@ -1581,9 +1581,9 @@
   "k": "DO::X2",
   "p": 0.7677,
   "registradoEl": "2026-12-03T15:42:48.331Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 0,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 558492,
@@ -1594,9 +1594,9 @@
   "k": "OU::U|3.5",
   "p": 0.8281,
   "registradoEl": "2026-12-03T15:42:48.331Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 0,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 558492,
@@ -1607,9 +1607,9 @@
   "k": "AA::N",
   "p": 0.5814,
   "registradoEl": "2026-12-03T15:42:48.331Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 0,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 558492,
@@ -1620,9 +1620,9 @@
   "k": "PA::NL",
   "p": 0.733,
   "registradoEl": "2026-12-03T15:42:48.331Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 0,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 559596,
@@ -1633,9 +1633,9 @@
   "k": "1X2::H",
   "p": 0.6205,
   "registradoEl": "2026-12-03T15:42:48.334Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 0,
+  "ok": true
  },
  {
   "fixId": 559596,
@@ -1646,9 +1646,9 @@
   "k": "DO::1X",
   "p": 0.8337,
   "registradoEl": "2026-12-03T15:42:48.334Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 0,
+  "ok": true
  },
  {
   "fixId": 559596,
@@ -1659,9 +1659,9 @@
   "k": "OU::O|1.5",
   "p": 0.802,
   "registradoEl": "2026-12-03T15:42:48.334Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 0,
+  "ok": true
  },
  {
   "fixId": 559596,
@@ -1672,9 +1672,9 @@
   "k": "AA::S",
   "p": 0.5376,
   "registradoEl": "2026-12-03T15:42:48.334Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 0,
+  "ok": false
  },
  {
   "fixId": 559596,
@@ -1685,9 +1685,9 @@
   "k": "PA::NV",
   "p": 0.8691,
   "registradoEl": "2026-12-03T15:42:48.334Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 0,
+  "ok": true
  },
  {
   "fixId": 560691,
@@ -1698,9 +1698,9 @@
   "k": "1X2::A",
   "p": 0.3981,
   "registradoEl": "2026-12-04T09:53:31.201Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 0,
+  "gv": 2,
+  "ok": true
  },
  {
   "fixId": 560691,
@@ -1711,9 +1711,9 @@
   "k": "DO::12",
   "p": 0.742,
   "registradoEl": "2026-12-04T09:53:31.201Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 0,
+  "gv": 2,
+  "ok": true
  },
  {
   "fixId": 560691,
@@ -1724,9 +1724,9 @@
   "k": "OU::O|1.5",
   "p": 0.7771,
   "registradoEl": "2026-12-04T09:53:31.201Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 0,
+  "gv": 2,
+  "ok": true
  },
  {
   "fixId": 560691,
@@ -1737,9 +1737,9 @@
   "k": "AA::S",
   "p": 0.5754,
   "registradoEl": "2026-12-04T09:53:31.201Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 0,
+  "gv": 2,
+  "ok": false
  },
  {
   "fixId": 560691,
@@ -1750,9 +1750,9 @@
   "k": "PA::NL",
   "p": 0.7709,
   "registradoEl": "2026-12-04T09:53:31.201Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 0,
+  "gv": 2,
+  "ok": true
  },
  {
   "fixId": 565886,

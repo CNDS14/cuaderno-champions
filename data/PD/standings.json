@@ -3,13 +3,13 @@
   "pos": 1,
   "equipo": "Barça",
   "escudo": "https://crests.football-data.org/81.png",
-  "pj": 16,
-  "g": 15,
+  "pj": 17,
+  "g": 16,
   "e": 0,
   "p": 1,
-  "gf": 62,
+  "gf": 68,
   "gc": 18,
-  "pts": 45,
+  "pts": 48,
   "forma": ""
  },
  {
@@ -66,6 +66,19 @@
  },
  {
   "pos": 6,
+  "equipo": "Villarreal",
+  "escudo": "https://crests.football-data.org/94.png",
+  "pj": 16,
+  "g": 7,
+  "e": 3,
+  "p": 6,
+  "gf": 26,
+  "gc": 20,
+  "pts": 24,
+  "forma": ""
+ },
+ {
+  "pos": 7,
   "equipo": "Athletic",
   "escudo": "https://crests.football-data.org/77.png",
   "pj": 15,
@@ -78,7 +91,7 @@
   "forma": ""
  },
  {
-  "pos": 7,
+  "pos": 8,
   "equipo": "Real Sociedad",
   "escudo": "https://crests.football-data.org/92.png",
   "pj": 16,
@@ -91,29 +104,16 @@
   "forma": ""
  },
  {
-  "pos": 8,
-  "equipo": "Villarreal",
-  "escudo": "https://crests.football-data.org/94.png",
-  "pj": 15,
-  "g": 6,
-  "e": 3,
-  "p": 6,
-  "gf": 24,
-  "gc": 20,
-  "pts": 21,
-  "forma": ""
- },
- {
   "pos": 9,
   "equipo": "Alavés",
   "escudo": "https://crests.football-data.org/263.png",
-  "pj": 15,
+  "pj": 16,
   "g": 5,
-  "e": 5,
+  "e": 6,
   "p": 5,
-  "gf": 22,
-  "gc": 21,
-  "pts": 20,
+  "gf": 25,
+  "gc": 24,
+  "pts": 21,
   "forma": ""
  },
  {
@@ -159,12 +159,12 @@
   "pos": 13,
   "equipo": "Rayo Vallecano",
   "escudo": "https://crests.football-data.org/87.png",
-  "pj": 15,
+  "pj": 16,
   "g": 5,
   "e": 3,
-  "p": 7,
+  "p": 8,
   "gf": 18,
-  "gc": 28,
+  "gc": 30,
   "pts": 18,
   "forma": ""
  },
@@ -209,6 +209,19 @@
  },
  {
   "pos": 17,
+  "equipo": "Levante",
+  "escudo": "https://crests.football-data.org/88.png",
+  "pj": 16,
+  "g": 2,
+  "e": 7,
+  "p": 7,
+  "gf": 22,
+  "gc": 30,
+  "pts": 13,
+  "forma": ""
+ },
+ {
+  "pos": 18,
   "equipo": "Getafe",
   "escudo": "https://crests.football-data.org/82.png",
   "pj": 15,
@@ -218,19 +231,6 @@
   "gf": 8,
   "gc": 24,
   "pts": 13,
-  "forma": ""
- },
- {
-  "pos": 18,
-  "equipo": "Levante",
-  "escudo": "https://crests.football-data.org/88.png",
-  "pj": 15,
-  "g": 2,
-  "e": 6,
-  "p": 7,
-  "gf": 19,
-  "gc": 27,
-  "pts": 12,
   "forma": ""
  },
  {
@@ -250,12 +250,12 @@
   "pos": 20,
   "equipo": "Málaga",
   "escudo": "https://crests.football-data.org/84.png",
-  "pj": 15,
+  "pj": 16,
   "g": 0,
   "e": 5,
-  "p": 10,
+  "p": 11,
   "gf": 13,
-  "gc": 34,
+  "gc": 40,
   "pts": 5,
   "forma": ""
  }
