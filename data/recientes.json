@@ -464,20 +464,20 @@
   "comp": "PD"
  },
  {
-  "id": 560662,
-  "utc": "2026-12-03T20:00:00Z",
+  "id": 564783,
+  "utc": "2026-12-11T20:00:00Z",
   "estado": "FT",
   "minuto": null,
-  "jornada": 13,
+  "jornada": 16,
   "sede": "",
-  "arbitro": "Paul Tierney",
-  "local": "Tottenham",
-  "visita": "Fulham",
-  "idLocal": 73,
-  "idVisita": 63,
-  "golesLocal": 1,
-  "golesVisita": 1,
-  "comp": "PL"
+  "arbitro": "Jon González Esteban",
+  "local": "Elche",
+  "visita": "Sevilla FC",
+  "idLocal": 285,
+  "idVisita": 559,
+  "golesLocal": 0,
+  "golesVisita": 0,
+  "comp": "PD"
  },
  {
   "id": 560676,

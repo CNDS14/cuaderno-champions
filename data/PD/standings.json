@@ -55,13 +55,13 @@
   "pos": 5,
   "equipo": "Sevilla FC",
   "escudo": "https://crests.football-data.org/559.png",
-  "pj": 15,
+  "pj": 16,
   "g": 7,
-  "e": 4,
+  "e": 5,
   "p": 4,
   "gf": 28,
   "gc": 23,
-  "pts": 25,
+  "pts": 26,
   "forma": ""
  },
  {
@@ -237,13 +237,13 @@
   "pos": 19,
   "equipo": "Elche",
   "escudo": "https://crests.football-data.org/285.png",
-  "pj": 15,
+  "pj": 16,
   "g": 2,
-  "e": 5,
+  "e": 6,
   "p": 8,
   "gf": 17,
   "gc": 26,
-  "pts": 11,
+  "pts": 12,
   "forma": ""
  },
  {

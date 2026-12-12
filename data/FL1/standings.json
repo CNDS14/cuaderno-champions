@@ -131,6 +131,19 @@
  },
  {
   "pos": 11,
+  "equipo": "Toulouse",
+  "escudo": "https://crests.football-data.org/511.png",
+  "pj": 14,
+  "g": 4,
+  "e": 6,
+  "p": 4,
+  "gf": 20,
+  "gc": 20,
+  "pts": 18,
+  "forma": ""
+ },
+ {
+  "pos": 12,
   "equipo": "RC Lens",
   "escudo": "https://crests.football-data.org/546.png",
   "pj": 13,
@@ -138,19 +151,6 @@
   "e": 2,
   "p": 6,
   "gf": 23,
-  "gc": 19,
-  "pts": 17,
-  "forma": ""
- },
- {
-  "pos": 12,
-  "equipo": "Toulouse",
-  "escudo": "https://crests.football-data.org/511.png",
-  "pj": 13,
-  "g": 4,
-  "e": 5,
-  "p": 4,
-  "gf": 19,
   "gc": 19,
   "pts": 17,
   "forma": ""
@@ -185,13 +185,13 @@
   "pos": 15,
   "equipo": "Auxerre",
   "escudo": "https://crests.football-data.org/519.png",
-  "pj": 13,
+  "pj": 14,
   "g": 3,
-  "e": 3,
+  "e": 4,
   "p": 7,
-  "gf": 15,
-  "gc": 28,
-  "pts": 12,
+  "gf": 16,
+  "gc": 29,
+  "pts": 13,
   "forma": ""
  },
  {
