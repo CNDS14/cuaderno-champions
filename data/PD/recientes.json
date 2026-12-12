@@ -174,21 +174,5 @@
   "golesLocal": 0,
   "golesVisita": 5,
   "comp": "PD"
- },
- {
-  "id": 564783,
-  "utc": "2026-12-11T20:00:00Z",
-  "estado": "FT",
-  "minuto": null,
-  "jornada": 16,
-  "sede": "",
-  "arbitro": "Jon González Esteban",
-  "local": "Elche",
-  "visita": "Sevilla FC",
-  "idLocal": 285,
-  "idVisita": 559,
-  "golesLocal": 0,
-  "golesVisita": 0,
-  "comp": "PD"
  }
 ]
