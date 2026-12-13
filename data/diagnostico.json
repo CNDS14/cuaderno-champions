@@ -4,15 +4,6 @@
   "cuotas": "the-odds-api.com · 45/450 créditos este mes",
   "estadisticas": "API-Football"
  },
- "avisos": [
-  "Sin calificacion para Deportivo o Athletic: no registro picks de ese partido.",
-  "Sin calificacion para Real Sociedad o Getafe: no registro picks de ese partido.",
-  "Sin calificacion para Sunderland o Nottingham: no registro picks de ese partido.",
-  "Sin calificacion para Brighton Hove o Everton: no registro picks de ese partido.",
-  "Sin calificacion para Coventry City o Aston Villa: no registro picks de ese partido.",
-  "Sin calificacion para Bremen o Leverkusen: no registro picks de ese partido.",
-  "Sin calificacion para Stade Rennais o Monaco: no registro picks de ese partido.",
-  "Sin calificacion para Olympique Lyon o Marseille: no registro picks de ese partido."
- ],
+ "avisos": [],
  "errores": []
 }
