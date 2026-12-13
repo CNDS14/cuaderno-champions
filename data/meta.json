@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T05:07:45.731Z",
+ "actualizado": "2026-12-13T08:03:49.858Z",
  "competiciones": [
   {
    "fd": "CL",
@@ -29,7 +29,7 @@
    "hoy": 5,
    "enTabla": 20,
    "conCuotas": 5,
-   "resultados": 10
+   "resultados": 14
   },
   {
    "fd": "SA",
@@ -64,16 +64,16 @@
  ],
  "partidosTotales": 19,
  "creditosCuotas": {
-  "gastados": 43,
+  "gastados": 45,
   "tope": 450,
   "mes": "2026-12"
  },
  "picksModelo": {
   "total": 1830,
   "nuevos": 0,
-  "calificados": 1715,
-  "aciertos": 1232,
-  "brier": 0.1797,
+  "calificados": 1720,
+  "aciertos": 1236,
+  "brier": 0.1795,
   "equiposAjustados": 21,
   "ajuste": {
    "partidos": 3650,
