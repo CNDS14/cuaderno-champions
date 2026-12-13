@@ -1438,9 +1438,9 @@
   "k": "1X2::A",
   "p": 0.5372,
   "registradoEl": "2026-12-03T15:42:48.334Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 1,
+  "gv": 2,
+  "ok": true
  },
  {
   "fixId": 559595,
@@ -1451,9 +1451,9 @@
   "k": "DO::X2",
   "p": 0.7821,
   "registradoEl": "2026-12-03T15:42:48.334Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 1,
+  "gv": 2,
+  "ok": true
  },
  {
   "fixId": 559595,
@@ -1464,9 +1464,9 @@
   "k": "OU::O|1.5",
   "p": 0.7607,
   "registradoEl": "2026-12-03T15:42:48.334Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 1,
+  "gv": 2,
+  "ok": true
  },
  {
   "fixId": 559595,
@@ -1477,9 +1477,9 @@
   "k": "AA::S",
   "p": 0.5258,
   "registradoEl": "2026-12-03T15:42:48.334Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 1,
+  "gv": 2,
+  "ok": true
  },
  {
   "fixId": 559595,
@@ -1490,9 +1490,9 @@
   "k": "PA::NL",
   "p": 0.8213,
   "registradoEl": "2026-12-03T15:42:48.334Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 1,
+  "gv": 2,
+  "ok": true
  },
  {
   "fixId": 560689,
@@ -1763,9 +1763,9 @@
   "k": "1X2::H",
   "p": 0.6641,
   "registradoEl": "2026-12-03T15:42:48.332Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 565886,
@@ -1776,9 +1776,9 @@
   "k": "DO::1X",
   "p": 0.8533,
   "registradoEl": "2026-12-03T15:42:48.332Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 565886,
@@ -1789,9 +1789,9 @@
   "k": "OU::O|1.5",
   "p": 0.8454,
   "registradoEl": "2026-12-03T15:42:48.332Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 565886,
@@ -1802,9 +1802,9 @@
   "k": "AA::S",
   "p": 0.5725,
   "registradoEl": "2026-12-03T15:42:48.332Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 565886,
@@ -1815,9 +1815,9 @@
   "k": "PA::NV",
   "p": 0.9008,
   "registradoEl": "2026-12-03T15:42:48.332Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 2,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 565887,
@@ -1828,9 +1828,9 @@
   "k": "1X2::H",
   "p": 0.6616,
   "registradoEl": "2026-12-03T15:42:48.332Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 4,
+  "gv": 2,
+  "ok": true
  },
  {
   "fixId": 565887,
@@ -1841,9 +1841,9 @@
   "k": "DO::1X",
   "p": 0.8647,
   "registradoEl": "2026-12-03T15:42:48.332Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 4,
+  "gv": 2,
+  "ok": true
  },
  {
   "fixId": 565887,
@@ -1854,9 +1854,9 @@
   "k": "OU::O|1.5",
   "p": 0.7893,
   "registradoEl": "2026-12-03T15:42:48.332Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 4,
+  "gv": 2,
+  "ok": true
  },
  {
   "fixId": 565887,
@@ -1867,9 +1867,9 @@
   "k": "AA::N",
   "p": 0.5053,
   "registradoEl": "2026-12-03T15:42:48.332Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 4,
+  "gv": 2,
+  "ok": false
  },
  {
   "fixId": 565887,
@@ -1880,9 +1880,9 @@
   "k": "PA::NV",
   "p": 0.8752,
   "registradoEl": "2026-12-03T15:42:48.332Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 4,
+  "gv": 2,
+  "ok": true
  },
  {
   "fixId": 559602,
@@ -1893,9 +1893,9 @@
   "k": "1X2::A",
   "p": 0.3641,
   "registradoEl": "2026-12-02T11:39:16.710Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 1,
+  "gv": 1,
+  "ok": false
  },
  {
   "fixId": 559602,
@@ -1906,9 +1906,9 @@
   "k": "DO::12",
   "p": 0.7189,
   "registradoEl": "2026-12-02T11:39:16.710Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 1,
+  "gv": 1,
+  "ok": false
  },
  {
   "fixId": 559602,
@@ -1919,9 +1919,9 @@
   "k": "OU::U|3.5",
   "p": 0.7685,
   "registradoEl": "2026-12-02T11:39:16.710Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 1,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 559602,
@@ -1932,9 +1932,9 @@
   "k": "AA::S",
   "p": 0.5024,
   "registradoEl": "2026-12-02T11:39:16.710Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 1,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 559602,
@@ -1945,9 +1945,9 @@
   "k": "PA::NL",
   "p": 0.7089,
   "registradoEl": "2026-12-02T11:39:16.710Z",
-  "gl": null,
-  "gv": null,
-  "ok": null
+  "gl": 1,
+  "gv": 1,
+  "ok": true
  },
  {
   "fixId": 575280,
