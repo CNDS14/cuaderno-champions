@@ -1,9 +1,18 @@
 {
  "fuentes": {
   "calendarioYTabla": "football-data.org (gratis, temporada en curso)",
-  "cuotas": "the-odds-api.com · 45/450 créditos este mes",
+  "cuotas": "the-odds-api.com · 47/450 créditos este mes",
   "estadisticas": "API-Football"
  },
- "avisos": [],
+ "avisos": [
+  "Sin calificacion para Espanyol o Celta: no registro picks de ese partido.",
+  "Sin calificacion para Hull City o Tottenham: no registro picks de ese partido.",
+  "Sin calificacion para Bayern München o Bremen: no registro picks de ese partido.",
+  "Sin calificacion para Elversberg o HSV: no registro picks de ese partido.",
+  "Sin calificacion para Leverkusen o Frankfurt: no registro picks de ese partido.",
+  "Sin calificacion para Mainz o 1. FC Köln: no registro picks de ese partido.",
+  "Sin calificacion para Augsburg o SC Paderborn: no registro picks de ese partido.",
+  "Sin calificacion para Schalke o M'gladbach: no registro picks de ese partido."
+ ],
  "errores": []
 }
