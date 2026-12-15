@@ -1,37 +1,5 @@
 [
  {
-  "id": 565876,
-  "utc": "2026-12-06T14:30:00Z",
-  "estado": "FT",
-  "minuto": null,
-  "jornada": 12,
-  "sede": "",
-  "arbitro": "Sven Jablonski",
-  "local": "Schalke",
-  "visita": "Dortmund",
-  "idLocal": 6,
-  "idVisita": 4,
-  "golesLocal": 0,
-  "golesVisita": 1,
-  "comp": "BL1"
- },
- {
-  "id": 565880,
-  "utc": "2026-12-06T16:30:00Z",
-  "estado": "FT",
-  "minuto": null,
-  "jornada": 12,
-  "sede": "",
-  "arbitro": "Max Burda",
-  "local": "Elversberg",
-  "visita": "Stuttgart",
-  "idLocal": 719,
-  "idVisita": 10,
-  "golesLocal": 5,
-  "golesVisita": 2,
-  "comp": "BL1"
- },
- {
   "id": 565888,
   "utc": "2026-12-11T19:30:00Z",
   "estado": "FT",

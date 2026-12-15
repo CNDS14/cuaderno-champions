@@ -157,6 +157,19 @@
  },
  {
   "pos": 13,
+  "equipo": "Espanyol",
+  "escudo": "https://crests.football-data.org/80.png",
+  "pj": 16,
+  "g": 4,
+  "e": 6,
+  "p": 6,
+  "gf": 17,
+  "gc": 17,
+  "pts": 18,
+  "forma": ""
+ },
+ {
+  "pos": 14,
   "equipo": "Rayo Vallecano",
   "escudo": "https://crests.football-data.org/87.png",
   "pj": 16,
@@ -166,19 +179,6 @@
   "gf": 18,
   "gc": 30,
   "pts": 18,
-  "forma": ""
- },
- {
-  "pos": 14,
-  "equipo": "Espanyol",
-  "escudo": "https://crests.football-data.org/80.png",
-  "pj": 15,
-  "g": 4,
-  "e": 5,
-  "p": 6,
-  "gf": 16,
-  "gc": 16,
-  "pts": 17,
   "forma": ""
  },
  {
@@ -198,13 +198,13 @@
   "pos": 16,
   "equipo": "Celta",
   "escudo": "https://crests.football-data.org/558.png",
-  "pj": 15,
+  "pj": 16,
   "g": 2,
-  "e": 7,
+  "e": 8,
   "p": 6,
-  "gf": 13,
-  "gc": 18,
-  "pts": 13,
+  "gf": 14,
+  "gc": 19,
+  "pts": 14,
   "forma": ""
  },
  {
