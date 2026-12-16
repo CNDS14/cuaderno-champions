@@ -1,37 +1,5 @@
 [
  {
-  "id": 558506,
-  "utc": "2026-12-07T17:30:00Z",
-  "estado": "FT",
-  "minuto": null,
-  "jornada": 14,
-  "sede": "",
-  "arbitro": "Daniele Doveri",
-  "local": "Venezia FC",
-  "visita": "Sassuolo",
-  "idLocal": 454,
-  "idVisita": 471,
-  "golesLocal": 2,
-  "golesVisita": 1,
-  "comp": "SA"
- },
- {
-  "id": 558503,
-  "utc": "2026-12-07T19:45:00Z",
-  "estado": "FT",
-  "minuto": null,
-  "jornada": 14,
-  "sede": "",
-  "arbitro": "Kevin Bonacina",
-  "local": "Fiorentina",
-  "visita": "Cagliari",
-  "idLocal": 99,
-  "idVisita": 104,
-  "golesLocal": 3,
-  "golesVisita": 1,
-  "comp": "SA"
- },
- {
   "id": 558491,
   "utc": "2026-12-11T19:45:00Z",
   "estado": "FT",
@@ -157,6 +125,38 @@
   "idVisita": 98,
   "golesLocal": 1,
   "golesVisita": 1,
+  "comp": "SA"
+ },
+ {
+  "id": 558497,
+  "utc": "2026-12-14T17:30:00Z",
+  "estado": "FT",
+  "minuto": null,
+  "jornada": 15,
+  "sede": "",
+  "arbitro": "Luca Pairetto",
+  "local": "Atalanta",
+  "visita": "Genoa",
+  "idLocal": 102,
+  "idVisita": 107,
+  "golesLocal": 3,
+  "golesVisita": 0,
+  "comp": "SA"
+ },
+ {
+  "id": 558496,
+  "utc": "2026-12-14T19:45:00Z",
+  "estado": "FT",
+  "minuto": null,
+  "jornada": 15,
+  "sede": "",
+  "arbitro": "Matteo Marchetti",
+  "local": "Juventus",
+  "visita": "Monza",
+  "idLocal": 109,
+  "idVisita": 5911,
+  "golesLocal": 1,
+  "golesVisita": 2,
   "comp": "SA"
  }
 ]
