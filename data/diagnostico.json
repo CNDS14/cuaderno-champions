@@ -5,8 +5,6 @@
   "estadisticas": "API-Football"
  },
  "avisos": [
-  "CL: la fuente no respondió; conservo los datos anteriores.",
-  "PD: la fuente no respondió; conservo los datos anteriores.",
   "Sin calificacion para Sevilla FC o Santander: no registro picks de ese partido.",
   "Sin calificacion para Valencia o Espanyol: no registro picks de ese partido.",
   "Sin calificacion para Barcelona o Real Sociedad: no registro picks de ese partido.",
@@ -33,38 +31,5 @@
   "Sin calificacion para Augsburg o SC Paderborn: no registro picks de ese partido.",
   "Sin calificacion para Schalke o M'gladbach: no registro picks de ese partido."
  ],
- "errores": [
-  {
-   "donde": "CL/proximos",
-   "error": "respuesta no es JSON (HTTP 429): Too Many Requests\n"
-  },
-  {
-   "donde": "CL/tabla",
-   "error": "respuesta no es JSON (HTTP 429): Too Many Requests\n"
-  },
-  {
-   "donde": "CL/recientes",
-   "error": "respuesta no es JSON (HTTP 429): Too Many Requests\n"
-  },
-  {
-   "donde": "PD/hoy",
-   "error": "respuesta no es JSON (HTTP 429): Too Many Requests\n"
-  },
-  {
-   "donde": "PD/proximos",
-   "error": "respuesta no es JSON (HTTP 429): Too Many Requests\n"
-  },
-  {
-   "donde": "PD/tabla",
-   "error": "respuesta no es JSON (HTTP 429): Too Many Requests\n"
-  },
-  {
-   "donde": "PD/recientes",
-   "error": "respuesta no es JSON (HTTP 429): Too Many Requests\n"
-  },
-  {
-   "donde": "PL/hoy",
-   "error": "respuesta no es JSON (HTTP 429): Too Many Requests\n"
-  }
- ]
+ "errores": []
 }

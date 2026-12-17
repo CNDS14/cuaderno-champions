@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T02:58:35.187Z",
+ "actualizado": "2026-12-17T09:13:44.497Z",
  "competiciones": [
   {
    "fd": "CL",
@@ -9,8 +9,7 @@
    "hoy": 0,
    "enTabla": 36,
    "conCuotas": 8,
-   "resultados": 18,
-   "obsoleto": true
+   "resultados": 9
   },
   {
    "fd": "PD",
@@ -20,8 +19,7 @@
    "hoy": 0,
    "enTabla": 20,
    "conCuotas": 1,
-   "resultados": 11,
-   "obsoleto": true
+   "resultados": 11
   },
   {
    "fd": "PL",
@@ -72,7 +70,7 @@
  },
  "picksModelo": {
   "total": 1890,
-  "nuevos": 15,
+  "nuevos": 0,
   "calificados": 1785,
   "aciertos": 1278,
   "brier": 0.1798,
