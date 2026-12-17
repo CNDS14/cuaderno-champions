@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T22:54:26.864Z",
+ "actualizado": "2026-12-17T02:58:35.187Z",
  "competiciones": [
   {
    "fd": "CL",
@@ -9,7 +9,8 @@
    "hoy": 0,
    "enTabla": 36,
    "conCuotas": 8,
-   "resultados": 18
+   "resultados": 18,
+   "obsoleto": true
   },
   {
    "fd": "PD",
@@ -19,13 +20,14 @@
    "hoy": 0,
    "enTabla": 20,
    "conCuotas": 1,
-   "resultados": 11
+   "resultados": 11,
+   "obsoleto": true
   },
   {
    "fd": "PL",
    "nombre": "Premier League",
    "pais": "Inglaterra",
-   "partidos": 10,
+   "partidos": 17,
    "hoy": 0,
    "enTabla": 20,
    "conCuotas": 1,
@@ -62,15 +64,15 @@
    "resultados": 9
   }
  ],
- "partidosTotales": 39,
+ "partidosTotales": 46,
  "creditosCuotas": {
   "gastados": 49,
   "tope": 450,
   "mes": "2026-12"
  },
  "picksModelo": {
-  "total": 1875,
-  "nuevos": 0,
+  "total": 1890,
+  "nuevos": 15,
   "calificados": 1785,
   "aciertos": 1278,
   "brier": 0.1798,

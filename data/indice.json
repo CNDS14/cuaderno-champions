@@ -7,7 +7,8 @@
   "hoy": 0,
   "enTabla": 36,
   "conCuotas": 8,
-  "resultados": 18
+  "resultados": 18,
+  "obsoleto": true
  },
  {
   "fd": "PD",
@@ -17,13 +18,14 @@
   "hoy": 0,
   "enTabla": 20,
   "conCuotas": 1,
-  "resultados": 11
+  "resultados": 11,
+  "obsoleto": true
  },
  {
   "fd": "PL",
   "nombre": "Premier League",
   "pais": "Inglaterra",
-  "partidos": 10,
+  "partidos": 17,
   "hoy": 0,
   "enTabla": 20,
   "conCuotas": 1,

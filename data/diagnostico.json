@@ -5,6 +5,8 @@
   "estadisticas": "API-Football"
  },
  "avisos": [
+  "CL: la fuente no respondió; conservo los datos anteriores.",
+  "PD: la fuente no respondió; conservo los datos anteriores.",
   "Sin calificacion para Sevilla FC o Santander: no registro picks de ese partido.",
   "Sin calificacion para Valencia o Espanyol: no registro picks de ese partido.",
   "Sin calificacion para Barcelona o Real Sociedad: no registro picks de ese partido.",
@@ -17,6 +19,10 @@
   "Sin calificacion para Bournemouth o Coventry City: no registro picks de ese partido.",
   "Sin calificacion para Brighton Hove o Ipswich Town: no registro picks de ese partido.",
   "Sin calificacion para Nottingham o Everton: no registro picks de ese partido.",
+  "Sin calificacion para Aston Villa o Leeds United: no registro picks de ese partido.",
+  "Sin calificacion para Fulham o Brighton Hove: no registro picks de ese partido.",
+  "Sin calificacion para Ipswich Town o Brentford: no registro picks de ese partido.",
+  "Sin calificacion para Hull City o Liverpool: no registro picks de ese partido.",
   "Sin calificacion para Frosinone o Lazio: no registro picks de ese partido.",
   "Sin calificacion para Milan o Como 1907: no registro picks de ese partido.",
   "Sin calificacion para Venezia FC o Monza: no registro picks de ese partido.",
@@ -27,5 +33,38 @@
   "Sin calificacion para Augsburg o SC Paderborn: no registro picks de ese partido.",
   "Sin calificacion para Schalke o M'gladbach: no registro picks de ese partido."
  ],
- "errores": []
+ "errores": [
+  {
+   "donde": "CL/proximos",
+   "error": "respuesta no es JSON (HTTP 429): Too Many Requests\n"
+  },
+  {
+   "donde": "CL/tabla",
+   "error": "respuesta no es JSON (HTTP 429): Too Many Requests\n"
+  },
+  {
+   "donde": "CL/recientes",
+   "error": "respuesta no es JSON (HTTP 429): Too Many Requests\n"
+  },
+  {
+   "donde": "PD/hoy",
+   "error": "respuesta no es JSON (HTTP 429): Too Many Requests\n"
+  },
+  {
+   "donde": "PD/proximos",
+   "error": "respuesta no es JSON (HTTP 429): Too Many Requests\n"
+  },
+  {
+   "donde": "PD/tabla",
+   "error": "respuesta no es JSON (HTTP 429): Too Many Requests\n"
+  },
+  {
+   "donde": "PD/recientes",
+   "error": "respuesta no es JSON (HTTP 429): Too Many Requests\n"
+  },
+  {
+   "donde": "PL/hoy",
+   "error": "respuesta no es JSON (HTTP 429): Too Many Requests\n"
+  }
+ ]
 }
