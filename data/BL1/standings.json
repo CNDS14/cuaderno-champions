@@ -14,6 +14,19 @@
  },
  {
   "pos": 2,
+  "equipo": "Bayern",
+  "escudo": "https://crests.football-data.org/5.png",
+  "pj": 14,
+  "g": 8,
+  "e": 5,
+  "p": 1,
+  "gf": 33,
+  "gc": 13,
+  "pts": 29,
+  "forma": ""
+ },
+ {
+  "pos": 3,
   "equipo": "Leverkusen",
   "escudo": "https://crests.football-data.org/3.png",
   "pj": 13,
@@ -26,7 +39,7 @@
   "forma": ""
  },
  {
-  "pos": 3,
+  "pos": 4,
   "equipo": "Freiburg",
   "escudo": "https://crests.football-data.org/17.png",
   "pj": 13,
@@ -36,19 +49,6 @@
   "gf": 28,
   "gc": 14,
   "pts": 27,
-  "forma": ""
- },
- {
-  "pos": 4,
-  "equipo": "Bayern",
-  "escudo": "https://crests.football-data.org/5.png",
-  "pj": 13,
-  "g": 7,
-  "e": 5,
-  "p": 1,
-  "gf": 32,
-  "gc": 13,
-  "pts": 26,
   "forma": ""
  },
  {
@@ -81,12 +81,12 @@
   "pos": 7,
   "equipo": "Bremen",
   "escudo": "https://crests.football-data.org/12.png",
-  "pj": 13,
+  "pj": 14,
   "g": 5,
   "e": 4,
-  "p": 4,
+  "p": 5,
   "gf": 25,
-  "gc": 23,
+  "gc": 24,
   "pts": 19,
   "forma": ""
  },

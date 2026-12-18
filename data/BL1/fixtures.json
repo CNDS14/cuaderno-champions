@@ -2,7 +2,7 @@
  {
   "id": 565894,
   "utc": "2026-12-18T19:30:00Z",
-  "estado": "NS",
+  "estado": "LIVE",
   "minuto": null,
   "jornada": 14,
   "sede": "",
@@ -11,8 +11,8 @@
   "visita": "Bremen",
   "idLocal": 5,
   "idVisita": 12,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 1,
+  "golesVisita": 0,
   "comp": "BL1"
  }
 ]
