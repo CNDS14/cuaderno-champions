@@ -5,7 +5,6 @@
   "estadisticas": "API-Football"
  },
  "avisos": [
-  "1 partido(s) por jugar sin cuotas emparejadas (nombres distintos entre fuentes).",
   "Sin calificacion para Sevilla FC o Santander: no registro picks de ese partido.",
   "Sin calificacion para Valencia o Espanyol: no registro picks de ese partido.",
   "Sin calificacion para Barcelona o Real Sociedad: no registro picks de ese partido.",
@@ -24,7 +23,6 @@
   "Sin calificacion para Hull City o Liverpool: no registro picks de ese partido.",
   "Sin calificacion para Coventry City o Chelsea: no registro picks de ese partido.",
   "Sin calificacion para Manchester United o Nottingham: no registro picks de ese partido.",
-  "Sin calificacion para Frosinone o Lazio: no registro picks de ese partido.",
   "Sin calificacion para Bayern München o Bremen: no registro picks de ese partido."
  ],
  "errores": []

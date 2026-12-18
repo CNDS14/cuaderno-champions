@@ -482,7 +482,7 @@
  {
   "id": 558482,
   "utc": "2026-12-18T17:30:00Z",
-  "estado": "NS",
+  "estado": "LIVE",
   "minuto": null,
   "jornada": 16,
   "sede": "",
@@ -491,8 +491,8 @@
   "visita": "Lazio",
   "idLocal": 470,
   "idVisita": 110,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 0,
+  "golesVisita": 0,
   "comp": "SA"
  },
  {
@@ -502,7 +502,7 @@
   "minuto": null,
   "jornada": 16,
   "sede": "",
-  "arbitro": null,
+  "arbitro": "Juan Luca Sacchi",
   "local": "Lecce",
   "visita": "Inter",
   "idLocal": 5890,
@@ -518,7 +518,7 @@
   "minuto": null,
   "jornada": 14,
   "sede": "",
-  "arbitro": null,
+  "arbitro": "Timo Gerach",
   "local": "Bayern",
   "visita": "Bremen",
   "idLocal": 5,
