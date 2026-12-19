@@ -183,6 +183,19 @@
  },
  {
   "pos": 15,
+  "equipo": "Sassuolo",
+  "escudo": "https://crests.football-data.org/471.png",
+  "pj": 16,
+  "g": 4,
+  "e": 3,
+  "p": 9,
+  "gf": 21,
+  "gc": 34,
+  "pts": 15,
+  "forma": ""
+ },
+ {
+  "pos": 16,
   "equipo": "Lecce",
   "escudo": "https://crests.football-data.org/5890.png",
   "pj": 16,
@@ -195,7 +208,7 @@
   "forma": ""
  },
  {
-  "pos": 16,
+  "pos": 17,
   "equipo": "Fiorentina",
   "escudo": "https://crests.football-data.org/99.png",
   "pj": 15,
@@ -208,33 +221,7 @@
   "forma": ""
  },
  {
-  "pos": 17,
-  "equipo": "Sassuolo",
-  "escudo": "https://crests.football-data.org/471.png",
-  "pj": 15,
-  "g": 3,
-  "e": 3,
-  "p": 9,
-  "gf": 18,
-  "gc": 33,
-  "pts": 12,
-  "forma": ""
- },
- {
   "pos": 18,
-  "equipo": "Parma",
-  "escudo": "https://crests.football-data.org/112.png",
-  "pj": 15,
-  "g": 3,
-  "e": 2,
-  "p": 10,
-  "gf": 11,
-  "gc": 26,
-  "pts": 11,
-  "forma": ""
- },
- {
-  "pos": 19,
   "equipo": "Venezia FC",
   "escudo": "https://crests.football-data.org/454.png",
   "pj": 15,
@@ -243,6 +230,19 @@
   "p": 10,
   "gf": 10,
   "gc": 26,
+  "pts": 11,
+  "forma": ""
+ },
+ {
+  "pos": 19,
+  "equipo": "Parma",
+  "escudo": "https://crests.football-data.org/112.png",
+  "pj": 16,
+  "g": 3,
+  "e": 2,
+  "p": 11,
+  "gf": 12,
+  "gc": 29,
   "pts": 11,
   "forma": ""
  },
