@@ -34,7 +34,7 @@
  {
   "id": 558481,
   "utc": "2026-12-19T19:45:00Z",
-  "estado": "NS",
+  "estado": "FT",
   "minuto": null,
   "jornada": 16,
   "sede": "",
@@ -43,8 +43,8 @@
   "visita": "Juventus",
   "idLocal": 100,
   "idVisita": 109,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 0,
+  "golesVisita": 3,
   "comp": "SA"
  }
 ]

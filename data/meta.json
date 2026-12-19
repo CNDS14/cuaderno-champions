@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T19:36:06.188Z",
+ "actualizado": "2026-12-19T22:42:48.615Z",
  "competiciones": [
   {
    "fd": "CL",
@@ -71,9 +71,9 @@
  "picksModelo": {
   "total": 1895,
   "nuevos": 0,
-  "calificados": 1805,
-  "aciertos": 1291,
-  "brier": 0.1798,
+  "calificados": 1820,
+  "aciertos": 1303,
+  "brier": 0.1797,
   "equiposAjustados": 21,
   "ajuste": {
    "partidos": 3650,
