@@ -18,7 +18,7 @@
  {
   "id": 564791,
   "utc": "2026-12-19T15:15:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 17,
   "sede": "",
@@ -28,7 +28,7 @@
   "idLocal": 95,
   "idVisita": 80,
   "golesLocal": 0,
-  "golesVisita": 1,
+  "golesVisita": 2,
   "comp": "PD"
  },
  {
@@ -82,7 +82,7 @@
  {
   "id": 560692,
   "utc": "2026-12-19T15:00:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 16,
   "sede": "",
@@ -91,14 +91,14 @@
   "visita": "Fulham",
   "idLocal": 341,
   "idVisita": 63,
-  "golesLocal": 0,
+  "golesLocal": 3,
   "golesVisita": 0,
   "comp": "PL"
  },
  {
   "id": 560696,
   "utc": "2026-12-19T15:00:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 16,
   "sede": "",
@@ -107,14 +107,14 @@
   "visita": "Hull City",
   "idLocal": 65,
   "idVisita": 322,
-  "golesLocal": 1,
-  "golesVisita": 0,
+  "golesLocal": 2,
+  "golesVisita": 1,
   "comp": "PL"
  },
  {
   "id": 560698,
   "utc": "2026-12-19T15:00:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 16,
   "sede": "",
@@ -124,7 +124,7 @@
   "idLocal": 1044,
   "idVisita": 1076,
   "golesLocal": 1,
-  "golesVisita": 0,
+  "golesVisita": 1,
   "comp": "PL"
  },
  {
@@ -146,7 +146,7 @@
  {
   "id": 558480,
   "utc": "2026-12-19T14:00:00Z",
-  "estado": "LIVE",
+  "estado": "NS",
   "minuto": null,
   "jornada": 16,
   "sede": "",
@@ -155,8 +155,8 @@
   "visita": "Parma",
   "idLocal": 471,
   "idVisita": 112,
-  "golesLocal": 3,
-  "golesVisita": 1,
+  "golesLocal": null,
+  "golesVisita": null,
   "comp": "SA"
  },
  {
@@ -194,7 +194,7 @@
  {
   "id": 565895,
   "utc": "2026-12-19T14:30:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 14,
   "sede": "",
@@ -210,7 +210,7 @@
  {
   "id": 565896,
   "utc": "2026-12-19T14:30:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 14,
   "sede": "",
@@ -219,14 +219,14 @@
   "visita": "Frankfurt",
   "idLocal": 3,
   "idVisita": 19,
-  "golesLocal": 1,
-  "golesVisita": 0,
+  "golesLocal": 4,
+  "golesVisita": 1,
   "comp": "BL1"
  },
  {
   "id": 565899,
   "utc": "2026-12-19T14:30:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 14,
   "sede": "",
@@ -236,13 +236,13 @@
   "idLocal": 15,
   "idVisita": 1,
   "golesLocal": 2,
-  "golesVisita": 1,
+  "golesVisita": 2,
   "comp": "BL1"
  },
  {
   "id": 565901,
   "utc": "2026-12-19T14:30:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 14,
   "sede": "",
@@ -251,8 +251,8 @@
   "visita": "SC Paderborn",
   "idLocal": 16,
   "idVisita": 29,
-  "golesLocal": 1,
-  "golesVisita": 1,
+  "golesLocal": 3,
+  "golesVisita": 2,
   "comp": "BL1"
  },
  {

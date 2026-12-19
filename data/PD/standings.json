@@ -105,6 +105,19 @@
  },
  {
   "pos": 9,
+  "equipo": "Espanyol",
+  "escudo": "https://crests.football-data.org/80.png",
+  "pj": 17,
+  "g": 5,
+  "e": 6,
+  "p": 6,
+  "gf": 19,
+  "gc": 17,
+  "pts": 21,
+  "forma": ""
+ },
+ {
+  "pos": 10,
   "equipo": "Alavés",
   "escudo": "https://crests.football-data.org/263.png",
   "pj": 16,
@@ -113,19 +126,6 @@
   "p": 5,
   "gf": 25,
   "gc": 24,
-  "pts": 21,
-  "forma": ""
- },
- {
-  "pos": 10,
-  "equipo": "Espanyol",
-  "escudo": "https://crests.football-data.org/80.png",
-  "pj": 17,
-  "g": 5,
-  "e": 6,
-  "p": 6,
-  "gf": 18,
-  "gc": 17,
   "pts": 21,
   "forma": ""
  },
@@ -190,7 +190,7 @@
   "e": 5,
   "p": 8,
   "gf": 15,
-  "gc": 24,
+  "gc": 25,
   "pts": 17,
   "forma": ""
  },

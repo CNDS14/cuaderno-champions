@@ -7,8 +7,8 @@
   "g": 10,
   "e": 1,
   "p": 3,
-  "gf": 33,
-  "gc": 19,
+  "gf": 36,
+  "gc": 20,
   "pts": 31,
   "forma": ""
  },
@@ -66,6 +66,19 @@
  },
  {
   "pos": 6,
+  "equipo": "Augsburg",
+  "escudo": "https://crests.football-data.org/16.png",
+  "pj": 14,
+  "g": 6,
+  "e": 3,
+  "p": 5,
+  "gf": 34,
+  "gc": 27,
+  "pts": 21,
+  "forma": ""
+ },
+ {
+  "pos": 7,
   "equipo": "Elversberg",
   "escudo": "https://crests.football-data.org/719.png",
   "pj": 14,
@@ -78,29 +91,16 @@
   "forma": ""
  },
  {
-  "pos": 7,
+  "pos": 8,
   "equipo": "Frankfurt",
   "escudo": "https://crests.football-data.org/19.png",
   "pj": 14,
   "g": 5,
   "e": 5,
   "p": 4,
-  "gf": 22,
-  "gc": 26,
+  "gf": 23,
+  "gc": 29,
   "pts": 20,
-  "forma": ""
- },
- {
-  "pos": 8,
-  "equipo": "Augsburg",
-  "escudo": "https://crests.football-data.org/16.png",
-  "pj": 14,
-  "g": 5,
-  "e": 4,
-  "p": 5,
-  "gf": 32,
-  "gc": 26,
-  "pts": 19,
   "forma": ""
  },
  {
@@ -118,15 +118,15 @@
  },
  {
   "pos": 10,
-  "equipo": "Mainz",
-  "escudo": "https://crests.football-data.org/15.png",
+  "equipo": "1. FC Köln",
+  "escudo": "https://crests.football-data.org/1.png",
   "pj": 14,
-  "g": 6,
-  "e": 1,
-  "p": 7,
-  "gf": 27,
-  "gc": 29,
-  "pts": 19,
+  "g": 4,
+  "e": 5,
+  "p": 5,
+  "gf": 22,
+  "gc": 20,
+  "pts": 17,
   "forma": ""
  },
  {
@@ -144,6 +144,19 @@
  },
  {
   "pos": 12,
+  "equipo": "Mainz",
+  "escudo": "https://crests.football-data.org/15.png",
+  "pj": 14,
+  "g": 5,
+  "e": 2,
+  "p": 7,
+  "gf": 27,
+  "gc": 30,
+  "pts": 17,
+  "forma": ""
+ },
+ {
+  "pos": 13,
   "equipo": "HSV",
   "escudo": "https://crests.football-data.org/7.png",
   "pj": 14,
@@ -153,19 +166,6 @@
   "gf": 14,
   "gc": 29,
   "pts": 17,
-  "forma": ""
- },
- {
-  "pos": 13,
-  "equipo": "1. FC Köln",
-  "escudo": "https://crests.football-data.org/1.png",
-  "pj": 14,
-  "g": 4,
-  "e": 4,
-  "p": 6,
-  "gf": 21,
-  "gc": 20,
-  "pts": 16,
   "forma": ""
  },
  {
@@ -187,11 +187,11 @@
   "escudo": "https://crests.football-data.org/29.png",
   "pj": 14,
   "g": 3,
-  "e": 5,
-  "p": 6,
-  "gf": 18,
-  "gc": 22,
-  "pts": 14,
+  "e": 4,
+  "p": 7,
+  "gf": 19,
+  "gc": 24,
+  "pts": 13,
   "forma": ""
  },
  {

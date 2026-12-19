@@ -2,7 +2,7 @@
  {
   "id": 558480,
   "utc": "2026-12-19T14:00:00Z",
-  "estado": "LIVE",
+  "estado": "NS",
   "minuto": null,
   "jornada": 16,
   "sede": "",
@@ -11,8 +11,8 @@
   "visita": "Parma",
   "idLocal": 471,
   "idVisita": 112,
-  "golesLocal": 3,
-  "golesVisita": 1,
+  "golesLocal": null,
+  "golesVisita": null,
   "comp": "SA"
  },
  {

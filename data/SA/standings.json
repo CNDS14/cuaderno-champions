@@ -29,13 +29,13 @@
   "pos": 3,
   "equipo": "Milan",
   "escudo": "https://crests.football-data.org/98.png",
-  "pj": 15,
+  "pj": 16,
   "g": 10,
-  "e": 4,
+  "e": 5,
   "p": 1,
   "gf": 31,
   "gc": 15,
-  "pts": 34,
+  "pts": 35,
   "forma": ""
  },
  {
@@ -55,13 +55,13 @@
   "pos": 5,
   "equipo": "Como 1907",
   "escudo": "https://crests.football-data.org/7397.png",
-  "pj": 15,
+  "pj": 16,
   "g": 10,
-  "e": 2,
+  "e": 3,
   "p": 3,
   "gf": 25,
   "gc": 13,
-  "pts": 32,
+  "pts": 33,
   "forma": ""
  },
  {
@@ -189,7 +189,7 @@
   "g": 4,
   "e": 3,
   "p": 9,
-  "gf": 21,
+  "gf": 22,
   "gc": 34,
   "pts": 15,
   "forma": ""
@@ -242,7 +242,7 @@
   "e": 2,
   "p": 11,
   "gf": 12,
-  "gc": 29,
+  "gc": 30,
   "pts": 11,
   "forma": ""
  },
