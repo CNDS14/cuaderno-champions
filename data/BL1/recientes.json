@@ -142,5 +142,21 @@
   "golesLocal": 0,
   "golesVisita": 3,
   "comp": "BL1"
+ },
+ {
+  "id": 565894,
+  "utc": "2026-12-18T19:30:00Z",
+  "estado": "FT",
+  "minuto": null,
+  "jornada": 14,
+  "sede": "",
+  "arbitro": "Timo Gerach",
+  "local": "Bayern",
+  "visita": "Bremen",
+  "idLocal": 5,
+  "idVisita": 12,
+  "golesLocal": 2,
+  "golesVisita": 0,
+  "comp": "BL1"
  }
 ]

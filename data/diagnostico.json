@@ -1,7 +1,7 @@
 {
  "fuentes": {
   "calendarioYTabla": "football-data.org (gratis, temporada en curso)",
-  "cuotas": "the-odds-api.com · 53/450 créditos este mes",
+  "cuotas": "the-odds-api.com · 55/450 créditos este mes",
   "estadisticas": "API-Football"
  },
  "avisos": [
@@ -9,21 +9,14 @@
   "Sin calificacion para Sevilla FC o Santander: no registro picks de ese partido.",
   "Sin calificacion para Valencia o Espanyol: no registro picks de ese partido.",
   "Sin calificacion para Barcelona o Real Sociedad: no registro picks de ese partido.",
-  "Sin calificacion para Rayo Vallecano o Málaga: no registro picks de ese partido.",
-  "Sin calificacion para Alavés o Elche: no registro picks de ese partido.",
-  "Sin calificacion para Deportivo o Real Madrid: no registro picks de ese partido.",
-  "Sin calificacion para Athletic o Real Betis: no registro picks de ese partido.",
   "Sin calificacion para Leeds United o Fulham: no registro picks de ese partido.",
   "Sin calificacion para Man City o Hull City: no registro picks de ese partido.",
   "Sin calificacion para Bournemouth o Coventry City: no registro picks de ese partido.",
-  "Sin calificacion para Brighton Hove o Ipswich Town: no registro picks de ese partido.",
-  "Sin calificacion para Nottingham o Everton: no registro picks de ese partido.",
-  "Sin calificacion para Aston Villa o Leeds United: no registro picks de ese partido.",
-  "Sin calificacion para Fulham o Brighton Hove: no registro picks de ese partido.",
-  "Sin calificacion para Ipswich Town o Brentford: no registro picks de ese partido.",
-  "Sin calificacion para Hull City o Liverpool: no registro picks de ese partido.",
-  "Sin calificacion para Coventry City o Chelsea: no registro picks de ese partido.",
-  "Sin calificacion para Manchester United o Nottingham: no registro picks de ese partido."
+  "Sin calificacion para Milan o Como 1907: no registro picks de ese partido.",
+  "Sin calificacion para Elversberg o HSV: no registro picks de ese partido.",
+  "Sin calificacion para Leverkusen o Frankfurt: no registro picks de ese partido.",
+  "Sin calificacion para Mainz o 1. FC Köln: no registro picks de ese partido.",
+  "Sin calificacion para Augsburg o SC Paderborn: no registro picks de ese partido."
  ],
  "errores": []
 }
