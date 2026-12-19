@@ -2,7 +2,7 @@
  {
   "id": 560695,
   "utc": "2026-12-19T12:30:00Z",
-  "estado": "FT",
+  "estado": "NS",
   "minuto": null,
   "jornada": 16,
   "sede": "",
@@ -11,14 +11,14 @@
   "visita": "Newcastle",
   "idLocal": 402,
   "idVisita": 67,
-  "golesLocal": 1,
-  "golesVisita": 4,
+  "golesLocal": null,
+  "golesVisita": null,
   "comp": "PL"
  },
  {
   "id": 560692,
   "utc": "2026-12-19T15:00:00Z",
-  "estado": "FT",
+  "estado": "NS",
   "minuto": null,
   "jornada": 16,
   "sede": "",
@@ -27,14 +27,14 @@
   "visita": "Fulham",
   "idLocal": 341,
   "idVisita": 63,
-  "golesLocal": 3,
-  "golesVisita": 0,
+  "golesLocal": null,
+  "golesVisita": null,
   "comp": "PL"
  },
  {
   "id": 560696,
   "utc": "2026-12-19T15:00:00Z",
-  "estado": "FT",
+  "estado": "NS",
   "minuto": null,
   "jornada": 16,
   "sede": "",
@@ -43,14 +43,14 @@
   "visita": "Hull City",
   "idLocal": 65,
   "idVisita": 322,
-  "golesLocal": 2,
-  "golesVisita": 1,
+  "golesLocal": null,
+  "golesVisita": null,
   "comp": "PL"
  },
  {
   "id": 560698,
   "utc": "2026-12-19T15:00:00Z",
-  "estado": "FT",
+  "estado": "NS",
   "minuto": null,
   "jornada": 16,
   "sede": "",
@@ -59,8 +59,8 @@
   "visita": "Coventry City",
   "idLocal": 1044,
   "idVisita": 1076,
-  "golesLocal": 1,
-  "golesVisita": 1,
+  "golesLocal": null,
+  "golesVisita": null,
   "comp": "PL"
  },
  {

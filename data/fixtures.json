@@ -34,7 +34,7 @@
  {
   "id": 564792,
   "utc": "2026-12-19T17:30:00Z",
-  "estado": "NS",
+  "estado": "LIVE",
   "minuto": null,
   "jornada": 17,
   "sede": "",
@@ -43,8 +43,8 @@
   "visita": "Villarreal",
   "idLocal": 79,
   "idVisita": 94,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 1,
+  "golesVisita": 3,
   "comp": "PD"
  },
  {
@@ -54,7 +54,7 @@
   "minuto": null,
   "jornada": 17,
   "sede": "",
-  "arbitro": null,
+  "arbitro": "Francisco Hernández Maeso",
   "local": "Barça",
   "visita": "Real Sociedad",
   "idLocal": 81,
@@ -66,7 +66,7 @@
  {
   "id": 560695,
   "utc": "2026-12-19T12:30:00Z",
-  "estado": "FT",
+  "estado": "NS",
   "minuto": null,
   "jornada": 16,
   "sede": "",
@@ -75,14 +75,14 @@
   "visita": "Newcastle",
   "idLocal": 402,
   "idVisita": 67,
-  "golesLocal": 1,
-  "golesVisita": 4,
+  "golesLocal": null,
+  "golesVisita": null,
   "comp": "PL"
  },
  {
   "id": 560692,
   "utc": "2026-12-19T15:00:00Z",
-  "estado": "FT",
+  "estado": "NS",
   "minuto": null,
   "jornada": 16,
   "sede": "",
@@ -91,14 +91,14 @@
   "visita": "Fulham",
   "idLocal": 341,
   "idVisita": 63,
-  "golesLocal": 3,
-  "golesVisita": 0,
+  "golesLocal": null,
+  "golesVisita": null,
   "comp": "PL"
  },
  {
   "id": 560696,
   "utc": "2026-12-19T15:00:00Z",
-  "estado": "FT",
+  "estado": "NS",
   "minuto": null,
   "jornada": 16,
   "sede": "",
@@ -107,14 +107,14 @@
   "visita": "Hull City",
   "idLocal": 65,
   "idVisita": 322,
-  "golesLocal": 2,
-  "golesVisita": 1,
+  "golesLocal": null,
+  "golesVisita": null,
   "comp": "PL"
  },
  {
   "id": 560698,
   "utc": "2026-12-19T15:00:00Z",
-  "estado": "FT",
+  "estado": "NS",
   "minuto": null,
   "jornada": 16,
   "sede": "",
@@ -123,8 +123,8 @@
   "visita": "Coventry City",
   "idLocal": 1044,
   "idVisita": 1076,
-  "golesLocal": 1,
-  "golesVisita": 1,
+  "golesLocal": null,
+  "golesVisita": null,
   "comp": "PL"
  },
  {
@@ -146,7 +146,7 @@
  {
   "id": 558480,
   "utc": "2026-12-19T14:00:00Z",
-  "estado": "NS",
+  "estado": "FT",
   "minuto": null,
   "jornada": 16,
   "sede": "",
@@ -155,14 +155,14 @@
   "visita": "Parma",
   "idLocal": 471,
   "idVisita": 112,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 4,
+  "golesVisita": 1,
   "comp": "SA"
  },
  {
   "id": 558479,
   "utc": "2026-12-19T17:00:00Z",
-  "estado": "NS",
+  "estado": "FT",
   "minuto": null,
   "jornada": 16,
   "sede": "",
@@ -171,8 +171,8 @@
   "visita": "Como 1907",
   "idLocal": 98,
   "idVisita": 7397,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 1,
+  "golesVisita": 1,
   "comp": "SA"
  },
  {
@@ -182,7 +182,7 @@
   "minuto": null,
   "jornada": 16,
   "sede": "",
-  "arbitro": null,
+  "arbitro": "Andrea Colombo",
   "local": "Roma",
   "visita": "Juventus",
   "idLocal": 100,
@@ -258,7 +258,7 @@
  {
   "id": 565898,
   "utc": "2026-12-19T17:30:00Z",
-  "estado": "NS",
+  "estado": "FT",
   "minuto": null,
   "jornada": 14,
   "sede": "",
@@ -267,8 +267,8 @@
   "visita": "Dortmund",
   "idLocal": 721,
   "idVisita": 4,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 2,
+  "golesVisita": 0,
   "comp": "BL1"
  }
 ]

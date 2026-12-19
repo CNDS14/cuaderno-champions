@@ -27,6 +27,19 @@
  },
  {
   "pos": 3,
+  "equipo": "Liverpool",
+  "escudo": "https://crests.football-data.org/64.png",
+  "pj": 16,
+  "g": 8,
+  "e": 5,
+  "p": 3,
+  "gf": 23,
+  "gc": 16,
+  "pts": 29,
+  "forma": ""
+ },
+ {
+  "pos": 4,
   "equipo": "Brighton Hove",
   "escudo": "https://crests.football-data.org/397.png",
   "pj": 15,
@@ -39,7 +52,7 @@
   "forma": ""
  },
  {
-  "pos": 4,
+  "pos": 5,
   "equipo": "Leeds United",
   "escudo": "https://crests.football-data.org/341.png",
   "pj": 16,
@@ -49,19 +62,6 @@
   "gf": 22,
   "gc": 12,
   "pts": 27,
-  "forma": ""
- },
- {
-  "pos": 5,
-  "equipo": "Liverpool",
-  "escudo": "https://crests.football-data.org/64.png",
-  "pj": 15,
-  "g": 7,
-  "e": 5,
-  "p": 3,
-  "gf": 21,
-  "gc": 15,
-  "pts": 26,
   "forma": ""
  },
  {
@@ -146,12 +146,12 @@
   "pos": 12,
   "equipo": "Tottenham",
   "escudo": "https://crests.football-data.org/73.png",
-  "pj": 15,
+  "pj": 16,
   "g": 5,
   "e": 5,
-  "p": 5,
-  "gf": 16,
-  "gc": 15,
+  "p": 6,
+  "gf": 17,
+  "gc": 17,
   "pts": 20,
   "forma": ""
  },

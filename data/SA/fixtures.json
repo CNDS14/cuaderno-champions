@@ -2,7 +2,7 @@
  {
   "id": 558480,
   "utc": "2026-12-19T14:00:00Z",
-  "estado": "NS",
+  "estado": "FT",
   "minuto": null,
   "jornada": 16,
   "sede": "",
@@ -11,14 +11,14 @@
   "visita": "Parma",
   "idLocal": 471,
   "idVisita": 112,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 4,
+  "golesVisita": 1,
   "comp": "SA"
  },
  {
   "id": 558479,
   "utc": "2026-12-19T17:00:00Z",
-  "estado": "NS",
+  "estado": "FT",
   "minuto": null,
   "jornada": 16,
   "sede": "",
@@ -27,8 +27,8 @@
   "visita": "Como 1907",
   "idLocal": 98,
   "idVisita": 7397,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 1,
+  "golesVisita": 1,
   "comp": "SA"
  },
  {
@@ -38,7 +38,7 @@
   "minuto": null,
   "jornada": 16,
   "sede": "",
-  "arbitro": null,
+  "arbitro": "Andrea Colombo",
   "local": "Roma",
   "visita": "Juventus",
   "idLocal": 100,

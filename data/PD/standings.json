@@ -66,6 +66,19 @@
  },
  {
   "pos": 6,
+  "equipo": "Villarreal",
+  "escudo": "https://crests.football-data.org/94.png",
+  "pj": 17,
+  "g": 8,
+  "e": 3,
+  "p": 6,
+  "gf": 29,
+  "gc": 21,
+  "pts": 27,
+  "forma": ""
+ },
+ {
+  "pos": 7,
   "equipo": "Real Sociedad",
   "escudo": "https://crests.football-data.org/92.png",
   "pj": 17,
@@ -78,7 +91,7 @@
   "forma": ""
  },
  {
-  "pos": 7,
+  "pos": 8,
   "equipo": "Athletic",
   "escudo": "https://crests.football-data.org/77.png",
   "pj": 16,
@@ -87,19 +100,6 @@
   "p": 4,
   "gf": 26,
   "gc": 17,
-  "pts": 24,
-  "forma": ""
- },
- {
-  "pos": 8,
-  "equipo": "Villarreal",
-  "escudo": "https://crests.football-data.org/94.png",
-  "pj": 16,
-  "g": 7,
-  "e": 3,
-  "p": 6,
-  "gf": 26,
-  "gc": 20,
   "pts": 24,
   "forma": ""
  },
@@ -159,12 +159,12 @@
   "pos": 13,
   "equipo": "Osasuna",
   "escudo": "https://crests.football-data.org/79.png",
-  "pj": 16,
+  "pj": 17,
   "g": 5,
   "e": 4,
-  "p": 7,
-  "gf": 16,
-  "gc": 29,
+  "p": 8,
+  "gf": 17,
+  "gc": 32,
   "pts": 19,
   "forma": ""
  },
