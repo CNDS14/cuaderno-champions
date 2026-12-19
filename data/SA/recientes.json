@@ -158,37 +158,5 @@
   "golesLocal": 1,
   "golesVisita": 2,
   "comp": "SA"
- },
- {
-  "id": 558482,
-  "utc": "2026-12-18T17:30:00Z",
-  "estado": "FT",
-  "minuto": null,
-  "jornada": 16,
-  "sede": "",
-  "arbitro": "Simone Sozza",
-  "local": "Frosinone",
-  "visita": "Lazio",
-  "idLocal": 470,
-  "idVisita": 110,
-  "golesLocal": 2,
-  "golesVisita": 6,
-  "comp": "SA"
- },
- {
-  "id": 558486,
-  "utc": "2026-12-18T19:45:00Z",
-  "estado": "FT",
-  "minuto": null,
-  "jornada": 16,
-  "sede": "",
-  "arbitro": "Juan Luca Sacchi",
-  "local": "Lecce",
-  "visita": "Inter",
-  "idLocal": 5890,
-  "idVisita": 108,
-  "golesLocal": 1,
-  "golesVisita": 5,
-  "comp": "SA"
  }
 ]
