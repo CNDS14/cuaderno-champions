@@ -2,7 +2,7 @@
  {
   "id": 558484,
   "utc": "2026-12-20T11:30:00Z",
-  "estado": "FT",
+  "estado": "NS",
   "minuto": null,
   "jornada": 16,
   "sede": "",
@@ -11,8 +11,8 @@
   "visita": "Bologna",
   "idLocal": 99,
   "idVisita": 103,
-  "golesLocal": 1,
-  "golesVisita": 3,
+  "golesLocal": null,
+  "golesVisita": null,
   "comp": "SA"
  },
  {
@@ -54,7 +54,7 @@
   "minuto": null,
   "jornada": 16,
   "sede": "",
-  "arbitro": null,
+  "arbitro": "Daniele Doveri",
   "local": "Genoa",
   "visita": "Udinese",
   "idLocal": 107,
