@@ -157,6 +157,19 @@
  },
  {
   "pos": 13,
+  "equipo": "Rayo Vallecano",
+  "escudo": "https://crests.football-data.org/87.png",
+  "pj": 17,
+  "g": 5,
+  "e": 4,
+  "p": 8,
+  "gf": 19,
+  "gc": 31,
+  "pts": 19,
+  "forma": ""
+ },
+ {
+  "pos": 14,
   "equipo": "Osasuna",
   "escudo": "https://crests.football-data.org/79.png",
   "pj": 17,
@@ -166,19 +179,6 @@
   "gf": 17,
   "gc": 32,
   "pts": 19,
-  "forma": ""
- },
- {
-  "pos": 14,
-  "equipo": "Rayo Vallecano",
-  "escudo": "https://crests.football-data.org/87.png",
-  "pj": 16,
-  "g": 5,
-  "e": 3,
-  "p": 8,
-  "gf": 18,
-  "gc": 30,
-  "pts": 18,
   "forma": ""
  },
  {
@@ -250,13 +250,13 @@
   "pos": 20,
   "equipo": "Málaga",
   "escudo": "https://crests.football-data.org/84.png",
-  "pj": 16,
+  "pj": 17,
   "g": 0,
-  "e": 5,
+  "e": 6,
   "p": 11,
-  "gf": 13,
-  "gc": 40,
-  "pts": 5,
+  "gf": 14,
+  "gc": 41,
+  "pts": 6,
   "forma": ""
  }
 ]
