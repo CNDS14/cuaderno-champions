@@ -1,9 +1,17 @@
 {
  "fuentes": {
   "calendarioYTabla": "football-data.org (gratis, temporada en curso)",
-  "cuotas": "the-odds-api.com · 64/450 créditos este mes",
+  "cuotas": "the-odds-api.com · 66/450 créditos este mes",
   "estadisticas": "API-Football"
  },
- "avisos": [],
+ "avisos": [
+  "Sin calificacion para Rayo Vallecano o Málaga: no registro picks de ese partido.",
+  "Sin calificacion para Alavés o Elche: no registro picks de ese partido.",
+  "Sin calificacion para Deportivo o Real Madrid: no registro picks de ese partido.",
+  "Sin calificacion para Brighton Hove o Ipswich Town: no registro picks de ese partido.",
+  "Sin calificacion para Nottingham o Everton: no registro picks de ese partido.",
+  "Sin calificacion para Venezia FC o Monza: no registro picks de ese partido.",
+  "Sin calificacion para Schalke o M'gladbach: no registro picks de ese partido."
+ ],
  "errores": []
 }
