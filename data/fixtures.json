@@ -34,7 +34,7 @@
  {
   "id": 564789,
   "utc": "2026-12-20T17:30:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 17,
   "sede": "",
@@ -43,14 +43,14 @@
   "visita": "Levante",
   "idLocal": 82,
   "idVisita": 88,
-  "golesLocal": 0,
+  "golesLocal": 1,
   "golesVisita": 0,
   "comp": "PD"
  },
  {
   "id": 564790,
   "utc": "2026-12-20T17:30:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 17,
   "sede": "",
@@ -59,14 +59,14 @@
   "visita": "Elche",
   "idLocal": 263,
   "idVisita": 285,
-  "golesLocal": 0,
+  "golesLocal": 2,
   "golesVisita": 0,
   "comp": "PD"
  },
  {
   "id": 564796,
   "utc": "2026-12-20T20:00:00Z",
-  "estado": "NS",
+  "estado": "LIVE",
   "minuto": null,
   "jornada": 17,
   "sede": "",
@@ -75,8 +75,8 @@
   "visita": "Real Madrid",
   "idLocal": 560,
   "idVisita": 86,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 0,
+  "golesVisita": 3,
   "comp": "PD"
  },
  {
@@ -130,7 +130,7 @@
  {
   "id": 560699,
   "utc": "2026-12-20T16:30:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 16,
   "sede": "",
@@ -194,7 +194,7 @@
  {
   "id": 558485,
   "utc": "2026-12-20T17:00:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 16,
   "sede": "",
@@ -204,13 +204,13 @@
   "idLocal": 107,
   "idVisita": 115,
   "golesLocal": 0,
-  "golesVisita": 0,
+  "golesVisita": 2,
   "comp": "SA"
  },
  {
   "id": 558483,
   "utc": "2026-12-20T19:45:00Z",
-  "estado": "NS",
+  "estado": "FT",
   "minuto": null,
   "jornada": 16,
   "sede": "",
@@ -219,8 +219,8 @@
   "visita": "Napoli",
   "idLocal": 102,
   "idVisita": 113,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 2,
+  "golesVisita": 2,
   "comp": "SA"
  },
  {
@@ -242,7 +242,7 @@
  {
   "id": 565900,
   "utc": "2026-12-20T16:30:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 14,
   "sede": "",
@@ -251,14 +251,14 @@
   "visita": "Hoffenheim",
   "idLocal": 28,
   "idVisita": 2,
-  "golesLocal": 0,
-  "golesVisita": 4,
+  "golesLocal": 1,
+  "golesVisita": 5,
   "comp": "BL1"
  },
  {
   "id": 565893,
   "utc": "2026-12-20T18:30:00Z",
-  "estado": "NS",
+  "estado": "FT",
   "minuto": null,
   "jornada": 14,
   "sede": "",
@@ -267,8 +267,8 @@
   "visita": "M'gladbach",
   "idLocal": 6,
   "idVisita": 18,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 2,
+  "golesVisita": 1,
   "comp": "BL1"
  }
 ]

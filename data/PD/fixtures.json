@@ -34,7 +34,7 @@
  {
   "id": 564789,
   "utc": "2026-12-20T17:30:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 17,
   "sede": "",
@@ -43,14 +43,14 @@
   "visita": "Levante",
   "idLocal": 82,
   "idVisita": 88,
-  "golesLocal": 0,
+  "golesLocal": 1,
   "golesVisita": 0,
   "comp": "PD"
  },
  {
   "id": 564790,
   "utc": "2026-12-20T17:30:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 17,
   "sede": "",
@@ -59,14 +59,14 @@
   "visita": "Elche",
   "idLocal": 263,
   "idVisita": 285,
-  "golesLocal": 0,
+  "golesLocal": 2,
   "golesVisita": 0,
   "comp": "PD"
  },
  {
   "id": 564796,
   "utc": "2026-12-20T20:00:00Z",
-  "estado": "NS",
+  "estado": "LIVE",
   "minuto": null,
   "jornada": 17,
   "sede": "",
@@ -75,8 +75,8 @@
   "visita": "Real Madrid",
   "idLocal": 560,
   "idVisita": 86,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 0,
+  "golesVisita": 3,
   "comp": "PD"
  }
 ]

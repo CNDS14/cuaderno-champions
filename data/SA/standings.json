@@ -107,26 +107,26 @@
   "pos": 9,
   "equipo": "Atalanta",
   "escudo": "https://crests.football-data.org/102.png",
-  "pj": 15,
+  "pj": 16,
   "g": 6,
-  "e": 4,
+  "e": 5,
   "p": 5,
-  "gf": 28,
-  "gc": 27,
-  "pts": 22,
+  "gf": 30,
+  "gc": 29,
+  "pts": 23,
   "forma": ""
  },
  {
   "pos": 10,
   "equipo": "Napoli",
   "escudo": "https://crests.football-data.org/113.png",
-  "pj": 15,
+  "pj": 16,
   "g": 5,
-  "e": 5,
+  "e": 6,
   "p": 5,
-  "gf": 20,
-  "gc": 16,
-  "pts": 20,
+  "gf": 22,
+  "gc": 18,
+  "pts": 21,
   "forma": ""
  },
  {
@@ -157,19 +157,6 @@
  },
  {
   "pos": 13,
-  "equipo": "Genoa",
-  "escudo": "https://crests.football-data.org/107.png",
-  "pj": 16,
-  "g": 5,
-  "e": 3,
-  "p": 8,
-  "gf": 15,
-  "gc": 25,
-  "pts": 18,
-  "forma": ""
- },
- {
-  "pos": 14,
   "equipo": "Cagliari",
   "escudo": "https://crests.football-data.org/104.png",
   "pj": 16,
@@ -178,6 +165,19 @@
   "p": 9,
   "gf": 11,
   "gc": 22,
+  "pts": 17,
+  "forma": ""
+ },
+ {
+  "pos": 14,
+  "equipo": "Genoa",
+  "escudo": "https://crests.football-data.org/107.png",
+  "pj": 16,
+  "g": 5,
+  "e": 2,
+  "p": 9,
+  "gf": 15,
+  "gc": 27,
   "pts": 17,
   "forma": ""
  },
@@ -222,6 +222,19 @@
  },
  {
   "pos": 18,
+  "equipo": "Udinese",
+  "escudo": "https://crests.football-data.org/115.png",
+  "pj": 16,
+  "g": 3,
+  "e": 3,
+  "p": 10,
+  "gf": 18,
+  "gc": 33,
+  "pts": 12,
+  "forma": ""
+ },
+ {
+  "pos": 19,
   "equipo": "Venezia FC",
   "escudo": "https://crests.football-data.org/454.png",
   "pj": 16,
@@ -234,7 +247,7 @@
   "forma": ""
  },
  {
-  "pos": 19,
+  "pos": 20,
   "equipo": "Parma",
   "escudo": "https://crests.football-data.org/112.png",
   "pj": 16,
@@ -244,19 +257,6 @@
   "gf": 12,
   "gc": 30,
   "pts": 11,
-  "forma": ""
- },
- {
-  "pos": 20,
-  "equipo": "Udinese",
-  "escudo": "https://crests.football-data.org/115.png",
-  "pj": 16,
-  "g": 2,
-  "e": 4,
-  "p": 10,
-  "gf": 16,
-  "gc": 33,
-  "pts": 10,
   "forma": ""
  }
 ]

@@ -50,7 +50,7 @@
  {
   "id": 558485,
   "utc": "2026-12-20T17:00:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 16,
   "sede": "",
@@ -60,13 +60,13 @@
   "idLocal": 107,
   "idVisita": 115,
   "golesLocal": 0,
-  "golesVisita": 0,
+  "golesVisita": 2,
   "comp": "SA"
  },
  {
   "id": 558483,
   "utc": "2026-12-20T19:45:00Z",
-  "estado": "NS",
+  "estado": "FT",
   "minuto": null,
   "jornada": 16,
   "sede": "",
@@ -75,8 +75,8 @@
   "visita": "Napoli",
   "idLocal": 102,
   "idVisita": 113,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 2,
+  "golesVisita": 2,
   "comp": "SA"
  }
 ]

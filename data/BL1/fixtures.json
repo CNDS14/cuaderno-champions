@@ -18,7 +18,7 @@
  {
   "id": 565900,
   "utc": "2026-12-20T16:30:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 14,
   "sede": "",
@@ -27,14 +27,14 @@
   "visita": "Hoffenheim",
   "idLocal": 28,
   "idVisita": 2,
-  "golesLocal": 0,
-  "golesVisita": 4,
+  "golesLocal": 1,
+  "golesVisita": 5,
   "comp": "BL1"
  },
  {
   "id": 565893,
   "utc": "2026-12-20T18:30:00Z",
-  "estado": "NS",
+  "estado": "FT",
   "minuto": null,
   "jornada": 14,
   "sede": "",
@@ -43,8 +43,8 @@
   "visita": "M'gladbach",
   "idLocal": 6,
   "idVisita": 18,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 2,
+  "golesVisita": 1,
   "comp": "BL1"
  }
 ]
