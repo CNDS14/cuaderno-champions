@@ -4,8 +4,6 @@
   "cuotas": "the-odds-api.com · 77/450 créditos este mes",
   "estadisticas": "API-Football"
  },
- "avisos": [
-  "Sin calificacion para Athletic o Real Betis: no registro picks de ese partido."
- ],
+ "avisos": [],
  "errores": []
 }

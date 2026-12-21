@@ -2,17 +2,17 @@
  {
   "id": 564788,
   "utc": "2026-12-21T20:00:00Z",
-  "estado": "NS",
+  "estado": "LIVE",
   "minuto": null,
   "jornada": 17,
   "sede": "",
-  "arbitro": null,
+  "arbitro": "Jesús Gil Manzano",
   "local": "Athletic",
   "visita": "Real Betis",
   "idLocal": 77,
   "idVisita": 90,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 1,
+  "golesVisita": 1,
   "comp": "PD"
  }
 ]

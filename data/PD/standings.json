@@ -42,13 +42,13 @@
   "pos": 4,
   "equipo": "Real Betis",
   "escudo": "https://crests.football-data.org/90.png",
-  "pj": 16,
+  "pj": 17,
   "g": 9,
-  "e": 4,
+  "e": 5,
   "p": 3,
-  "gf": 28,
-  "gc": 23,
-  "pts": 31,
+  "gf": 29,
+  "gc": 24,
+  "pts": 32,
   "forma": ""
  },
  {
@@ -79,6 +79,19 @@
  },
  {
   "pos": 7,
+  "equipo": "Athletic",
+  "escudo": "https://crests.football-data.org/77.png",
+  "pj": 17,
+  "g": 6,
+  "e": 7,
+  "p": 4,
+  "gf": 27,
+  "gc": 18,
+  "pts": 25,
+  "forma": ""
+ },
+ {
+  "pos": 8,
   "equipo": "Real Sociedad",
   "escudo": "https://crests.football-data.org/92.png",
   "pj": 18,
@@ -88,19 +101,6 @@
   "gf": 28,
   "gc": 37,
   "pts": 25,
-  "forma": ""
- },
- {
-  "pos": 8,
-  "equipo": "Athletic",
-  "escudo": "https://crests.football-data.org/77.png",
-  "pj": 16,
-  "g": 6,
-  "e": 6,
-  "p": 4,
-  "gf": 26,
-  "gc": 17,
-  "pts": 24,
   "forma": ""
  },
  {
