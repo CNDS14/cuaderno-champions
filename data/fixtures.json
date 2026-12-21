@@ -2,7 +2,7 @@
  {
   "id": 564788,
   "utc": "2026-12-21T20:00:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 17,
   "sede": "",
@@ -11,14 +11,14 @@
   "visita": "Real Betis",
   "idLocal": 77,
   "idVisita": 90,
-  "golesLocal": 1,
+  "golesLocal": 2,
   "golesVisita": 1,
   "comp": "PD"
  },
  {
   "id": 560701,
   "utc": "2026-12-21T20:00:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 16,
   "sede": "",
@@ -27,7 +27,7 @@
   "visita": "Aston Villa",
   "idLocal": 61,
   "idVisita": 58,
-  "golesLocal": 1,
+  "golesLocal": 0,
   "golesVisita": 2,
   "comp": "PL"
  }
