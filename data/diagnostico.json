@@ -1,9 +1,11 @@
 {
  "fuentes": {
   "calendarioYTabla": "football-data.org (gratis, temporada en curso)",
-  "cuotas": "the-odds-api.com · 71/450 créditos este mes",
+  "cuotas": "the-odds-api.com · 73/450 créditos este mes",
   "estadisticas": "API-Football"
  },
- "avisos": [],
+ "avisos": [
+  "Sin calificacion para Athletic o Real Betis: no registro picks de ese partido."
+ ],
  "errores": []
 }

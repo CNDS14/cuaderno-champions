@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T21:51:31.630Z",
+ "actualizado": "2026-12-21T00:53:40.930Z",
  "competiciones": [
   {
    "fd": "CL",
@@ -15,41 +15,41 @@
    "fd": "PD",
    "nombre": "LaLiga",
    "pais": "España",
-   "partidos": 5,
-   "hoy": 5,
+   "partidos": 1,
+   "hoy": 1,
    "enTabla": 20,
    "conCuotas": 1,
-   "resultados": 13
+   "resultados": 14
   },
   {
    "fd": "PL",
    "nombre": "Premier League",
    "pais": "Inglaterra",
-   "partidos": 4,
-   "hoy": 4,
+   "partidos": 1,
+   "hoy": 1,
    "enTabla": 20,
-   "conCuotas": 4,
-   "resultados": 10
+   "conCuotas": 1,
+   "resultados": 15
   },
   {
    "fd": "SA",
    "nombre": "Serie A",
    "pais": "Italia",
-   "partidos": 5,
-   "hoy": 5,
+   "partidos": 0,
+   "hoy": 0,
    "enTabla": 20,
    "conCuotas": 0,
-   "resultados": 14
+   "resultados": 16
   },
   {
    "fd": "BL1",
    "nombre": "Bundesliga",
    "pais": "Alemania",
-   "partidos": 3,
-   "hoy": 3,
+   "partidos": 0,
+   "hoy": 0,
    "enTabla": 18,
    "conCuotas": 0,
-   "resultados": 14
+   "resultados": 12
   },
   {
    "fd": "FL1",
@@ -59,12 +59,12 @@
    "hoy": 0,
    "enTabla": 18,
    "conCuotas": 0,
-   "resultados": 8
+   "resultados": 3
   }
  ],
- "partidosTotales": 17,
+ "partidosTotales": 2,
  "creditosCuotas": {
-  "gastados": 71,
+  "gastados": 73,
   "tope": 450,
   "mes": "2026-12"
  },
