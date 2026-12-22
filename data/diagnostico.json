@@ -4,6 +4,18 @@
   "cuotas": "the-odds-api.com · 77/450 créditos este mes",
   "estadisticas": "API-Football"
  },
- "avisos": [],
+ "avisos": [
+  "Sin calificacion para Aston Villa o Leeds United: no registro picks de ese partido.",
+  "Sin calificacion para Fulham o Brighton Hove: no registro picks de ese partido.",
+  "Sin calificacion para Ipswich Town o Brentford: no registro picks de ese partido.",
+  "Sin calificacion para Hull City o Liverpool: no registro picks de ese partido.",
+  "Sin calificacion para Coventry City o Chelsea: no registro picks de ese partido.",
+  "Sin calificacion para Manchester United o Nottingham: no registro picks de ese partido.",
+  "Sin calificacion para Hull City o Leeds United: no registro picks de ese partido.",
+  "Sin calificacion para Tottenham o Brighton Hove: no registro picks de ese partido.",
+  "Sin calificacion para Coventry City o Brentford: no registro picks de ese partido.",
+  "Sin calificacion para Newcastle o Nottingham: no registro picks de ese partido.",
+  "Sin calificacion para Ipswich Town o Chelsea: no registro picks de ese partido."
+ ],
  "errores": []
 }
