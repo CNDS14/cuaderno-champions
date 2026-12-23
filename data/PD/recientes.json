@@ -1,21 +1,5 @@
 [
  {
-  "id": 564778,
-  "utc": "2026-12-14T20:00:00Z",
-  "estado": "FT",
-  "minuto": null,
-  "jornada": 16,
-  "sede": "",
-  "arbitro": "César Soto Grado",
-  "local": "Espanyol",
-  "visita": "Celta",
-  "idLocal": 80,
-  "idVisita": 558,
-  "golesLocal": 1,
-  "golesVisita": 1,
-  "comp": "PD"
- },
- {
   "id": 564797,
   "utc": "2026-12-19T13:00:00Z",
   "estado": "FT",

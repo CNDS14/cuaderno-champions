@@ -1,21 +1,5 @@
 [
  {
-  "id": 564778,
-  "utc": "2026-12-14T20:00:00Z",
-  "estado": "FT",
-  "minuto": null,
-  "jornada": 16,
-  "sede": "",
-  "arbitro": "César Soto Grado",
-  "local": "Espanyol",
-  "visita": "Celta",
-  "idLocal": 80,
-  "idVisita": 558,
-  "golesLocal": 1,
-  "golesVisita": 1,
-  "comp": "PD"
- },
- {
   "id": 564797,
   "utc": "2026-12-19T13:00:00Z",
   "estado": "FT",
@@ -176,22 +160,6 @@
   "comp": "PD"
  },
  {
-  "id": 560684,
-  "utc": "2026-12-14T20:00:00Z",
-  "estado": "FT",
-  "minuto": null,
-  "jornada": 15,
-  "sede": "",
-  "arbitro": "Tony Harrington",
-  "local": "Hull City",
-  "visita": "Tottenham",
-  "idLocal": 322,
-  "idVisita": 73,
-  "golesLocal": 2,
-  "golesVisita": 0,
-  "comp": "PL"
- },
- {
   "id": 560695,
   "utc": "2026-12-19T12:30:00Z",
   "estado": "FT",
@@ -350,38 +318,6 @@
   "golesLocal": 0,
   "golesVisita": 2,
   "comp": "PL"
- },
- {
-  "id": 558497,
-  "utc": "2026-12-14T17:30:00Z",
-  "estado": "FT",
-  "minuto": null,
-  "jornada": 15,
-  "sede": "",
-  "arbitro": "Luca Pairetto",
-  "local": "Atalanta",
-  "visita": "Genoa",
-  "idLocal": 102,
-  "idVisita": 107,
-  "golesLocal": 3,
-  "golesVisita": 0,
-  "comp": "SA"
- },
- {
-  "id": 558496,
-  "utc": "2026-12-14T19:45:00Z",
-  "estado": "FT",
-  "minuto": null,
-  "jornada": 15,
-  "sede": "",
-  "arbitro": "Matteo Marchetti",
-  "local": "Juventus",
-  "visita": "Monza",
-  "idLocal": 109,
-  "idVisita": 5911,
-  "golesLocal": 1,
-  "golesVisita": 2,
-  "comp": "SA"
  },
  {
   "id": 558482,

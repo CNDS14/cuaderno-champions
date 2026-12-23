@@ -1,37 +1,5 @@
 [
  {
-  "id": 558497,
-  "utc": "2026-12-14T17:30:00Z",
-  "estado": "FT",
-  "minuto": null,
-  "jornada": 15,
-  "sede": "",
-  "arbitro": "Luca Pairetto",
-  "local": "Atalanta",
-  "visita": "Genoa",
-  "idLocal": 102,
-  "idVisita": 107,
-  "golesLocal": 3,
-  "golesVisita": 0,
-  "comp": "SA"
- },
- {
-  "id": 558496,
-  "utc": "2026-12-14T19:45:00Z",
-  "estado": "FT",
-  "minuto": null,
-  "jornada": 15,
-  "sede": "",
-  "arbitro": "Matteo Marchetti",
-  "local": "Juventus",
-  "visita": "Monza",
-  "idLocal": 109,
-  "idVisita": 5911,
-  "golesLocal": 1,
-  "golesVisita": 2,
-  "comp": "SA"
- },
- {
   "id": 558482,
   "utc": "2026-12-18T17:30:00Z",
   "estado": "FT",

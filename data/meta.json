@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T23:39:30.251Z",
+ "actualizado": "2026-12-23T01:27:31.297Z",
  "competiciones": [
   {
    "fd": "CL",
@@ -19,7 +19,7 @@
    "hoy": 0,
    "enTabla": 20,
    "conCuotas": 1,
-   "resultados": 11
+   "resultados": 10
   },
   {
    "fd": "PL",
@@ -29,7 +29,7 @@
    "hoy": 0,
    "enTabla": 20,
    "conCuotas": 1,
-   "resultados": 11
+   "resultados": 10
   },
   {
    "fd": "SA",
@@ -39,7 +39,7 @@
    "hoy": 0,
    "enTabla": 20,
    "conCuotas": 0,
-   "resultados": 12
+   "resultados": 10
   },
   {
    "fd": "BL1",
