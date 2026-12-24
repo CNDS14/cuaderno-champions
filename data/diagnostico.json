@@ -5,6 +5,9 @@
   "estadisticas": "API-Football"
  },
  "avisos": [
+  "Sin calificacion para Rayo Vallecano o Atlético de Madrid: no registro picks de ese partido.",
+  "Sin calificacion para Real Sociedad o Osasuna: no registro picks de ese partido.",
+  "Sin calificacion para Espanyol o Barcelona: no registro picks de ese partido.",
   "Sin calificacion para Aston Villa o Leeds United: no registro picks de ese partido.",
   "Sin calificacion para Fulham o Brighton Hove: no registro picks de ese partido.",
   "Sin calificacion para Ipswich Town o Brentford: no registro picks de ese partido.",
@@ -15,7 +18,11 @@
   "Sin calificacion para Tottenham o Brighton Hove: no registro picks de ese partido.",
   "Sin calificacion para Coventry City o Brentford: no registro picks de ese partido.",
   "Sin calificacion para Newcastle o Nottingham: no registro picks de ese partido.",
-  "Sin calificacion para Ipswich Town o Chelsea: no registro picks de ese partido."
+  "Sin calificacion para Ipswich Town o Chelsea: no registro picks de ese partido.",
+  "Sin calificacion para Torino o Venezia FC: no registro picks de ese partido.",
+  "Sin calificacion para Roma o Frosinone: no registro picks de ese partido.",
+  "Sin calificacion para Troyes o Stade Rennais: no registro picks de ese partido.",
+  "Sin calificacion para Toulouse o Angers SCO: no registro picks de ese partido."
  ],
  "errores": []
 }

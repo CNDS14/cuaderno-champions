@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T23:25:46.995Z",
+ "actualizado": "2026-12-24T01:22:05.633Z",
  "competiciones": [
   {
    "fd": "CL",
@@ -15,7 +15,7 @@
    "fd": "PD",
    "nombre": "LaLiga",
    "pais": "España",
-   "partidos": 0,
+   "partidos": 4,
    "hoy": 0,
    "enTabla": 20,
    "conCuotas": 1,
@@ -35,7 +35,7 @@
    "fd": "SA",
    "nombre": "Serie A",
    "pais": "Italia",
-   "partidos": 0,
+   "partidos": 5,
    "hoy": 0,
    "enTabla": 20,
    "conCuotas": 0,
@@ -55,22 +55,22 @@
    "fd": "FL1",
    "nombre": "Ligue 1",
    "pais": "Francia",
-   "partidos": 0,
+   "partidos": 5,
    "hoy": 0,
    "enTabla": 18,
    "conCuotas": 0,
    "resultados": 0
   }
  ],
- "partidosTotales": 20,
+ "partidosTotales": 34,
  "creditosCuotas": {
   "gastados": 77,
   "tope": 450,
   "mes": "2026-12"
  },
  "picksModelo": {
-  "total": 1920,
-  "nuevos": 0,
+  "total": 1955,
+  "nuevos": 35,
   "calificados": 1875,
   "aciertos": 1342,
   "brier": 0.1801,
