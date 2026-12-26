@@ -142,5 +142,21 @@
   "golesLocal": null,
   "golesVisita": null,
   "comp": "PD"
+ },
+ {
+  "id": 564803,
+  "utc": "2027-01-04T20:00:00Z",
+  "estado": "NS",
+  "minuto": null,
+  "jornada": 18,
+  "sede": "",
+  "arbitro": null,
+  "local": "Real Betis",
+  "visita": "Alavés",
+  "idLocal": 90,
+  "idVisita": 263,
+  "golesLocal": null,
+  "golesVisita": null,
+  "comp": "PD"
  }
 ]

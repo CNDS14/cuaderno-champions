@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T21:51:26.789Z",
+ "actualizado": "2026-12-26T01:59:04.526Z",
  "competiciones": [
   {
    "fd": "CL",
@@ -15,7 +15,7 @@
    "fd": "PD",
    "nombre": "LaLiga",
    "pais": "España",
-   "partidos": 9,
+   "partidos": 10,
    "hoy": 0,
    "enTabla": 20,
    "conCuotas": 1,
@@ -25,10 +25,10 @@
    "fd": "PL",
    "nombre": "Premier League",
    "pais": "Inglaterra",
-   "partidos": 20,
-   "hoy": 0,
+   "partidos": 7,
+   "hoy": 7,
    "enTabla": 20,
-   "conCuotas": 20,
+   "conCuotas": 7,
    "resultados": 10
   },
   {
@@ -62,9 +62,9 @@
    "resultados": 0
   }
  ],
- "partidosTotales": 48,
+ "partidosTotales": 36,
  "creditosCuotas": {
-  "gastados": 80,
+  "gastados": 81,
   "tope": 450,
   "mes": "2026-12"
  },

@@ -13,7 +13,7 @@
   "fd": "PD",
   "nombre": "LaLiga",
   "pais": "España",
-  "partidos": 9,
+  "partidos": 10,
   "hoy": 0,
   "enTabla": 20,
   "conCuotas": 1,
@@ -23,10 +23,10 @@
   "fd": "PL",
   "nombre": "Premier League",
   "pais": "Inglaterra",
-  "partidos": 20,
-  "hoy": 0,
+  "partidos": 7,
+  "hoy": 7,
   "enTabla": 20,
-  "conCuotas": 20,
+  "conCuotas": 7,
   "resultados": 10
  },
  {
