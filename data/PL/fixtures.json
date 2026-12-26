@@ -98,7 +98,7 @@
  {
   "id": 560707,
   "utc": "2026-12-26T20:00:00Z",
-  "estado": "NS",
+  "estado": "FT",
   "minuto": null,
   "jornada": 17,
   "sede": "",
@@ -107,8 +107,8 @@
   "visita": "Man City",
   "idLocal": 67,
   "idVisita": 65,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 1,
+  "golesVisita": 2,
   "comp": "PL"
  }
 ]

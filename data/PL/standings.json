@@ -14,6 +14,19 @@
  },
  {
   "pos": 2,
+  "equipo": "Man City",
+  "escudo": "https://crests.football-data.org/65.png",
+  "pj": 17,
+  "g": 10,
+  "e": 4,
+  "p": 3,
+  "gf": 34,
+  "gc": 22,
+  "pts": 34,
+  "forma": ""
+ },
+ {
+  "pos": 3,
   "equipo": "Brighton Hove",
   "escudo": "https://crests.football-data.org/397.png",
   "pj": 17,
@@ -23,19 +36,6 @@
   "gf": 36,
   "gc": 11,
   "pts": 33,
-  "forma": ""
- },
- {
-  "pos": 3,
-  "equipo": "Man City",
-  "escudo": "https://crests.football-data.org/65.png",
-  "pj": 16,
-  "g": 9,
-  "e": 4,
-  "p": 3,
-  "gf": 32,
-  "gc": 21,
-  "pts": 31,
   "forma": ""
  },
  {
@@ -107,12 +107,12 @@
   "pos": 9,
   "equipo": "Newcastle",
   "escudo": "https://crests.football-data.org/67.png",
-  "pj": 16,
+  "pj": 17,
   "g": 7,
   "e": 4,
-  "p": 5,
-  "gf": 25,
-  "gc": 21,
+  "p": 6,
+  "gf": 26,
+  "gc": 23,
   "pts": 25,
   "forma": ""
  },
