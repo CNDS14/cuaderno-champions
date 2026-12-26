@@ -242,7 +242,7 @@
  {
   "id": 560710,
   "utc": "2026-12-26T17:30:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 17,
   "sede": "",
@@ -251,8 +251,8 @@
   "visita": "Liverpool",
   "idLocal": 322,
   "idVisita": 64,
-  "golesLocal": 0,
-  "golesVisita": 0,
+  "golesLocal": 1,
+  "golesVisita": 1,
   "comp": "PL"
  },
  {
@@ -262,7 +262,7 @@
   "minuto": null,
   "jornada": 17,
   "sede": "",
-  "arbitro": null,
+  "arbitro": "Stuart Attwell",
   "local": "Newcastle",
   "visita": "Man City",
   "idLocal": 67,
