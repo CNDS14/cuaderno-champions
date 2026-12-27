@@ -1,10 +1,11 @@
 {
  "fuentes": {
   "calendarioYTabla": "football-data.org (gratis, temporada en curso)",
-  "cuotas": "the-odds-api.com · 87/450 créditos este mes",
+  "cuotas": "the-odds-api.com · 88/450 créditos este mes",
   "estadisticas": "API-Football"
  },
  "avisos": [
+  "2 partido(s) ya empezaron: omito sus cuotas (serian en vivo y el modelo es previo).",
   "Sin calificacion para Rayo Vallecano o Atlético de Madrid: no registro picks de ese partido.",
   "Sin calificacion para Real Sociedad o Osasuna: no registro picks de ese partido.",
   "Sin calificacion para Espanyol o Barcelona: no registro picks de ese partido.",
@@ -13,8 +14,6 @@
   "Sin calificacion para Málaga o Elche: no registro picks de ese partido.",
   "Sin calificacion para Celta o Deportivo: no registro picks de ese partido.",
   "Sin calificacion para Real Betis o Alavés: no registro picks de ese partido.",
-  "Sin calificacion para Coventry City o Chelsea: no registro picks de ese partido.",
-  "Sin calificacion para Manchester United o Nottingham: no registro picks de ese partido.",
   "Sin calificacion para Torino o Venezia FC: no registro picks de ese partido.",
   "Sin calificacion para Roma o Frosinone: no registro picks de ese partido.",
   "Sin calificacion para Como 1907 o Lecce: no registro picks de ese partido.",

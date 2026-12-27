@@ -92,6 +92,19 @@
  },
  {
   "pos": 8,
+  "equipo": "Chelsea",
+  "escudo": "https://crests.football-data.org/61.png",
+  "pj": 17,
+  "g": 8,
+  "e": 2,
+  "p": 7,
+  "gf": 33,
+  "gc": 30,
+  "pts": 26,
+  "forma": ""
+ },
+ {
+  "pos": 9,
   "equipo": "Hull City",
   "escudo": "https://crests.football-data.org/322.png",
   "pj": 17,
@@ -104,7 +117,7 @@
   "forma": ""
  },
  {
-  "pos": 9,
+  "pos": 10,
   "equipo": "Newcastle",
   "escudo": "https://crests.football-data.org/67.png",
   "pj": 17,
@@ -114,19 +127,6 @@
   "gf": 26,
   "gc": 23,
   "pts": 25,
-  "forma": ""
- },
- {
-  "pos": 10,
-  "equipo": "Chelsea",
-  "escudo": "https://crests.football-data.org/61.png",
-  "pj": 16,
-  "g": 7,
-  "e": 2,
-  "p": 7,
-  "gf": 30,
-  "gc": 29,
-  "pts": 23,
   "forma": ""
  },
  {
@@ -159,13 +159,13 @@
   "pos": 13,
   "equipo": "Nottingham",
   "escudo": "https://crests.football-data.org/351.png",
-  "pj": 16,
+  "pj": 17,
   "g": 4,
-  "e": 6,
+  "e": 7,
   "p": 6,
   "gf": 17,
   "gc": 21,
-  "pts": 18,
+  "pts": 19,
   "forma": ""
  },
  {
@@ -198,12 +198,12 @@
   "pos": 16,
   "equipo": "Coventry City",
   "escudo": "https://crests.football-data.org/1076.png",
-  "pj": 16,
+  "pj": 17,
   "g": 5,
   "e": 1,
-  "p": 10,
-  "gf": 17,
-  "gc": 34,
+  "p": 11,
+  "gf": 18,
+  "gc": 37,
   "pts": 16,
   "forma": ""
  },
@@ -235,6 +235,19 @@
  },
  {
   "pos": 19,
+  "equipo": "Man United",
+  "escudo": "https://crests.football-data.org/66.png",
+  "pj": 17,
+  "g": 2,
+  "e": 6,
+  "p": 9,
+  "gf": 21,
+  "gc": 35,
+  "pts": 12,
+  "forma": ""
+ },
+ {
+  "pos": 20,
   "equipo": "Crystal Palace",
   "escudo": "https://crests.football-data.org/354.png",
   "pj": 16,
@@ -244,19 +257,6 @@
   "gf": 22,
   "gc": 38,
   "pts": 12,
-  "forma": ""
- },
- {
-  "pos": 20,
-  "equipo": "Man United",
-  "escudo": "https://crests.football-data.org/66.png",
-  "pj": 16,
-  "g": 2,
-  "e": 5,
-  "p": 9,
-  "gf": 21,
-  "gc": 35,
-  "pts": 11,
   "forma": ""
  }
 ]
