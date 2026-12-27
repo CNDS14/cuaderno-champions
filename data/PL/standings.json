@@ -3,13 +3,13 @@
   "pos": 1,
   "equipo": "Arsenal",
   "escudo": "https://crests.football-data.org/57.png",
-  "pj": 16,
+  "pj": 17,
   "g": 11,
-  "e": 4,
+  "e": 5,
   "p": 1,
-  "gf": 28,
-  "gc": 14,
-  "pts": 37,
+  "gf": 29,
+  "gc": 15,
+  "pts": 38,
   "forma": ""
  },
  {
@@ -235,6 +235,19 @@
  },
  {
   "pos": 19,
+  "equipo": "Crystal Palace",
+  "escudo": "https://crests.football-data.org/354.png",
+  "pj": 17,
+  "g": 3,
+  "e": 4,
+  "p": 10,
+  "gf": 23,
+  "gc": 39,
+  "pts": 13,
+  "forma": ""
+ },
+ {
+  "pos": 20,
   "equipo": "Ipswich Town",
   "escudo": "https://crests.football-data.org/349.png",
   "pj": 17,
@@ -244,19 +257,6 @@
   "gf": 18,
   "gc": 35,
   "pts": 13,
-  "forma": ""
- },
- {
-  "pos": 20,
-  "equipo": "Crystal Palace",
-  "escudo": "https://crests.football-data.org/354.png",
-  "pj": 16,
-  "g": 3,
-  "e": 3,
-  "p": 10,
-  "gf": 22,
-  "gc": 38,
-  "pts": 12,
   "forma": ""
  }
 ]

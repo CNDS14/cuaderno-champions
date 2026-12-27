@@ -18,7 +18,7 @@
  {
   "id": 560703,
   "utc": "2026-12-27T16:30:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 17,
   "sede": "",
@@ -34,7 +34,7 @@
  {
   "id": 560704,
   "utc": "2026-12-27T19:00:00Z",
-  "estado": "NS",
+  "estado": "FT",
   "minuto": null,
   "jornada": 17,
   "sede": "",
@@ -43,8 +43,8 @@
   "visita": "Arsenal",
   "idLocal": 354,
   "idVisita": 57,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 1,
+  "golesVisita": 1,
   "comp": "PL"
  }
 ]
