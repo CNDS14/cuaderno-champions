@@ -187,7 +187,7 @@
   "visita": "Nottingham",
   "idLocal": 66,
   "idVisita": 351,
-  "golesLocal": 0,
+  "golesLocal": 2,
   "golesVisita": 0,
   "comp": "PL"
  },
@@ -198,7 +198,7 @@
   "minuto": null,
   "jornada": 17,
   "sede": "",
-  "arbitro": null,
+  "arbitro": "Paul Tierney",
   "local": "Crystal Palace",
   "visita": "Arsenal",
   "idLocal": 354,

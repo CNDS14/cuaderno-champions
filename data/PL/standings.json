@@ -161,11 +161,11 @@
   "escudo": "https://crests.football-data.org/351.png",
   "pj": 17,
   "g": 4,
-  "e": 7,
-  "p": 6,
+  "e": 6,
+  "p": 7,
   "gf": 17,
-  "gc": 21,
-  "pts": 19,
+  "gc": 23,
+  "pts": 18,
   "forma": ""
  },
  {
@@ -209,6 +209,19 @@
  },
  {
   "pos": 17,
+  "equipo": "Man United",
+  "escudo": "https://crests.football-data.org/66.png",
+  "pj": 17,
+  "g": 3,
+  "e": 5,
+  "p": 9,
+  "gf": 23,
+  "gc": 35,
+  "pts": 14,
+  "forma": ""
+ },
+ {
+  "pos": 18,
   "equipo": "Fulham",
   "escudo": "https://crests.football-data.org/63.png",
   "pj": 17,
@@ -221,7 +234,7 @@
   "forma": ""
  },
  {
-  "pos": 18,
+  "pos": 19,
   "equipo": "Ipswich Town",
   "escudo": "https://crests.football-data.org/349.png",
   "pj": 17,
@@ -231,19 +244,6 @@
   "gf": 18,
   "gc": 35,
   "pts": 13,
-  "forma": ""
- },
- {
-  "pos": 19,
-  "equipo": "Man United",
-  "escudo": "https://crests.football-data.org/66.png",
-  "pj": 17,
-  "g": 2,
-  "e": 6,
-  "p": 9,
-  "gf": 21,
-  "gc": 35,
-  "pts": 12,
   "forma": ""
  },
  {
