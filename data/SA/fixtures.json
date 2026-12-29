@@ -286,5 +286,37 @@
   "golesLocal": null,
   "golesVisita": null,
   "comp": "SA"
+ },
+ {
+  "id": 558460,
+  "utc": "2027-01-07T17:30:00Z",
+  "estado": "NS",
+  "minuto": null,
+  "jornada": 18,
+  "sede": "",
+  "arbitro": null,
+  "local": "Sassuolo",
+  "visita": "Udinese",
+  "idLocal": 471,
+  "idVisita": 115,
+  "golesLocal": null,
+  "golesVisita": null,
+  "comp": "SA"
+ },
+ {
+  "id": 558463,
+  "utc": "2027-01-07T19:45:00Z",
+  "estado": "NS",
+  "minuto": null,
+  "jornada": 18,
+  "sede": "",
+  "arbitro": null,
+  "local": "Napoli",
+  "visita": "Cagliari",
+  "idLocal": 113,
+  "idVisita": 104,
+  "golesLocal": null,
+  "golesVisita": null,
+  "comp": "SA"
  }
 ]

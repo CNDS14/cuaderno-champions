@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T23:15:24.041Z",
+ "actualizado": "2026-12-29T02:44:51.273Z",
  "competiciones": [
   {
    "fd": "CL",
@@ -19,27 +19,27 @@
    "hoy": 0,
    "enTabla": 20,
    "conCuotas": 1,
-   "resultados": 6
+   "resultados": 1
   },
   {
    "fd": "PL",
    "nombre": "Premier League",
    "pais": "Inglaterra",
-   "partidos": 20,
-   "hoy": 0,
+   "partidos": 3,
+   "hoy": 3,
    "enTabla": 20,
-   "conCuotas": 20,
-   "resultados": 15
+   "conCuotas": 3,
+   "resultados": 11
   },
   {
    "fd": "SA",
    "nombre": "Serie A",
    "pais": "Italia",
-   "partidos": 18,
+   "partidos": 20,
    "hoy": 0,
    "enTabla": 20,
    "conCuotas": 0,
-   "resultados": 5
+   "resultados": 0
   },
   {
    "fd": "BL1",
@@ -49,7 +49,7 @@
    "hoy": 0,
    "enTabla": 18,
    "conCuotas": 0,
-   "resultados": 3
+   "resultados": 0
   },
   {
    "fd": "FL1",
@@ -62,15 +62,15 @@
    "resultados": 0
   }
  ],
- "partidosTotales": 57,
+ "partidosTotales": 42,
  "creditosCuotas": {
-  "gastados": 91,
+  "gastados": 92,
   "tope": 450,
   "mes": "2026-12"
  },
  "picksModelo": {
-  "total": 2040,
-  "nuevos": 0,
+  "total": 2050,
+  "nuevos": 10,
   "calificados": 1895,
   "aciertos": 1353,
   "brier": 0.1807,
