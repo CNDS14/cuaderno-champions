@@ -178,7 +178,7 @@
  {
   "id": 560712,
   "utc": "2026-12-30T19:30:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 18,
   "sede": "",
@@ -188,13 +188,13 @@
   "idLocal": 63,
   "idVisita": 57,
   "golesLocal": 1,
-  "golesVisita": 1,
+  "golesVisita": 2,
   "comp": "PL"
  },
  {
   "id": 560713,
   "utc": "2026-12-30T19:30:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 18,
   "sede": "",
@@ -204,13 +204,13 @@
   "idLocal": 1076,
   "idVisita": 402,
   "golesLocal": 1,
-  "golesVisita": 1,
+  "golesVisita": 3,
   "comp": "PL"
  },
  {
   "id": 560715,
   "utc": "2026-12-30T19:30:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 18,
   "sede": "",
@@ -220,13 +220,13 @@
   "idLocal": 67,
   "idVisita": 351,
   "golesLocal": 2,
-  "golesVisita": 0,
+  "golesVisita": 2,
   "comp": "PL"
  },
  {
   "id": 560717,
   "utc": "2026-12-30T19:30:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 18,
   "sede": "",
@@ -235,14 +235,14 @@
   "visita": "Sunderland",
   "idLocal": 66,
   "idVisita": 71,
-  "golesLocal": 1,
+  "golesLocal": 2,
   "golesVisita": 0,
   "comp": "PL"
  },
  {
   "id": 560721,
   "utc": "2026-12-30T19:30:00Z",
-  "estado": "LIVE",
+  "estado": "FT",
   "minuto": null,
   "jornada": 18,
   "sede": "",
@@ -252,13 +252,13 @@
   "idLocal": 354,
   "idVisita": 1044,
   "golesLocal": 0,
-  "golesVisita": 0,
+  "golesVisita": 2,
   "comp": "PL"
  },
  {
   "id": 560714,
   "utc": "2026-12-30T20:15:00Z",
-  "estado": "NS",
+  "estado": "LIVE",
   "minuto": null,
   "jornada": 18,
   "sede": "",
@@ -267,14 +267,14 @@
   "visita": "Liverpool",
   "idLocal": 58,
   "idVisita": 64,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 2,
+  "golesVisita": 1,
   "comp": "PL"
  },
  {
   "id": 560718,
   "utc": "2026-12-30T20:15:00Z",
-  "estado": "NS",
+  "estado": "LIVE",
   "minuto": null,
   "jornada": 18,
   "sede": "",
@@ -283,8 +283,8 @@
   "visita": "Chelsea",
   "idLocal": 349,
   "idVisita": 61,
-  "golesLocal": null,
-  "golesVisita": null,
+  "golesLocal": 0,
+  "golesVisita": 2,
   "comp": "PL"
  },
  {
