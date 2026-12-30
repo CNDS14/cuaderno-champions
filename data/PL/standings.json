@@ -7,8 +7,8 @@
   "g": 11,
   "e": 6,
   "p": 1,
-  "gf": 29,
-  "gc": 15,
+  "gf": 30,
+  "gc": 16,
   "pts": 39,
   "forma": ""
  },
@@ -66,19 +66,6 @@
  },
  {
   "pos": 6,
-  "equipo": "Brentford",
-  "escudo": "https://crests.football-data.org/402.png",
-  "pj": 18,
-  "g": 7,
-  "e": 8,
-  "p": 3,
-  "gf": 30,
-  "gc": 17,
-  "pts": 29,
-  "forma": ""
- },
- {
-  "pos": 7,
   "equipo": "Aston Villa",
   "escudo": "https://crests.football-data.org/58.png",
   "pj": 17,
@@ -91,7 +78,33 @@
   "forma": ""
  },
  {
+  "pos": 7,
+  "equipo": "Newcastle",
+  "escudo": "https://crests.football-data.org/67.png",
+  "pj": 18,
+  "g": 8,
+  "e": 4,
+  "p": 6,
+  "gf": 28,
+  "gc": 23,
+  "pts": 28,
+  "forma": ""
+ },
+ {
   "pos": 8,
+  "equipo": "Brentford",
+  "escudo": "https://crests.football-data.org/402.png",
+  "pj": 18,
+  "g": 6,
+  "e": 9,
+  "p": 3,
+  "gf": 30,
+  "gc": 18,
+  "pts": 27,
+  "forma": ""
+ },
+ {
+  "pos": 9,
   "equipo": "Chelsea",
   "escudo": "https://crests.football-data.org/61.png",
   "pj": 17,
@@ -100,19 +113,6 @@
   "p": 7,
   "gf": 33,
   "gc": 30,
-  "pts": 26,
-  "forma": ""
- },
- {
-  "pos": 9,
-  "equipo": "Newcastle",
-  "escudo": "https://crests.football-data.org/67.png",
-  "pj": 18,
-  "g": 7,
-  "e": 5,
-  "p": 6,
-  "gf": 26,
-  "gc": 23,
   "pts": 26,
   "forma": ""
  },
@@ -157,19 +157,6 @@
  },
  {
   "pos": 13,
-  "equipo": "Nottingham",
-  "escudo": "https://crests.football-data.org/351.png",
-  "pj": 18,
-  "g": 4,
-  "e": 7,
-  "p": 7,
-  "gf": 17,
-  "gc": 23,
-  "pts": 19,
-  "forma": ""
- },
- {
-  "pos": 14,
   "equipo": "Everton",
   "escudo": "https://crests.football-data.org/62.png",
   "pj": 18,
@@ -179,6 +166,19 @@
   "gf": 18,
   "gc": 25,
   "pts": 19,
+  "forma": ""
+ },
+ {
+  "pos": 14,
+  "equipo": "Nottingham",
+  "escudo": "https://crests.football-data.org/351.png",
+  "pj": 18,
+  "g": 4,
+  "e": 6,
+  "p": 8,
+  "gf": 17,
+  "gc": 25,
+  "pts": 18,
   "forma": ""
  },
  {
@@ -213,11 +213,11 @@
   "escudo": "https://crests.football-data.org/1076.png",
   "pj": 18,
   "g": 5,
-  "e": 1,
-  "p": 12,
-  "gf": 18,
+  "e": 2,
+  "p": 11,
+  "gf": 19,
   "gc": 38,
-  "pts": 16,
+  "pts": 17,
   "forma": ""
  },
  {
@@ -228,8 +228,8 @@
   "g": 2,
   "e": 8,
   "p": 8,
-  "gf": 15,
-  "gc": 27,
+  "gf": 16,
+  "gc": 28,
   "pts": 14,
   "forma": ""
  },

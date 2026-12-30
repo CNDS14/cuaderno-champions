@@ -11,8 +11,8 @@
   "visita": "Arsenal",
   "idLocal": 63,
   "idVisita": 57,
-  "golesLocal": 0,
-  "golesVisita": 0,
+  "golesLocal": 1,
+  "golesVisita": 1,
   "comp": "PL"
  },
  {
@@ -27,7 +27,7 @@
   "visita": "Brentford",
   "idLocal": 1076,
   "idVisita": 402,
-  "golesLocal": 0,
+  "golesLocal": 1,
   "golesVisita": 1,
   "comp": "PL"
  },
@@ -43,7 +43,7 @@
   "visita": "Nottingham",
   "idLocal": 67,
   "idVisita": 351,
-  "golesLocal": 1,
+  "golesLocal": 2,
   "golesVisita": 0,
   "comp": "PL"
  },
