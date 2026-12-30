@@ -158,5 +158,21 @@
   "golesLocal": null,
   "golesVisita": null,
   "comp": "PD"
+ },
+ {
+  "id": 564809,
+  "utc": "2027-01-08T20:00:00Z",
+  "estado": "NS",
+  "minuto": null,
+  "jornada": 19,
+  "sede": "",
+  "arbitro": null,
+  "local": "Elche",
+  "visita": "Getafe",
+  "idLocal": 285,
+  "idVisita": 82,
+  "golesLocal": null,
+  "golesVisita": null,
+  "comp": "PD"
  }
 ]

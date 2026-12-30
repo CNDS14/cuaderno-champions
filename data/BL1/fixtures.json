@@ -1,1 +1,18 @@
-[]
+[
+ {
+  "id": 565908,
+  "utc": "2027-01-08T19:30:00Z",
+  "estado": "NS",
+  "minuto": null,
+  "jornada": 15,
+  "sede": "",
+  "arbitro": null,
+  "local": "Dortmund",
+  "visita": "Mainz",
+  "idLocal": 4,
+  "idVisita": 15,
+  "golesLocal": null,
+  "golesVisita": null,
+  "comp": "BL1"
+ }
+]

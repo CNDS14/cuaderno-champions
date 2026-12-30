@@ -1,21 +1,5 @@
 [
  {
-  "id": 560701,
-  "utc": "2026-12-21T20:00:00Z",
-  "estado": "FT",
-  "minuto": null,
-  "jornada": 16,
-  "sede": "",
-  "arbitro": "John Brooks",
-  "local": "Chelsea",
-  "visita": "Aston Villa",
-  "idLocal": 61,
-  "idVisita": 58,
-  "golesLocal": 0,
-  "golesVisita": 2,
-  "comp": "PL"
- },
- {
   "id": 560702,
   "utc": "2026-12-26T12:30:00Z",
   "estado": "FT",
@@ -173,6 +157,54 @@
   "idVisita": 57,
   "golesLocal": 1,
   "golesVisita": 1,
+  "comp": "PL"
+ },
+ {
+  "id": 560716,
+  "utc": "2026-12-29T19:30:00Z",
+  "estado": "FT",
+  "minuto": null,
+  "jornada": 18,
+  "sede": "",
+  "arbitro": "Thomas Bramall",
+  "local": "Hull City",
+  "visita": "Leeds United",
+  "idLocal": 322,
+  "idVisita": 341,
+  "golesLocal": 0,
+  "golesVisita": 5,
+  "comp": "PL"
+ },
+ {
+  "id": 560719,
+  "utc": "2026-12-29T19:30:00Z",
+  "estado": "FT",
+  "minuto": null,
+  "jornada": 18,
+  "sede": "",
+  "arbitro": "Jarred Gillett",
+  "local": "Tottenham",
+  "visita": "Brighton Hove",
+  "idLocal": 73,
+  "idVisita": 397,
+  "golesLocal": 1,
+  "golesVisita": 1,
+  "comp": "PL"
+ },
+ {
+  "id": 560720,
+  "utc": "2026-12-29T20:15:00Z",
+  "estado": "FT",
+  "minuto": null,
+  "jornada": 18,
+  "sede": "",
+  "arbitro": "Chris Kavanagh",
+  "local": "Everton",
+  "visita": "Man City",
+  "idLocal": 62,
+  "idVisita": 65,
+  "golesLocal": 0,
+  "golesVisita": 0,
   "comp": "PL"
  }
 ]
