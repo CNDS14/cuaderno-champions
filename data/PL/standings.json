@@ -40,15 +40,15 @@
  },
  {
   "pos": 4,
-  "equipo": "Aston Villa",
-  "escudo": "https://crests.football-data.org/58.png",
+  "equipo": "Liverpool",
+  "escudo": "https://crests.football-data.org/64.png",
   "pj": 18,
-  "g": 8,
-  "e": 7,
+  "g": 9,
+  "e": 6,
   "p": 3,
-  "gf": 33,
-  "gc": 24,
-  "pts": 31,
+  "gf": 29,
+  "gc": 19,
+  "pts": 33,
   "forma": ""
  },
  {
@@ -66,19 +66,6 @@
  },
  {
   "pos": 6,
-  "equipo": "Liverpool",
-  "escudo": "https://crests.football-data.org/64.png",
-  "pj": 18,
-  "g": 8,
-  "e": 6,
-  "p": 4,
-  "gf": 25,
-  "gc": 19,
-  "pts": 30,
-  "forma": ""
- },
- {
-  "pos": 7,
   "equipo": "Brentford",
   "escudo": "https://crests.football-data.org/402.png",
   "pj": 18,
@@ -91,16 +78,29 @@
   "forma": ""
  },
  {
-  "pos": 8,
+  "pos": 7,
   "equipo": "Chelsea",
   "escudo": "https://crests.football-data.org/61.png",
   "pj": 18,
   "g": 9,
   "e": 2,
   "p": 7,
-  "gf": 35,
+  "gf": 37,
   "gc": 30,
   "pts": 29,
+  "forma": ""
+ },
+ {
+  "pos": 8,
+  "equipo": "Aston Villa",
+  "escudo": "https://crests.football-data.org/58.png",
+  "pj": 18,
+  "g": 7,
+  "e": 7,
+  "p": 4,
+  "gf": 33,
+  "gc": 28,
+  "pts": 28,
   "forma": ""
  },
  {
@@ -255,7 +255,7 @@
   "e": 4,
   "p": 11,
   "gf": 18,
-  "gc": 37,
+  "gc": 39,
   "pts": 13,
   "forma": ""
  }

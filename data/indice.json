@@ -13,7 +13,7 @@
   "fd": "PD",
   "nombre": "LaLiga",
   "pais": "España",
-  "partidos": 11,
+  "partidos": 14,
   "hoy": 0,
   "enTabla": 20,
   "conCuotas": 1,
@@ -23,11 +23,11 @@
   "fd": "PL",
   "nombre": "Premier League",
   "pais": "Inglaterra",
-  "partidos": 7,
-  "hoy": 7,
+  "partidos": 20,
+  "hoy": 0,
   "enTabla": 20,
   "conCuotas": 2,
-  "resultados": 13
+  "resultados": 20
  },
  {
   "fd": "SA",
@@ -43,7 +43,7 @@
   "fd": "BL1",
   "nombre": "Bundesliga",
   "pais": "Alemania",
-  "partidos": 1,
+  "partidos": 7,
   "hoy": 0,
   "enTabla": 18,
   "conCuotas": 0,
