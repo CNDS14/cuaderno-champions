@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T21:41:37.298Z",
+ "actualizado": "2027-01-01T02:22:17.466Z",
  "competiciones": [
   {
    "fd": "CL",
@@ -15,7 +15,7 @@
    "fd": "PD",
    "nombre": "LaLiga",
    "pais": "España",
-   "partidos": 14,
+   "partidos": 19,
    "hoy": 0,
    "enTabla": 20,
    "conCuotas": 1,
@@ -25,10 +25,10 @@
    "fd": "PL",
    "nombre": "Premier League",
    "pais": "Inglaterra",
-   "partidos": 20,
-   "hoy": 0,
+   "partidos": 1,
+   "hoy": 1,
    "enTabla": 20,
-   "conCuotas": 20,
+   "conCuotas": 1,
    "resultados": 20
   },
   {
@@ -45,7 +45,7 @@
    "fd": "BL1",
    "nombre": "Bundesliga",
    "pais": "Alemania",
-   "partidos": 7,
+   "partidos": 9,
    "hoy": 0,
    "enTabla": 18,
    "conCuotas": 0,
@@ -62,15 +62,15 @@
    "resultados": 0
   }
  ],
- "partidosTotales": 70,
+ "partidosTotales": 58,
  "creditosCuotas": {
-  "gastados": 98,
+  "gastados": 1,
   "tope": 450,
-  "mes": "2026-12"
+  "mes": "2027-01"
  },
  "picksModelo": {
-  "total": 2105,
-  "nuevos": 0,
+  "total": 2110,
+  "nuevos": 5,
   "calificados": 1920,
   "aciertos": 1371,
   "brier": 0.1806,
