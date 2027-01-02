@@ -318,5 +318,21 @@
   "golesLocal": 0,
   "golesVisita": 4,
   "comp": "PL"
+ },
+ {
+  "id": 560724,
+  "utc": "2027-01-01T20:00:00Z",
+  "estado": "FT",
+  "minuto": null,
+  "jornada": 19,
+  "sede": "",
+  "arbitro": "Farai Hallam",
+  "local": "Leeds United",
+  "visita": "Everton",
+  "idLocal": 341,
+  "idVisita": 62,
+  "golesLocal": 3,
+  "golesVisita": 1,
+  "comp": "PL"
  }
 ]

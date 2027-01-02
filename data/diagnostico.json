@@ -1,32 +1,21 @@
 {
  "fuentes": {
   "calendarioYTabla": "football-data.org (gratis, temporada en curso)",
-  "cuotas": "the-odds-api.com · 6/450 créditos este mes",
+  "cuotas": "the-odds-api.com · 8/450 créditos este mes",
   "estadisticas": "API-Football"
  },
  "avisos": [
-  "2 partido(s) por jugar sin cuotas emparejadas (nombres distintos entre fuentes).",
+  "1 partido(s) por jugar sin cuotas emparejadas (nombres distintos entre fuentes).",
   "Sin calificacion para Rayo Vallecano o Atlético de Madrid: no registro picks de ese partido.",
   "Sin calificacion para Real Sociedad o Osasuna: no registro picks de ese partido.",
   "Sin calificacion para Espanyol o Barcelona: no registro picks de ese partido.",
-  "Sin calificacion para Villarreal o Sevilla FC: no registro picks de ese partido.",
-  "Sin calificacion para Santander o Athletic: no registro picks de ese partido.",
-  "Sin calificacion para Málaga o Elche: no registro picks de ese partido.",
-  "Sin calificacion para Celta o Deportivo: no registro picks de ese partido.",
-  "Sin calificacion para Real Betis o Alavés: no registro picks de ese partido.",
-  "Sin calificacion para Atlético de Madrid o Santander: no registro picks de ese partido.",
-  "Sin calificacion para Deportivo o Rayo Vallecano: no registro picks de ese partido.",
-  "Sin calificacion para Alavés o Real Sociedad: no registro picks de ese partido.",
-  "Sin calificacion para Espanyol o Real Betis: no registro picks de ese partido.",
-  "Sin calificacion para Valencia o Málaga: no registro picks de ese partido.",
-  "Sin calificacion para Athletic o Villarreal: no registro picks de ese partido.",
-  "Sin calificacion para Leeds United o Everton: no registro picks de ese partido.",
+  "Sin calificacion para Brighton Hove o Manchester United: no registro picks de ese partido.",
+  "Sin calificacion para Arsenal o Ipswich Town: no registro picks de ese partido.",
+  "Sin calificacion para Sunderland o Hull City: no registro picks de ese partido.",
+  "Sin calificacion para Liverpool o Coventry City: no registro picks de ese partido.",
+  "Sin calificacion para Nottingham o Fulham: no registro picks de ese partido.",
   "Sin calificacion para Torino o Venezia FC: no registro picks de ese partido.",
   "Sin calificacion para Roma o Frosinone: no registro picks de ese partido.",
-  "Sin calificacion para Como 1907 o Lecce: no registro picks de ese partido.",
-  "Sin calificacion para Venezia FC o Roma: no registro picks de ese partido.",
-  "Sin calificacion para Frosinone o Bologna: no registro picks de ese partido.",
-  "Sin calificacion para Atalanta o Como 1907: no registro picks de ese partido.",
   "Sin calificacion para 1. FC Köln o Freiburg: no registro picks de ese partido.",
   "Sin calificacion para Frankfurt o Schalke: no registro picks de ese partido.",
   "Sin calificacion para Hoffenheim o Elversberg: no registro picks de ese partido.",
@@ -34,8 +23,7 @@
   "Sin calificacion para Bremen o Union Berlin: no registro picks de ese partido.",
   "Sin calificacion para HSV o Leverkusen: no registro picks de ese partido.",
   "Sin calificacion para Troyes o Stade Rennais: no registro picks de ese partido.",
-  "Sin calificacion para Toulouse o Angers SCO: no registro picks de ese partido.",
-  "Sin calificacion para Le Mans o Olympique Lyon: no registro picks de ese partido."
+  "Sin calificacion para Toulouse o Angers SCO: no registro picks de ese partido."
  ],
  "errores": []
 }
